@@ -159,6 +159,8 @@ Fill `summary`, `reference_notes` and a `description` for every shot. Use motion
 graphics the way the style does: `motion`, `punch`, `shake` on shots; `texts` with
 animations and `lower_third`; `overlays` with emoji/stickers; `progress_bar`.
 
+**Pack mockups (owner 2026-12-02): ALWAYS use the official mockups in `assets/mockups/` for packs; never rebuild a pack from video frames.**
+
 Product photos: `python3 tools/cutout.py "<image>"` makes a clean transparent cutout
 (BiRefNet). Always look at the cutout on a dark and a bright background before using it.
 Show it when the product is mentioned (`overlays`, not too big, never over a face), and
