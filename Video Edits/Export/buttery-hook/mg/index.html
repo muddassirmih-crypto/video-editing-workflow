@@ -1,0 +1,197 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"GV";src:url("../../../../fonts/Script Fonts/GreatVibes-400.ttf");}
+@font-face{font-family:"PX";font-weight:800;src:url("../../../../fonts/Subtitle Fonts/Poppins-800.ttf");}
+@font-face{font-family:"PX";font-weight:900;src:url("../../../../fonts/Subtitle Fonts/Poppins-900.ttf");}
+@font-face{font-family:"PX";font-weight:600;src:url("../../../../fonts/Subtitle Fonts/Poppins-600.ttf");}
+:root{--ink:#121212;--red:#D7262E;--paper:#E3E1DC;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0b0b}
+#stage{position:absolute;inset:0;overflow:hidden}
+.scene{position:absolute;inset:0;display:none;overflow:hidden}
+.light{background:radial-gradient(120% 85% at 50% 42%,#F1F0EC 0%,#DAD8D2 48%,#A9A7A1 100%)}
+.dark{background:radial-gradient(90% 70% at 50% 45%,#262626 0%,#0E0E0E 60%,#050505 100%)}
+.cam{position:absolute;inset:0;transform-origin:50% 45%}
+.ca{text-shadow:-4px 0 0 rgba(255,20,50,.55),4px 0 0 rgba(0,225,255,.55)}
+.dark .ca{text-shadow:-3px 0 0 rgba(255,20,50,.7),3px 0 0 rgba(0,225,255,.6),0 0 30px rgba(255,255,255,.18)}
+.script{font-family:"GV";font-size:118px;line-height:1;color:var(--ink);white-space:nowrap}
+.bold{font-family:"PX";font-weight:800;color:var(--ink);letter-spacing:-2px;line-height:.95;white-space:nowrap}
+.micro{font-family:"PX";font-weight:600;font-size:30px;letter-spacing:7px;color:#5b5a56;text-transform:uppercase}
+.center{position:absolute;left:65px;right:151px;text-align:center}
+.w{display:inline-block;will-change:transform,opacity,filter}
+.red{color:var(--red)}
+.white{color:#F4F2EC}
+.grid{position:absolute;background-image:linear-gradient(rgba(20,20,20,.32) 2px,transparent 2px),linear-gradient(90deg,rgba(20,20,20,.32) 2px,transparent 2px);background-size:92px 92px;
+ -webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)}
+.leaf{position:absolute;width:420px;height:170px;filter:blur(9px) drop-shadow(-8px 0 0 rgba(255,20,50,.45)) drop-shadow(8px 0 0 rgba(0,225,255,.45))}
+.bag{position:absolute;filter:drop-shadow(-5px 0 0 rgba(255,20,50,.35)) drop-shadow(5px 0 0 rgba(0,225,255,.35)) drop-shadow(0 40px 40px rgba(0,0,0,.35))}
+.note{position:absolute;width:300px;height:330px;background:#ECE9E1;box-shadow:0 22px 40px rgba(0,0,0,.6);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.note .em{font-size:150px;filter:grayscale(1) contrast(1.25) brightness(1.05)}
+.note .lb{font-family:"PX";font-weight:800;font-size:54px;color:var(--ink);letter-spacing:-1px}
+.pin{position:absolute;top:-16px;left:50%;width:34px;height:34px;margin-left:-17px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff6b6b,#a10f15);box-shadow:0 4px 6px rgba(0,0,0,.5)}
+#grain{position:absolute;inset:0;mix-blend-mode:overlay;opacity:.16;pointer-events:none}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(110% 80% at 50% 45%,transparent 55%,rgba(0,0,0,.38) 100%)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+svg{position:absolute;overflow:visible}
+</style></head>
+<body><div id="stage">
+
+<!-- S1 HOOK 0-3.28 -->
+<section class="scene light" data-s="0" data-e="3.28" id="s1"><div class="cam">
+  <div class="grid" style="left:90px;top:520px;width:900px;height:900px"></div>
+  <div class="center script ca" style="top:300px"><span class="w" data-t="0.00">ek</span> <span class="w" data-t="0.50">kilo</span> <span class="w" data-t="0.90">powder</span></div>
+  <div class="center bold ca" id="kg" style="top:560px;font-size:330px" data-out="1.50"><span class="w" data-t="0" data-a="slam">1 kg</span></div>
+  <div class="center bold ca" style="top:470px;font-size:330px"><span class="w red" data-t="1.92" data-a="slam">10</span></div>
+  <div class="center bold ca" style="top:800px;font-size:190px"><span class="w" data-t="2.40" data-a="up">litre</span></div>
+  <div class="center script ca" style="top:1060px;font-size:130px"><span class="w" data-t="1.54">aur</span> <span class="w" data-t="2.92">doodh!</span></div>
+</div></section>
+
+<!-- S2 BAG 3.28-6.10 -->
+<section class="scene light" data-s="3.28" data-e="6.10" id="s2"><div class="cam">
+  <div class="grid" style="left:90px;top:560px;width:900px;height:900px"></div>
+  <svg id="stars" width="1080" height="1920" style="left:0;top:0"></svg>
+  <div class="center script ca" style="top:250px"><span class="w" data-t="3.28">bhai,</span> <span class="w" data-t="4.24">yeh</span> <span class="w" data-t="4.56">hai</span></div>
+  <div class="center bold ca" style="top:380px;font-size:112px"><span class="w" data-t="4.96" data-a="up">Buttery</span> <span class="w red" data-t="5.56" data-a="up">Milk</span></div>
+  <img class="bag" src="bag.png" data-t="3.40" data-a="rise" style="left:222px;top:590px;width:550px">
+</div></section>
+
+<!-- S3 DARK 6.10-8.00 -->
+<section class="scene dark" data-s="6.10" data-e="8.00" id="s3"><div class="cam">
+  <svg id="strings3" width="1080" height="1920" style="left:0;top:0"></svg>
+  <div class="center script white ca" style="top:760px;font-size:120px"><span class="w" data-t="6.10">bade</span> <span class="w" data-t="6.64">farmers</span> <span class="w" data-t="7.02">ka</span></div>
+  <div class="center bold white ca" style="top:905px;font-size:150px"><span class="w red" data-t="7.12" data-a="up">intekhab.</span></div>
+</div></section>
+
+<!-- S4 EQUATION 8.00-10.90 -->
+<section class="scene light" data-s="8.00" data-e="10.90" id="s4"><div class="cam">
+  <div class="grid" style="left:90px;top:330px;width:900px;height:1150px"></div>
+  <div class="micro center" style="top:300px"><span class="w" data-t="8.00">1 kg powder &nbsp;=&nbsp; 10 ltr milk</span></div>
+  <div class="bold ca" style="position:absolute;left:110px;top:400px;font-size:250px"><span class="w" data-t="8.00" data-a="slam">1</span><span class="w" data-t="8.64" data-a="up" style="font-size:150px"> kg</span></div>
+  <svg width="1080" height="1920" style="left:0;top:0"><path id="arrow4" d="M330 720 C 360 900, 520 960, 640 930 S 760 980, 735 1050" fill="none" stroke="#D7262E" stroke-width="10" stroke-linecap="round"/><path id="arrow4h" d="M700 1015 L738 1062 L772 1012" fill="none" stroke="#D7262E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="bold ca" style="position:absolute;right:160px;top:1060px;font-size:250px;text-align:right"><span class="w red" data-t="9.38" data-a="slam">10</span><span class="w" data-t="9.70" data-a="up" style="font-size:150px"> litre</span></div>
+  <div class="center script ca" style="top:1330px;font-size:120px"><span class="w" data-t="9.92">doodh</span> <span class="w" data-t="10.08">banta</span> <span class="w" data-t="10.42">hai</span></div>
+</div></section>
+
+<!-- S5 STATS 10.90-14.84 -->
+<section class="scene light" data-s="10.90" data-e="14.84" id="s5"><div class="cam">
+  <div class="grid" style="left:90px;top:330px;width:900px;height:1100px"></div>
+  <div class="micro center" style="top:330px"><span class="w" data-t="10.90">composition &middot; min.</span></div>
+  <div class="center bold ca" style="top:400px;font-size:330px"><span class="w red" data-t="10.90" data-a="slam" id="pct">26%</span></div>
+  <div class="center bold ca" style="top:760px;font-size:120px"><span class="w" data-t="12.10" data-a="up">butter fat</span></div>
+  <div class="center script ca" style="top:980px;font-size:118px"><span class="w" data-t="12.72">aur</span> <span class="w" data-t="13.28">protein</span></div>
+  <div class="center bold ca" style="top:1110px;font-size:120px"><span class="w red" data-t="13.88" data-a="up">bharpoor</span></div>
+  <div style="position:absolute;left:147px;top:1290px;width:700px;height:22px;border-radius:11px;background:rgba(18,18,18,.14)"><div id="bar5" style="height:100%;width:0;border-radius:11px;background:var(--red)"></div></div>
+</div></section>
+
+<!-- S6 PIN BOARD 14.84-18.06 -->
+<section class="scene dark" data-s="14.84" data-e="18.06" id="s6"><div class="cam">
+  <svg width="1080" height="1920" style="left:0;top:0"><path d="M-40 470 Q 540 620 1120 440" stroke="#b9b3a6" stroke-width="4" fill="none" opacity=".7"/><path d="M-40 980 Q 540 1110 1120 930" stroke="#b9b3a6" stroke-width="4" fill="none" opacity=".55"/></svg>
+  <div class="note" data-t="14.84" data-a="pin" data-r="-6" style="left:88px;top:470px"><div class="pin"></div><div class="em">🐄</div><div class="lb">bachre</div></div>
+  <div class="note" data-t="15.86" data-a="pin" data-r="5" style="left:600px;top:430px"><div class="pin"></div><div class="em">🐐</div><div class="lb">bakre</div></div>
+  <div class="note" data-t="16.52" data-a="pin" data-r="-3" style="left:345px;top:880px"><div class="pin"></div><div class="em">🐑</div><div class="lb">bheden</div></div>
+  <div class="center script white ca" style="top:1270px;font-size:120px"><span class="w" data-t="16.92">sab</span> <span class="w" data-t="17.30">ke</span> <span class="w" data-t="17.44">liye</span></div>
+</div></section>
+
+<!-- S7 BENEFITS 18.06-21.34 -->
+<section class="scene light" data-s="18.06" data-e="21.34" id="s7"><div class="cam">
+  <div class="grid" style="left:90px;top:330px;width:900px;height:1150px"></div>
+  <div class="micro center" style="top:340px"><span class="w" data-t="18.06">bag par likha hai</span></div>
+  <div class="center bold ca" style="top:470px;font-size:80px"><span class="w" data-t="18.06" data-a="up">wazan</span> <span class="w red" data-t="18.50" data-a="up">barhaye</span></div>
+  <div class="center bold ca" style="top:740px;font-size:80px"><span class="w" data-t="19.00" data-a="up">haddiyan</span> <span class="w red" data-t="19.38" data-a="up">mazboot</span></div>
+  <div class="center bold ca" style="top:1010px;font-size:80px"><span class="w" data-t="20.00" data-a="up">khaal par</span> <span class="w red" data-t="20.78" data-a="up">chamak</span></div>
+  <svg width="1080" height="1920" style="left:0;top:0">
+    <path class="tick" data-t="18.70" d="M290 620 C 400 640, 600 630, 720 608" stroke="#D7262E" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path class="tick" data-t="19.60" d="M200 890 C 380 910, 620 900, 790 878" stroke="#D7262E" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path class="tick" data-t="20.95" d="M210 1160 C 400 1180, 620 1170, 790 1148" stroke="#D7262E" stroke-width="9" fill="none" stroke-linecap="round"/>
+  </svg>
+</div></section>
+
+<!-- S8 DARK QUESTION 21.34-22.98 -->
+<section class="scene dark" data-s="21.34" data-e="22.98" id="s8"><div class="cam">
+  <svg id="strings8" width="1080" height="1920" style="left:0;top:0"></svg>
+  <div class="center script white ca" style="top:760px;font-size:120px"><span class="w" data-t="21.34">aur</span> <span class="w" data-t="21.68">kya</span> <span class="w" data-t="21.82">chahiye</span></div>
+  <div class="center bold white ca" style="top:905px;font-size:104px"><span class="w" data-t="22.04" data-a="up">ek</span> <span class="w red" data-t="22.14" data-a="up">farmer</span> <span class="w" data-t="22.40" data-a="up">ko?</span></div>
+</div></section>
+
+<!-- S9 END 22.98-26.00 -->
+<section class="scene light" data-s="22.98" data-e="26.10" id="s9"><div class="cam">
+  <div class="center bold" style="top:330px;font-size:300px;color:rgba(18,18,18,.10);letter-spacing:-6px"><span class="w" data-t="22.98" data-a="up">BRAND</span></div>
+  <div class="center script ca" style="top:250px"><span class="w" data-t="22.98">brand</span> <span class="w" data-t="23.68">hai</span></div>
+  <div class="center bold ca" style="top:370px;font-size:170px"><span class="w" data-t="23.80" data-a="slam">BRAND.</span></div>
+  <img class="bag" src="bag.png" data-t="22.98" data-a="rise" style="left:257px;top:610px;width:480px">
+  <div class="center script ca red" style="top:1290px;font-size:150px"><span class="w" data-t="24.42" data-a="slam">waqai.</span></div>
+</div></section>
+
+<!-- leaves (light scenes) -->
+<svg id="leaves" width="1080" height="1920" style="left:0;top:0"></svg>
+<div id="vig"></div>
+<div id="grain"></div>
+<div id="flash"></div>
+</div>
+<script>
+const CUTS=[3.28,6.10,8.00,10.90,14.84,18.06,21.34,22.98];
+const scenes=[...document.querySelectorAll('.scene')];
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x,0,1),3);
+const back=x=>{x=clamp(x,0,1);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+// seeded rng
+let seed=11;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647;};
+// constellation for s2
+(function(){const s=document.getElementById('stars');let h='';const pts=[];
+ for(let i=0;i<26;i++){const x=120+rnd()*840,y=600+rnd()*820;pts.push([x,y]);h+=`<circle cx="${x}" cy="${y}" r="${3+rnd()*4}" fill="#1a1a1a"/>`;}
+ for(let i=0;i<14;i++){const a=pts[i],b=pts[(i*7+3)%pts.length];h+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#1a1a1a" stroke-width="1.6" opacity=".6"/>`;}
+ for(let i=0;i<8;i++){const x=150+rnd()*780,y=620+rnd()*780;h+=`<path d="M${x-9} ${y}h18M${x} ${y-9}v18" stroke="#1a1a1a" stroke-width="2"/>`;}
+ s.innerHTML=h;})();
+function strings(id){const s=document.getElementById(id);let h='';
+ for(let i=0;i<5;i++){const y1=rnd()*1920,y2=rnd()*1920;h+=`<line x1="-50" y1="${y1}" x2="1130" y2="${y2}" stroke="#d9d4c7" stroke-width="${1.5+rnd()*2}" opacity="${.18+rnd()*.25}"/>`;}
+ s.innerHTML=h;}
+strings('strings3');strings('strings8');
+const leafPath='M0 85 C 90 -10, 300 -20, 420 85 C 300 190, 90 180, 0 85 Z';
+document.getElementById('leaves').innerHTML=
+ `<g id="lf1" style="filter:blur(10px)"><path d="${leafPath}" fill="#0d0d0d" opacity=".92"/></g>`+
+ `<g id="lf2" style="filter:blur(12px)"><path d="${leafPath}" fill="#0d0d0d" opacity=".9"/></g>`;
+const lf1=document.getElementById('lf1'),lf2=document.getElementById('lf2');
+const grain=document.getElementById('grain');
+
+function wordStyle(el,t){
+ const t0=parseFloat(el.dataset.t), a=el.dataset.a||'blur', p=(t-t0)/(a==='slam'?0.2:0.26);
+ if(t<t0){el.style.opacity=0;return;}
+ const q=clamp(p,0,1);
+ if(a==='slam'){const s=1.6-0.6*ease(q);el.style.transform=`scale(${s})`;el.style.filter=`blur(${(1-q)*10}px)`;el.style.opacity=clamp(q*2,0,1);}
+ else if(a==='up'){el.style.transform=`translateY(${(1-ease(q))*60}px)`;el.style.filter=`blur(${(1-q)*14}px)`;el.style.opacity=q;}
+ else if(a==='rise'){const r=clamp((t-t0)/0.7,0,1);const y=(1-back(r))*700;el.style.transform=`translateY(${y}px) rotate(${(1-ease(r))*-8}deg)`;el.style.opacity=clamp(r*3,0,1);}
+ else if(a==='pin'){const r=clamp((t-t0)/0.32,0,1);const s=1.5-0.5*back(r);el.style.transform=`rotate(${el.dataset.r}deg) scale(${s})`;el.style.opacity=clamp(r*3,0,1);}
+ else {el.style.transform=`translateY(${(1-ease(q))*24}px)`;el.style.filter=`blur(${(1-q)*16}px)`;el.style.opacity=q;}
+}
+window.seek=function(t){
+ scenes.forEach((sc,i)=>{const s=+sc.dataset.s,e=+sc.dataset.e;const on=t>=s&&t<e;sc.style.display=on?'block':'none';
+  if(!on)return; const k=(t-s)/(e-s); const cam=sc.firstElementChild;
+  // slow push + small entry punch
+  const punch=Math.max(0,1-(t-s)/0.25)*0.06; cam.style.transform=`scale(${1+0.035*k+punch})`;
+  sc.querySelectorAll('[data-t]').forEach(el=>{ if(el.classList.contains('tick')){const L=el.getTotalLength();const r=ease((t-+el.dataset.t)/0.35);el.style.strokeDasharray=L;el.style.strokeDashoffset=L*(1-r);} else wordStyle(el,t);});
+ });
+ // S1: 1 kg leaves at 1.50
+ const kg=document.getElementById('kg');const o=clamp((t-1.50)/0.18,0,1);kg.style.opacity=1-o;kg.style.transform=`translateY(${-o*120}px) scale(${1-o*0.2})`;kg.style.filter=`blur(${o*18}px)`;
+ // S4 arrow draw 9.0-9.4
+ const ar=document.getElementById('arrow4'),ah=document.getElementById('arrow4h');
+ [[ar,9.0,0.4],[ah,9.32,0.12]].forEach(([p,s,d])=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L*(1-ease((t-s)/d));});
+ // S5 counter
+ const pct=document.getElementById('pct');const c=Math.round(26*ease((t-10.9)/1.3));pct.textContent=c+'%';
+ document.getElementById('bar5').style.width=(100*ease((t-13.28)/1.1))+'%';
+ // leaves only on light scenes
+ const cur=scenes.find(sc=>t>=+sc.dataset.s&&t<+sc.dataset.e);const light=cur&&cur.classList.contains('light');
+ document.getElementById('leaves').style.display=light?'block':'none';
+ lf1.setAttribute('transform',`translate(${-150+Math.sin(t*.7)*14} ${40+Math.cos(t*.5)*10}) rotate(${28+Math.sin(t*.6)*4} 210 85)`);
+ lf2.setAttribute('transform',`translate(${820+Math.cos(t*.6)*14} ${1700+Math.sin(t*.5)*12}) rotate(${-32+Math.cos(t*.7)*4} 210 85)`);
+ // grain
+ const f=Math.floor(t*30);grain.style.background=`url(grain${f%4}.png) ${(f*37)%512}px ${(f*91)%512}px`;
+ // flash + chromatic jolt on cuts
+ let fl=0,jolt=0;CUTS.forEach(c=>{const d=t-c;if(d>=0&&d<0.16){fl=Math.max(fl,0.55*(1-d/0.16));jolt=Math.max(jolt,1-d/0.16);}});
+ document.getElementById('flash').style.opacity=fl;
+ document.getElementById('stage').style.filter=jolt>0?`drop-shadow(${-14*jolt}px 0 0 rgba(255,0,40,.5)) drop-shadow(${14*jolt}px 0 0 rgba(0,230,255,.5))`:'none';
+ return true;
+};
+window.seek(0);
+</script>
+</body></html>
