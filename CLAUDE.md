@@ -49,6 +49,9 @@ map card, product mockups on glass discs, product line-up ending, SFX recipe). M
 **NEXT VIDEO LAYOUT (owner 2026-11-20):** `styles/window-canvas/style.md`: illustration on a light canvas, the
 edited video inside rounded window(s) with label pills (from his IG reference).
 
+**WINDOW VIDEOS (owner 2026-12-03):** in window-canvas layouts make the video window bigger and put the captions
+OUTSIDE it on the grid canvas below, never on the footage (see styles/window-canvas/style.md, last section).
+
 **NEXT VIDEO CAPTIONS (owner 2026-11-19):** use `"style": "glow-stack"` (small white caps line + big glowing
 yellow Bebas hero words, words clearing from blur), styles/glow-stack/style.md.
 

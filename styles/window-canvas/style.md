@@ -21,3 +21,11 @@ How to build with our tools:
 - Small second window (picture-in-picture of another clip/moment) is not built yet: add a second-window option
   to `frames` when making the first video in this style (or use one big window + an illustration).
 - Labels: small PNG pills (urdu_text --plate yellow, or a Poppins pill) as overlays above each window.
+
+## Owner feedback 2026-12-03 (buttery-hepta, "best hai yeh video")
+- Make the video WINDOW BIGGER (use nearly the full width, ~x 0.04-0.96; the window is picture, not text).
+- Captions go OUTSIDE the window, on the grid canvas BELOW it, never on the footage (especially when the
+  footage is a close zoom on a product/label). Keep pills/labels/chips small and in the safe zone.
+- Liked: Urdu-script captions (Jameel Noori Nastaleeq small line + Aslam big glowing hero), mockups on glass
+  discs, zoom-in window transition with the route bar, warm grid canvas with product-colour blobs.
+- Engine: Video Edits/Export/buttery-hepta/mg/ (HTML time-driven page + capture.js, footage as frames).
