@@ -1,0 +1,171 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"BB";src:url("../../../../fonts/Bold Display Fonts/BebasNeue-400.ttf");}
+@font-face{font-family:"JN";src:url("../../../../fonts/Urdu Fonts/JameelNooriNastaleeq-400.ttf");}
+@font-face{font-family:"PX";font-weight:800;src:url("../../../../fonts/Subtitle Fonts/Poppins-800.ttf");}
+@font-face{font-family:"PX";font-weight:600;src:url("../../../../fonts/Subtitle Fonts/Poppins-600.ttf");}
+:root{--ink:#141414;--red:#D7262E;--bmY:#F2E35A;--bmG:#1F8A3B;--hsP:#7A2A8E;--hsY:#FFD21F;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+#stage{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#FBF8F1 0%,#F1ECE1 60%,#E6DFD0 100%)}
+#blobs div{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+#gridbg{position:absolute;inset:0;background-image:linear-gradient(rgba(20,20,20,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(20,20,20,.06) 2px,transparent 2px);background-size:90px 90px}
+.scene{position:absolute;inset:0;display:none}
+.abs{position:absolute}
+.w{display:inline-block;will-change:transform,opacity,filter}
+.plate{position:absolute;left:65px;width:864px;top:200px;height:250px;background:var(--red);border-radius:28px;box-shadow:0 18px 40px rgba(160,20,30,.35);display:flex;align-items:center;justify-content:center}
+.urdu{font-family:"JN";color:#fff;font-size:150px;line-height:1.6;direction:rtl;white-space:nowrap;margin-top:-20px}
+.prod{position:absolute;filter:drop-shadow(0 34px 34px rgba(0,0,0,.28))}
+.disc{position:absolute;border-radius:50%;background:radial-gradient(circle at 50% 35%,rgba(255,255,255,.9),rgba(255,255,255,.35) 60%,rgba(255,255,255,.1));border:2px solid rgba(255,255,255,.9);box-shadow:inset 0 -10px 30px rgba(0,0,0,.06),0 20px 50px rgba(0,0,0,.12)}
+.pill{position:absolute;font-family:"PX";font-weight:800;font-size:44px;letter-spacing:3px;padding:12px 34px;border-radius:999px;white-space:nowrap}
+.bebas{font-family:"BB";line-height:.9;white-space:nowrap}
+.win{position:absolute;left:65px;top:300px;width:864px;height:1110px;border-radius:46px;overflow:hidden;background:#000;box-shadow:0 40px 80px rgba(0,0,0,.28),0 0 0 6px #fff}
+.win img.f{position:absolute;left:50%;top:50%;width:100%;transform-origin:50% 50%}
+.shade{position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.cap{position:absolute;left:40px;right:40px;bottom:70px;text-align:center}
+.small{font-family:"PX";font-weight:800;font-size:40px;letter-spacing:6px;color:#fff;text-transform:uppercase;margin-bottom:6px;white-space:nowrap}
+.hero{display:inline-block;font-family:"BB";font-size:150px;line-height:.92;color:var(--hsY);text-shadow:0 0 24px rgba(255,210,31,.75),0 0 60px rgba(255,170,0,.45);white-space:nowrap}
+.chip{position:absolute;left:34px;height:96px;padding:0 30px 0 22px;border-radius:26px;display:flex;align-items:center;gap:18px;background:rgba(20,20,20,.42);border:2px solid rgba(255,255,255,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.chip .dot{width:22px;height:22px;border-radius:50%}
+.chip .t{font-family:"BB";font-size:66px;color:#fff;letter-spacing:1px;padding-top:6px}
+.chip .tk{font-family:"PX";font-weight:800;font-size:40px}
+.mini{position:absolute;top:36px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.28);border:2px solid rgba(255,255,255,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:center}
+.mini img{height:122px}
+.card{position:absolute;left:65px;top:330px;width:864px;height:900px;border-radius:44px;background:#fff;box-shadow:0 40px 80px rgba(0,0,0,.16);overflow:hidden}
+#grain{position:absolute;inset:0;mix-blend-mode:overlay;opacity:.10;pointer-events:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+svg{position:absolute;overflow:visible}
+</style></head>
+<body><div id="stage">
+<div id="blobs"><div style="left:-160px;top:620px;width:620px;height:620px;background:#F7E35C"></div><div style="right:-180px;top:820px;width:640px;height:640px;background:#B77BD0"></div></div>
+<div id="gridbg"></div>
+
+<!-- A HOOK 0-3.10 -->
+<section class="scene" data-s="0" data-e="3.10"><div class="cam abs" style="inset:0">
+  <div class="plate" data-t="0" data-a="plate"><div class="urdu">وزن بھی، ہاضمہ بھی</div></div>
+  <div class="disc" style="left:70px;top:980px;width:400px;height:140px"></div>
+  <div class="disc" style="left:525px;top:980px;width:400px;height:140px"></div>
+  <img class="prod" src="bm.png" data-t="-0.45" data-a="rise" style="left:90px;top:560px;width:360px">
+  <img class="prod" src="hs.png" data-t="0.40" data-a="rise" style="left:590px;top:575px;width:270px">
+  <div class="pill" data-t="0.10" data-a="pop" style="left:150px;top:500px;background:var(--bmY);color:#1d5e2a">WAZAN</div>
+  <div class="pill" data-t="0.92" data-a="pop" style="left:600px;top:500px;background:var(--hsP);color:var(--hsY)">HAZMA</div>
+  <div class="abs bebas" style="left:65px;width:864px;top:1190px;text-align:center;font-size:150px;color:var(--ink)"><span class="w" data-t="1.78" data-a="up">EK</span> <span class="w" data-t="2.32" data-a="up" style="color:var(--red)">SAATH!</span></div>
+</div></section>
+
+<!-- B MAP 3.10-4.86 -->
+<section class="scene" data-s="3.10" data-e="4.86"><div class="cam abs" style="inset:0">
+  <div class="card" data-t="3.10" data-a="card">
+    <div class="abs" style="left:48px;top:44px;font-family:PX;font-weight:600;font-size:30px;letter-spacing:6px;color:#666"><span style="display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--red);margin-right:12px;vertical-align:2px" id="live"></span>DISPATCH · LIVE</div>
+    <div class="abs" style="left:48px;top:92px;font-family:PX;font-weight:800;font-size:64px;color:var(--ink);letter-spacing:-1px">Karachi <span style="color:var(--red)">→</span> Faisalabad</div>
+    <svg width="864" height="900" style="left:0;top:0"><g transform="translate(43,105) scale(0.9)">
+      <defs><pattern id="mg" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#EEE9DF" stroke-width="2"/></pattern></defs>
+      <rect x="0" y="200" width="864" height="700" fill="url(#mg)"/>
+      <path d="M210 880 C 260 760, 330 700, 360 620 S 470 450, 560 380 S 700 250, 730 230 L 760 180 L 640 120 L 520 230 L 420 320 L 300 470 L 200 600 L 130 760 Z" fill="#F3EEE2" stroke="#DCD3C0" stroke-width="3" opacity=".9"/>
+      <path id="route" d="M240 780 C 330 700, 360 560, 440 480 S 560 330, 610 270" fill="none" stroke="#D7262E" stroke-width="9" stroke-linecap="round" stroke-dasharray="1 22"/>
+      <path id="routeDraw" d="M240 780 C 330 700, 360 560, 440 480 S 560 330, 610 270" fill="none" stroke="#D7262E" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="240" cy="780" r="20" fill="#141414"/><circle cx="240" cy="780" r="8" fill="#fff"/>
+      <g id="pinF"><path d="M610 270 c -34 0,-50 -26,-50 -48 a50 50 0 0 1 100 0 c 0 22,-16 48,-50 48 z" transform="translate(0,-40)" fill="#D7262E"/><circle cx="610" cy="182" r="16" fill="#fff"/></g>
+      <text x="270" y="830" font-family="PX" font-weight="800" font-size="40" fill="#141414">KARACHI</text>
+      <text x="590" y="360" font-family="PX" font-weight="800" font-size="40" fill="#141414">FAISALABAD</text>
+    </g></svg>
+    <div id="truck" class="abs" style="font-size:84px;left:0;top:0">🚚</div>
+  </div>
+  <div class="abs" style="left:65px;width:864px;top:1260px;text-align:center;font-family:PX;font-weight:800;font-size:58px;color:var(--ink)"><span class="w" data-t="3.16">Karachi</span> <span class="w" data-t="3.66">se</span> <span class="w" data-t="3.82" style="color:var(--red)">Faisalabad</span> <span class="w" data-t="4.38">ja raha hai</span></div>
+</div></section>
+
+<!-- C WINDOW 4.86-17.15 -->
+<section class="scene" data-s="4.86" data-e="17.15"><div class="cam abs" style="inset:0">
+  <div class="win" data-t="4.86" data-a="card">
+    <img class="f" id="foot" src="clip/c0001.jpg">
+    <div class="shade"></div>
+    <div class="mini" data-t="6.48" data-a="pop" style="right:200px"><img src="bm.png"></div>
+    <div class="mini" data-t="7.46" data-a="pop" style="right:34px"><img src="hs.png"></div>
+    <div class="chip" data-t="9.56" data-a="slide" style="top:40px"><div class="dot" style="background:var(--bmY)"></div><div class="t">WAZAN</div><div class="tk" style="color:var(--bmY)">↑</div></div>
+    <div class="chip" data-t="10.48" data-a="slide" style="top:156px"><div class="dot" style="background:var(--bmY)"></div><div class="t">GOLAAI</div><div class="tk" style="color:var(--bmY)">✓</div></div>
+    <div class="chip" data-t="11.58" data-a="slide" style="top:272px"><div class="dot" style="background:var(--bmY)"></div><div class="t">CHAMAK</div><div class="tk" style="color:var(--bmY)">✓</div></div>
+    <div class="chip" data-t="13.70" data-a="slide" style="top:40px"><div class="dot" style="background:#C77BE0"></div><div class="t">HAZMA</div><div class="tk" style="color:#E2A8F5">✓</div></div>
+    <div class="chip" data-t="15.28" data-a="slide" style="top:156px"><div class="dot" style="background:#C77BE0"></div><div class="t">WANDA HAZAM</div><div class="tk" style="color:#E2A8F5">✓</div></div>
+    <div id="caps"></div>
+  </div>
+  <div class="pill" id="label" style="left:65px;top:236px;background:var(--hsY);color:var(--ink);font-size:36px;padding:10px 28px">TANVEER BHAI · FAISALABAD</div>
+</div></section>
+
+<!-- D END 17.15-20.40 -->
+<section class="scene" data-s="17.15" data-e="20.40"><div class="cam abs" style="inset:0">
+  <div class="abs" style="left:65px;width:864px;top:250px;text-align:center;font-family:PX;font-weight:800;font-size:46px;letter-spacing:8px;color:#555"><span class="w" data-t="17.20">FARMER</span> <span class="w" data-t="17.74">KE</span> <span class="w" data-t="17.90">MASAIL</span></div>
+  <div class="abs bebas" style="left:65px;width:864px;top:330px;text-align:center;font-size:180px;color:var(--ink)"><span class="w" data-t="18.20" data-a="slam" style="color:var(--red)">HAL</span> <span class="w" data-t="18.40" data-a="slam">HO GAYE!</span></div>
+  <div class="disc" style="left:110px;top:1180px;width:780px;height:170px"></div>
+  <img class="prod" src="bm.png" data-t="17.15" data-a="rise" style="left:140px;top:640px;width:420px">
+  <img class="prod" src="hs.png" data-t="17.35" data-a="rise" style="left:570px;top:700px;width:300px">
+  <div class="abs" style="left:65px;width:864px;top:1385px;text-align:center;font-family:PX;font-weight:600;font-size:34px;letter-spacing:7px;color:#666"><span class="w" data-t="18.60">BUTTERY MILK &nbsp;·&nbsp; HEPTA SEF</span></div>
+</div></section>
+
+<div id="grain"></div><div id="flash"></div>
+</div>
+<script>
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x,0,1),3);
+const back=x=>{x=clamp(x,0,1);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+const scenes=[...document.querySelectorAll('.scene')];
+const CUTS=[3.10,4.86,8.26,12.68,17.15];
+// glow-stack caption groups: [start,end,[[word,t]...small],[[word,t]...hero]]
+const G=[
+ [4.86,6.42,[['hamare',4.86]],[['Tanveer',5.28],['bhai',5.76],['ko',6.04]]],
+ [6.42,8.22,[['Buttery',6.48],['Milk',6.88],['aur',7.22]],[['Hepta',7.46],['Sef',7.84]]],
+ [8.22,10.44,[['Buttery',8.26],['Milk',8.84],['daba',9.06],['ke',9.44]],[['wazan',9.56],['barhata',9.80],['hai',10.20]]],
+ [10.44,12.62,[['golaai',10.48],['bhi',11.04],['aayegi',11.14]],[['chamak',11.58],['bhi',11.98],['aayegi',12.14]]],
+ [12.62,14.86,[['aur',12.68],['Hepta',13.00],['Sef',13.40]],[['hazma',13.70],['karwata',14.14],['hai',14.52]]],
+ [14.86,17.15,[['jo',14.90],['wanda',15.28],['do',15.68]],[['achi',15.88],['tarah',16.44],['hazam',16.62],['ho',16.92]]],
+];
+const caps=document.getElementById('caps');
+caps.innerHTML=G.map((g,i)=>`<div class="cap" id="g${i}"><div class="small">${g[2].map(w=>`<span class="w" data-t="${w[1]}">${w[0]}</span>`).join(' ')}</div><div class="hero">${g[3].map(w=>`<span class="w" data-t="${w[1]}">${w[0].toUpperCase()}</span>`).join(' ')}</div></div>`).join('');
+// fit hero rows to width
+document.fonts.ready.then(()=>{});
+function fit1(i){const h=document.querySelector(`#g${i} .hero`);if(h.dataset.fit)return;let s=150;h.style.fontSize=s+'px';while(h.offsetWidth>770&&s>60){s-=4;h.style.fontSize=s+'px';}h.dataset.fit=s;}
+// footage map: [t0,t1,c0,c1]
+const SEG=[[4.86,8.26,0.0,3.4],[8.26,12.68,5.4,8.9],[12.68,17.15,9.0,14.3]];
+const foot=document.getElementById('foot');const lab=document.getElementById('label');
+const LAB=[[4.86,'TANVEER BHAI · FAISALABAD','var(--hsY)','#141414'],[8.26,'BUTTERY MILK','var(--bmY)','#1d5e2a'],[12.68,'HEPTA SEF','var(--hsP)','var(--hsY)']];
+function wstyle(el,t){
+ const t0=+el.dataset.t,a=el.dataset.a||'blur';
+ if(t<t0){
+   if(el.closest('.cap')&&!a.match(/slam/)){el.style.opacity=.22;el.style.filter='blur(6px)';el.style.transform='none';} else el.style.opacity=0;
+   return;}
+ const q=clamp((t-t0)/0.25,0,1);
+ if(a==='slam'){el.style.transform=`scale(${1.5-0.5*ease(q)})`;el.style.filter=`blur(${(1-q)*8}px)`;el.style.opacity=clamp(q*2,0,1);}
+ else if(a==='up'){el.style.transform=`translateY(${(1-ease(q))*50}px)`;el.style.filter=`blur(${(1-q)*12}px)`;el.style.opacity=q;}
+ else if(a==='rise'){const r=clamp((t-t0)/0.6,0,1);el.style.transform=`translateY(${(1-back(r))*520}px)`;el.style.opacity=clamp(r*3,0,1);}
+ else if(a==='pop'){const r=clamp((t-t0)/0.3,0,1);el.style.transform=`scale(${0.4+0.6*back(r)})`;el.style.opacity=clamp(r*3,0,1);}
+ else if(a==='slide'){const r=clamp((t-t0)/0.3,0,1);el.style.transform=`translateX(${(1-back(r))*-380}px)`;el.style.opacity=clamp(r*2.5,0,1);}
+ else if(a==='card'){const r=clamp((t-t0)/0.4,0,1);el.style.transform=`translateY(${(1-ease(r))*140}px) scale(${0.92+0.08*ease(r)})`;el.style.opacity=clamp(r*2.5,0,1);}
+ else if(a==='plate'){el.style.opacity=1;el.style.transform=`scale(${1+0.04*Math.max(0,1-t/0.3)})`;}
+ else {el.style.opacity=q;el.style.filter=`blur(${(1-q)*8}px)`;el.style.transform='none';}
+}
+window.seek=function(t){
+ scenes.forEach(sc=>{const s=+sc.dataset.s,e=+sc.dataset.e,on=t>=s&&t<e;sc.style.display=on?'block':'none';if(!on)return;
+  const k=(t-s)/(e-s);sc.firstElementChild.style.transform=`scale(${1+0.025*k})`;
+  sc.querySelectorAll('[data-t]').forEach(el=>wstyle(el,t));});
+ // captions groups visibility
+ G.forEach((g,i)=>{const el=document.getElementById('g'+i);const on=t>=g[0]&&t<g[1];el.style.display=on?'block':'none';
+   if(on){const q=clamp((t-g[0])/0.2,0,1);el.style.opacity=q;fit1(i);}});
+ // chips: buttery chips leave at 12.68
+ document.querySelectorAll('.chip').forEach(c=>{const t0=+c.dataset.t;const leave=t0<12.68?12.60:99;if(t>=leave)c.style.opacity=0;});
+ // footage
+ const sg=SEG.find(s=>t>=s[0]&&t<s[1])||SEG[0];const ct=sg[2]+(clamp(t,sg[0],sg[1])-sg[0])*(sg[3]-sg[2])/(sg[1]-sg[0]);
+ const fi=clamp(Math.round(ct*30)+1,1,446);const src=`clip/c${String(fi).padStart(4,'0')}.jpg`;if(!foot.src.endsWith(src))foot.src=src;
+ const zk=(t-sg[0])/(sg[1]-sg[0]);const punch=Math.max(0,1-(t-sg[0])/0.3)*0.08;foot.style.transform=`translate(-50%,-50%) scale(${1.04+0.06*zk+punch})`;
+ const L=[...LAB].reverse().find(l=>t>=l[0])||LAB[0];lab.textContent=L[1];lab.style.background=L[2];lab.style.color=L[3];
+ const lq=clamp((t-L[0])/0.3,0,1);lab.style.transform=`translateY(${(1-back(lq))*30}px)`;lab.style.opacity=clamp(lq*3,0,1);
+ // map: route + truck
+ const rd=document.getElementById('routeDraw');if(rd){const Lr=rd.getTotalLength();const r=ease((t-3.2)/1.4);rd.style.strokeDasharray=Lr;rd.style.strokeDashoffset=Lr*(1-r);
+  const p=rd.getPointAtLength(Lr*r);const tr=document.getElementById('truck');tr.style.transform=`translate(${p.x*0.9+43-48}px,${p.y*0.9+105-80}px) scaleX(-1)`;
+  document.getElementById('pinF').style.transform=`translateY(${(1-back(clamp((t-4.4)/0.3,0,1)))*-60}px)`;document.getElementById('pinF').style.opacity=t>4.4?1:0;
+  document.getElementById('live').style.opacity=0.4+0.6*Math.abs(Math.sin(t*5));}
+ const f=Math.floor(t*30);document.getElementById('grain').style.background=`url(grain${f%4}.png) ${(f*37)%512}px ${(f*91)%512}px`;
+ let fl=0;CUTS.forEach(c=>{const d=t-c;if(d>=0&&d<0.14)fl=Math.max(fl,0.5*(1-d/0.14));});document.getElementById('flash').style.opacity=fl;
+ return new Promise(r=>{if(foot.complete)r(true);else foot.onload=()=>r(true);});
+};
+window.seek(0);
+</script>
+</body></html>
