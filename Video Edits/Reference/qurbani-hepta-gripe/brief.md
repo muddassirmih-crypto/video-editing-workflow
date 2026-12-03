@@ -46,3 +46,4 @@
 - Look: same as the earlier videos made in the Owais797-maker repo (animations, transitions, motion
   graphics) = LOCKED HOUSE STYLE v2 (styles/bold-clean, master: Export/three-products).
 - Owner picked SCRIPT 2 (question hook: 'Wanda poora khila rahe hain, phir bhi jaanwar pe lag nahi raha?'). Heading: pending.
+- Heading chosen: 'ونڈا جسم پر کیوں نہیں لگتا؟' (white on red plate, frame 1). Waiting for voice.
