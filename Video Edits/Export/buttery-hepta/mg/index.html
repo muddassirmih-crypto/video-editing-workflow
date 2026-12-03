@@ -43,7 +43,7 @@ svg{position:absolute;overflow:visible}
 <div id="gridbg"></div>
 
 <!-- A HOOK 0-3.10 -->
-<section class="scene" data-s="0" data-e="3.10"><div class="cam abs" style="inset:0">
+<section class="scene" id="sA" data-s="0" data-e="3.10"><div class="cam abs" style="inset:0">
   <div class="plate" data-t="0" data-a="plate"><div class="urdu">وزن بھی، ہاضمہ بھی</div></div>
   <div class="disc" style="left:70px;top:980px;width:400px;height:140px"></div>
   <div class="disc" style="left:525px;top:980px;width:400px;height:140px"></div>
@@ -54,32 +54,19 @@ svg{position:absolute;overflow:visible}
   <div class="abs" style="left:65px;width:864px;top:1150px;text-align:center;font-family:AS;font-size:150px;line-height:1.3;color:var(--ink);direction:rtl;word-spacing:20px"><span class="w" data-t="1.78" data-a="up">ایک</span> <span class="w" data-t="2.32" data-a="up" style="color:var(--red)">ساتھ!</span></div>
 </div></section>
 
-<!-- B MAP 3.10-4.86 -->
-<section class="scene" data-s="3.10" data-e="4.86"><div class="cam abs" style="inset:0">
-  <div class="card" data-t="3.10" data-a="card">
-    <div class="abs" style="left:48px;top:44px;font-family:PX;font-weight:600;font-size:30px;letter-spacing:6px;color:#666"><span style="display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--red);margin-right:12px;vertical-align:2px" id="live"></span><span style="font-family:JN;font-size:44px;letter-spacing:0">مال روانہ</span></div>
-    <div class="abs" style="left:48px;top:84px;font-family:AS;font-size:70px;line-height:1.3;color:var(--ink);direction:rtl;word-spacing:12px">کراچی <span style="color:var(--red)">سے</span> فیصل آباد</div>
-    <svg width="864" height="900" style="left:0;top:0"><g transform="translate(43,105) scale(0.9)">
-      <defs><pattern id="mg" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#EEE9DF" stroke-width="2"/></pattern></defs>
-      <rect x="0" y="200" width="864" height="700" fill="url(#mg)"/>
-      <path d="M210 880 C 260 760, 330 700, 360 620 S 470 450, 560 380 S 700 250, 730 230 L 760 180 L 640 120 L 520 230 L 420 320 L 300 470 L 200 600 L 130 760 Z" fill="#F3EEE2" stroke="#DCD3C0" stroke-width="3" opacity=".9"/>
-      <path id="route" d="M240 780 C 330 700, 360 560, 440 480 S 560 330, 610 270" fill="none" stroke="#D7262E" stroke-width="9" stroke-linecap="round" stroke-dasharray="1 22"/>
-      <path id="routeDraw" d="M240 780 C 330 700, 360 560, 440 480 S 560 330, 610 270" fill="none" stroke="#D7262E" stroke-width="9" stroke-linecap="round"/>
-      <circle cx="240" cy="780" r="20" fill="#141414"/><circle cx="240" cy="780" r="8" fill="#fff"/>
-      <g id="pinF"><path d="M610 270 c -34 0,-50 -26,-50 -48 a50 50 0 0 1 100 0 c 0 22,-16 48,-50 48 z" transform="translate(0,-40)" fill="#D7262E"/><circle cx="610" cy="182" r="16" fill="#fff"/></g>
-      <text x="270" y="830" font-family="AS" font-size="50" fill="#141414">کراچی</text>
-      <text x="590" y="360" font-family="AS" font-size="50" fill="#141414">فیصل آباد</text>
-    </g></svg>
-    <div id="truck" class="abs" style="font-size:84px;left:0;top:0">🚚</div>
-  </div>
-  <div class="abs" style="left:65px;width:864px;top:1250px;text-align:center;font-family:JN;font-size:92px;line-height:1.6;color:var(--ink);direction:rtl"><span class="w" data-t="3.16">کراچی</span> <span class="w" data-t="3.66">سے</span> <span class="w" data-t="3.82" style="color:var(--red)">فیصل آباد</span> <span class="w" data-t="4.38">جا رہا ہے</span></div>
-</div></section>
-
 <!-- C WINDOW 4.86-17.15 -->
-<section class="scene" data-s="4.86" data-e="17.15"><div class="cam abs" style="inset:0">
-  <div class="win" data-t="4.86" data-a="card">
+<section class="scene" data-s="3.10" data-e="17.15"><div class="cam abs" style="inset:0">
+  <div class="win" data-t="3.10" data-a="zoom">
     <img class="f" id="foot" src="clip/c0001.jpg">
     <div class="shade"></div>
+    <div id="routebar" style="position:absolute;left:34px;right:34px;top:34px;height:130px;border-radius:30px;background:rgba(20,20,20,.5);border:2px solid rgba(255,255,255,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)">
+      <div style="position:absolute;right:30px;top:14px;font-family:AS;font-size:58px;color:#fff">کراچی</div>
+      <div style="position:absolute;left:30px;top:14px;font-family:AS;font-size:58px;color:var(--hsY)">فیصل آباد</div>
+      <div style="position:absolute;left:330px;right:200px;top:64px;height:0;border-top:5px dashed rgba(255,255,255,.55)"></div>
+      <div id="rfill" style="position:absolute;right:200px;top:62px;height:9px;width:0;border-radius:5px;background:var(--red)"></div>
+      <div id="rtruck" style="position:absolute;top:20px;font-size:64px;right:170px">🚚</div>
+      <div id="rpin" style="position:absolute;left:272px;top:14px;width:46px;height:46px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--red);opacity:0"></div>
+    </div>
     <div class="mini" data-t="6.48" data-a="pop" style="left:34px"><img src="bm.png"></div>
     <div class="mini" data-t="7.46" data-a="pop" style="left:200px"><img src="hs.png"></div>
     <div class="chip" data-t="9.56" data-a="slideR" style="top:40px"><div class="dot" style="background:var(--bmY)"></div><div class="t">وزن</div><div class="tk" style="color:var(--bmY)">↑</div></div>
@@ -109,9 +96,10 @@ const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const ease=x=>1-Math.pow(1-clamp(x,0,1),3);
 const back=x=>{x=clamp(x,0,1);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
 const scenes=[...document.querySelectorAll('.scene')];
-const CUTS=[3.10,4.86,8.26,12.68,17.15];
+const CUTS=[8.26,12.68,17.15];
 // glow-stack caption groups: [start,end,[[word,t]...small],[[word,t]...hero]]
 const G=[
+ [3.10,4.86,[['کراچی',3.16],['سے',3.66]],[['فیصل',3.82],['آباد',4.28],['جا',4.38],['رہا',4.52],['ہے',4.68]]],
  [4.86,6.42,[['ہمارے',4.86]],[['تنویر',5.28],['بھائی',5.76],['کو',6.04]]],
  [6.42,8.22,[['بٹری',6.48],['مِلک',6.88],['اور',7.22]],[['ہیپٹا',7.46],['سیف',7.84]]],
  [8.22,10.44,[['بٹری',8.26],['مِلک',8.84],['دبا',9.06],['کے',9.44]],[['وزن',9.56],['بڑھاتا',9.80],['ہے',10.20]]],
@@ -125,7 +113,7 @@ caps.innerHTML=G.map((g,i)=>`<div class="cap" id="g${i}"><div class="small">${g[
 document.fonts.ready.then(()=>{});
 function fit1(i){const h=document.querySelector(`#g${i} .hero`);if(h.dataset.fit)return;const sm=document.querySelector(`#g${i} .small`);let z=84;sm.style.fontSize=z+'px';while(sm.scrollWidth>sm.clientWidth&&z>50){z-=4;sm.style.fontSize=z+'px';}let s=150;h.style.fontSize=s+'px';while(h.offsetWidth>770&&s>60){s-=4;h.style.fontSize=s+'px';}h.dataset.fit=s;}
 // footage map: [t0,t1,c0,c1]
-const SEG=[[4.86,8.26,0.0,3.4],[8.26,12.68,5.4,8.9],[12.68,17.15,9.0,14.3]];
+const SEG=[[3.10,8.26,0.0,5.1],[8.26,12.68,5.4,8.9],[12.68,17.15,9.0,14.3]];
 const foot=document.getElementById('foot');const lab=document.getElementById('label');
 const LAB=[[4.86,'تنویر بھائی · فیصل آباد','var(--hsY)','#141414'],[8.26,'بٹری مِلک','var(--bmY)','#1d5e2a'],[12.68,'ہیپٹا سیف','var(--hsP)','var(--hsY)']];
 function wstyle(el,t){
@@ -139,6 +127,7 @@ function wstyle(el,t){
  else if(a==='rise'){const r=clamp((t-t0)/0.6,0,1);el.style.transform=`translateY(${(1-back(r))*520}px)`;el.style.opacity=clamp(r*3,0,1);}
  else if(a==='pop'){const r=clamp((t-t0)/0.3,0,1);el.style.transform=`scale(${0.4+0.6*back(r)})`;el.style.opacity=clamp(r*3,0,1);}
  else if(a==='slideR'){const r=clamp((t-t0)/0.3,0,1);el.style.transform=`translateX(${(1-back(r))*380}px)`;el.style.opacity=clamp(r*2.5,0,1);}
+ else if(a==='zoom'){const r=clamp((t-t0)/0.5,0,1);const e=ease(r);el.style.transform=`scale(${0.42+0.58*e}) rotate(${(1-e)*-4}deg)`;el.style.opacity=clamp(r*3,0,1);el.style.filter=`blur(${(1-r)*10}px)`;}
  else if(a==='card'){const r=clamp((t-t0)/0.4,0,1);el.style.transform=`translateY(${(1-ease(r))*140}px) scale(${0.92+0.08*ease(r)})`;el.style.opacity=clamp(r*2.5,0,1);}
  else if(a==='plate'){el.style.opacity=1;el.style.transform=`scale(${1+0.04*Math.max(0,1-t/0.3)})`;}
  else {el.style.opacity=q;el.style.filter=`blur(${(1-q)*8}px)`;el.style.transform='none';}
@@ -156,8 +145,14 @@ window.seek=function(t){
  const sg=SEG.find(s=>t>=s[0]&&t<s[1])||SEG[0];const ct=sg[2]+(clamp(t,sg[0],sg[1])-sg[0])*(sg[3]-sg[2])/(sg[1]-sg[0]);
  const fi=clamp(Math.round(ct*30)+1,1,446);const src=`clip/c${String(fi).padStart(4,'0')}.jpg`;if(!foot.src.endsWith(src))foot.src=src;
  const zk=(t-sg[0])/(sg[1]-sg[0]);const punch=Math.max(0,1-(t-sg[0])/0.3)*0.08;foot.style.transform=`translate(-50%,-50%) scale(${1.04+0.06*zk+punch})`;
- const L=[...LAB].reverse().find(l=>t>=l[0])||LAB[0];lab.textContent=L[1];lab.style.background=L[2];lab.style.color=L[3];
+ const L=[...LAB].reverse().find(l=>t>=l[0])||LAB[0];lab.style.display=t<4.86?'none':'block';lab.textContent=L[1];lab.style.background=L[2];lab.style.color=L[3];
  const lq=clamp((t-L[0])/0.3,0,1);lab.style.transform=`translateY(${(1-back(lq))*30}px)`;lab.style.opacity=clamp(lq*3,0,1);
+ // route bar
+ {const rb=document.getElementById('routebar');const pr=ease((t-3.35)/1.25);const tr=document.getElementById('rtruck');tr.style.right=(170+pr*215)+'px';document.getElementById('rfill').style.width=(pr*254)+'px';
+  const pp=clamp((t-4.55)/0.25,0,1);document.getElementById('rpin').style.opacity=pp;document.getElementById('rpin').style.transform=`translateY(${(1-back(pp))*-40}px) rotate(-45deg)`;
+  const inq=clamp((t-3.35)/0.3,0,1),outq=clamp((t-4.75)/0.25,0,1);rb.style.opacity=inq*(1-outq);rb.style.transform=`translateY(${(1-ease(inq))*-40 - outq*30}px)`;}
+ // hook exit
+ if(t>2.8&&t<3.1){const q=ease((t-2.8)/0.3);document.querySelectorAll('#sA .prod,#sA .disc,#sA .pill').forEach(el=>{const dx=parseFloat(el.style.left)<500?-1:1;el.style.transform+=` translateX(${dx*q*700}px)`;el.style.opacity=1-q;});const pl=document.querySelector('#sA .plate');pl.style.transform=`translateY(${-q*300}px)`;}
  // map: route + truck
  const rd=document.getElementById('routeDraw');if(rd){const Lr=rd.getTotalLength();const r=ease((t-3.2)/1.4);rd.style.strokeDasharray=Lr;rd.style.strokeDashoffset=Lr*(1-r);
   const p=rd.getPointAtLength(Lr*r);const tr=document.getElementById('truck');tr.style.transform=`translate(${p.x*0.9+43-48}px,${p.y*0.9+105-80}px) scaleX(-1)`;
