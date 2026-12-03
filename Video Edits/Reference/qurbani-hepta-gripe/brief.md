@@ -38,3 +38,10 @@
 - رنگ / لُک (گرم، ٹھنڈا، زیادہ رنگین، سیاہ و سفید...):
 - لوگو یا واٹر مارک:
 - آخری تاریخ:
+
+## Owner brief (2026-12-03)
+- Product reel: Hepta Sef + Gripe Water for qurbani animals. Footage: Raw/qurbani-hepta-gripe/clip1-4.
+- Voice: owner makes it in Google AI Studio from the script we write (3 options sent: gripe water morning
+  nihar munh, Hepta Sef 30 min before evening wanda, digestion -> wanda lagta hai jism pe).
+- Look: same as the earlier videos made in the Owais797-maker repo (animations, transitions, motion
+  graphics) = LOCKED HOUSE STYLE v2 (styles/bold-clean, master: Export/three-products).
