@@ -60,7 +60,7 @@
       "in": 0,
       "out": 1.68,
       "mute": true,
-      "description": "'Jaanwar fresh': healthy bull walking to camera",
+      "description": "'Jaanwar fresh': healthy bull walking to camera, clean frame (no widget over the face)",
       "motion": {
         "type": "zoom_in",
         "amount": 0.05
@@ -171,7 +171,7 @@
       "start": 6.72,
       "end": 7.7,
       "x": 0.5,
-      "y": 0.45,
+      "y": 0.42,
       "width": 0.26,
       "animation": "rise"
     },
@@ -241,7 +241,7 @@
     },
     {
       "x": 0.5,
-      "y": 0.45,
+      "y": 0.42,
       "w": 0.4,
       "h": 0.225,
       "radius": 0.5,
@@ -268,28 +268,6 @@
       "x": 0.5,
       "y": 0.2,
       "w": 0.8,
-      "h": 0.15
-    },
-    {
-      "tint_color": "#FFFFFF",
-      "tint": 0.62,
-      "border_color": "#FFFFFF",
-      "border": 0.7,
-      "brightness": 0.05,
-      "saturation": 1.0,
-      "text_color": "#111111",
-      "sub_color": "#4A4A4A",
-      "value_font": "Anton",
-      "value_size": 0.46,
-      "pad": 0.12,
-      "label": "✓ Natija",
-      "value": "JAANWAR FRESH",
-      "dot": "#3BD16F",
-      "start": 9.95,
-      "end": 11.6,
-      "x": 0.5,
-      "y": 0.19,
-      "w": 0.72,
       "h": 0.15
     },
     {
@@ -468,11 +446,6 @@
       "sound": "glitch",
       "at": 9.38,
       "volume": 0.28
-    },
-    {
-      "sound": "ding",
-      "at": 10.0,
-      "volume": 0.22
     },
     {
       "sound": "whoosh_fast",
