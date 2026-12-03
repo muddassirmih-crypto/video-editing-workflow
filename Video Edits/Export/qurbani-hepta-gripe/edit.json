@@ -3,7 +3,7 @@
   "style": "bold-clean",
   "title": "Qurbani: Gripe Water + Hepta Sef",
   "summary": "Voice-over (Google AI Studio, script 2): wanda jism par kyun nahi lagta? Haazma. Subah Gripe Water, shaam wanday se pehle Hepta Sef. Qurbani ke jaanwar ke liye 2 kamaal cheezein.",
-  "reference_notes": "LOCKED HOUSE LOOK v2 (three-products) + urdu-hook frame 1 (white on red plate). New this time: glossy icon tiles for gas/afara/badhazmi and bhook/haazma; no map (no city).",
+  "reference_notes": "LOCKED HOUSE LOOK v2 (three-products) + urdu-hook frame 1 (white on red plate). Owner: no emoji; heading Noori + Aslam on a LIGHT BLUE plate (#2F7DD6, red hurt the eyes). No map (no city).",
   "shots": [
     {
       "src": "clip2.mp4",
@@ -49,7 +49,7 @@
       "in": 3.9,
       "out": 6.12,
       "mute": true,
-      "description": "'Gas, afara, badhazmi khatam': three blue tiles pop in a row, glitch on 'khatam'",
+      "description": "'Gas, afara, badhazmi khatam': widget BADHAZMI KHATAM, glitch on 'khatam'",
       "motion": {
         "type": "zoom_out",
         "amount": 0.06
@@ -99,7 +99,7 @@
       "in": 6.1,
       "out": 8.3,
       "mute": true,
-      "description": "'Bhook behtar, haazma zabardast': cattle eating, two purple tiles",
+      "description": "'Bhook behtar, haazma zabardast': cattle eating, widget BHOOK + HAAZMA",
       "motion": {
         "type": "zoom_in",
         "amount": 0.05
@@ -174,51 +174,6 @@
       "y": 0.45,
       "width": 0.26,
       "animation": "rise"
-    },
-    {
-      "file": "Video Edits/Raw/qurbani-hepta-gripe/tile-gas.png",
-      "start": 7.7,
-      "end": 9.92,
-      "x": 0.27,
-      "y": 0.3,
-      "width": 0.2,
-      "animation": "pop"
-    },
-    {
-      "file": "Video Edits/Raw/qurbani-hepta-gripe/tile-afara.png",
-      "start": 8.32,
-      "end": 9.92,
-      "x": 0.5,
-      "y": 0.3,
-      "width": 0.2,
-      "animation": "pop"
-    },
-    {
-      "file": "Video Edits/Raw/qurbani-hepta-gripe/tile-badhazmi.png",
-      "start": 8.9,
-      "end": 9.92,
-      "x": 0.73,
-      "y": 0.3,
-      "width": 0.2,
-      "animation": "pop"
-    },
-    {
-      "file": "Video Edits/Raw/qurbani-hepta-gripe/tile-bhook.png",
-      "start": 14.56,
-      "end": 16.76,
-      "x": 0.36,
-      "y": 0.3,
-      "width": 0.22,
-      "animation": "pop"
-    },
-    {
-      "file": "Video Edits/Raw/qurbani-hepta-gripe/tile-haazma.png",
-      "start": 15.46,
-      "end": 16.76,
-      "x": 0.64,
-      "y": 0.3,
-      "width": 0.22,
-      "animation": "pop"
     },
     {
       "file": "Video Edits/Raw/bacha-hairan/gripe-water-mockup-cutout.png",
@@ -305,6 +260,28 @@
       "value_font": "Anton",
       "value_size": 0.46,
       "pad": 0.12,
+      "label": "Gas · Afara",
+      "value": "BADHAZMI KHATAM",
+      "dot": "#1E5FC8",
+      "start": 7.72,
+      "end": 9.92,
+      "x": 0.5,
+      "y": 0.2,
+      "w": 0.8,
+      "h": 0.15
+    },
+    {
+      "tint_color": "#FFFFFF",
+      "tint": 0.62,
+      "border_color": "#FFFFFF",
+      "border": 0.7,
+      "brightness": 0.05,
+      "saturation": 1.0,
+      "text_color": "#111111",
+      "sub_color": "#4A4A4A",
+      "value_font": "Anton",
+      "value_size": 0.46,
+      "pad": 0.12,
       "label": "✓ Natija",
       "value": "JAANWAR FRESH",
       "dot": "#3BD16F",
@@ -360,13 +337,26 @@
       "h": 0.15
     },
     {
+      "tint_color": "#FFFFFF",
+      "tint": 0.62,
+      "border_color": "#FFFFFF",
+      "border": 0.7,
+      "brightness": 0.05,
+      "saturation": 1.0,
+      "text_color": "#111111",
+      "sub_color": "#4A4A4A",
+      "value_font": "Anton",
+      "value_size": 0.46,
+      "pad": 0.12,
+      "label": "Hepta Sef ka faida",
+      "value": "BHOOK + HAAZMA",
+      "dot": "#8E2A9B",
+      "start": 14.58,
+      "end": 16.76,
       "x": 0.5,
-      "y": 0.47,
-      "w": 0.92,
-      "h": 0.27,
-      "radius": 0.12,
-      "start": 19.9,
-      "end": 22.96
+      "y": 0.2,
+      "w": 0.76,
+      "h": 0.15
     },
     {
       "tint_color": "#FFFFFF",
@@ -390,6 +380,15 @@
       "w": 0.8,
       "h": 0.19,
       "sub": "Gripe Water · Hepta Sef"
+    },
+    {
+      "x": 0.5,
+      "y": 0.47,
+      "w": 0.92,
+      "h": 0.27,
+      "radius": 0.12,
+      "start": 19.9,
+      "end": 22.96
     }
   ],
   "backdrop": [
@@ -461,19 +460,9 @@
       "volume": 0.35
     },
     {
-      "sound": "pop",
-      "at": 7.72,
-      "volume": 0.33
-    },
-    {
-      "sound": "pop",
-      "at": 8.34,
-      "volume": 0.33
-    },
-    {
-      "sound": "pop",
-      "at": 8.92,
-      "volume": 0.33
+      "sound": "whoosh_fast",
+      "at": 7.66,
+      "volume": 0.32
     },
     {
       "sound": "glitch",
@@ -496,14 +485,9 @@
       "volume": 0.36
     },
     {
-      "sound": "pop",
-      "at": 14.58,
-      "volume": 0.33
-    },
-    {
-      "sound": "pop",
-      "at": 15.48,
-      "volume": 0.33
+      "sound": "whoosh_fast",
+      "at": 14.52,
+      "volume": 0.32
     },
     {
       "sound": "ching",
