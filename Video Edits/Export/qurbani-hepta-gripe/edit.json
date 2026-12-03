@@ -147,7 +147,8 @@
       "accent": "#FFFFFF",
       "ink": "#111111",
       "y": 0.7
-    }
+    },
+    "sfx": false
   },
   "look": {
     "cinematic": 0.6,
@@ -415,82 +416,47 @@
     {
       "sound": "impact",
       "at": 0.0,
-      "volume": 0.42
-    },
-    {
-      "sound": "whoosh",
-      "at": 3.9,
-      "volume": 0.38
-    },
-    {
-      "sound": "whoosh_fast",
-      "at": 5.9,
-      "volume": 0.3
-    },
-    {
-      "sound": "swoosh_up",
-      "at": 6.6,
-      "volume": 0.38
+      "volume": 0.22
     },
     {
       "sound": "pop",
       "at": 6.85,
-      "volume": 0.35
-    },
-    {
-      "sound": "whoosh_fast",
-      "at": 7.66,
-      "volume": 0.32
+      "volume": 0.2
     },
     {
       "sound": "glitch",
       "at": 9.38,
-      "volume": 0.28
-    },
-    {
-      "sound": "whoosh_fast",
-      "at": 11.6,
-      "volume": 0.3
-    },
-    {
-      "sound": "swoosh_up",
-      "at": 13.62,
-      "volume": 0.36
-    },
-    {
-      "sound": "whoosh_fast",
-      "at": 14.52,
-      "volume": 0.32
+      "volume": 0.14
     },
     {
       "sound": "ching",
       "at": 18.3,
-      "volume": 0.3
+      "volume": 0.18
     },
     {
       "sound": "whoosh",
       "at": 19.38,
-      "volume": 0.4
+      "volume": 0.16
     },
     {
       "sound": "impact",
       "at": 19.48,
-      "volume": 0.3
+      "volume": 0.22
     },
     {
       "sound": "pop",
       "at": 20.1,
-      "volume": 0.3
+      "volume": 0.2
     },
     {
       "sound": "pop",
       "at": 20.3,
-      "volume": 0.3
+      "volume": 0.2
     },
     {
       "sound": "ding",
       "at": 22.0,
-      "volume": 0.25
+      "volume": 0.14
     }
   ],
   "fade": {
