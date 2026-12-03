@@ -7,3 +7,4 @@
   cow + goat, liver graphic, purple/yellow. Buttery Milk facts: see buttery-hook brief.
 ## Script v1 sent: hook options (1) Wazan barhana hai? Yeh jodi dekh lo. (2) Ek powder, ek liquid... aur janwar tayyar!
 (3) Bachre ka wazan, do cheezon se.
+- Owner 2026-12-03: ALL captions/on-screen text in Urdu script, mixing Jameel Noori Nastaleeq (small line) + Aslam (big hero); no English / Roman Urdu.
