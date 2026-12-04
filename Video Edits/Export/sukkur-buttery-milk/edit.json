@@ -1,0 +1,443 @@
+{
+ "project": "sukkur-buttery-milk",
+ "style": "bold-clean",
+ "summary": "Buttery Milk bags going to a well-known hardware store in Sukkur: a hardware store ordering 'animal milk' is the hook. Qurbani maal, VIP bakre, bachhre; orders from all Pakistan; for weight gain. 'Brand hai brand!' Animals at the start, middle and end (owner's calf clip).",
+ "reference_notes": "Owner's urdu-hook formula: Urdu heading on a dark-green plate (owner: use the Buttery Milk bag colours, not red), white Noori + lime Aslam at 0.0 s (option 1), Urdu subtitles in Jameel Noori Nastaleeq with key words in yellow Aslam on a dark plate, animal photos as moving inserts, Buttery Milk end card on a crystal glass disc, AI voice-over (Google AI Studio), 4K.",
+ "shots": [
+  {
+   "src": "animals-owner.mp4",
+   "in": 9.0,
+   "out": 11.54,
+   "mute": true,
+   "description": "HOOK: calf looking into the camera (owner's clip), green/lime heading",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "dispatch-bags.mp4",
+   "in": 0.0,
+   "out": 2.1,
+   "mute": true,
+   "description": "'...hardware store, aur mangwa kya rahe hain?': Buttery Milk bag on the carton",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "photo-goat-kid.mp4",
+   "in": 0,
+   "out": 2.06,
+   "mute": true,
+   "description": "'Janwaron ka doodh!': goat kid nursing (photo)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.1
+   }
+  },
+  {
+   "src": "dispatch-bags.mp4",
+   "in": 4.6,
+   "out": 8.34,
+   "mute": true,
+   "description": "Close-up of the bag: 'Buttery Milk ke bag ja rahe hain Sukkur'",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.05
+   },
+   "punch": [
+    [
+     2.9,
+     3.74
+    ]
+   ],
+   "punch_zoom": 1.07
+  },
+  {
+   "src": "photo-brahman-red.mp4",
+   "in": 0,
+   "out": 1.26,
+   "mute": true,
+   "description": "'Qurbani ke maal mein': red Brahman bull (photo)",
+   "motion": {
+    "type": "pan_up",
+    "amount": 0.08
+   }
+  },
+  {
+   "src": "photo-boer-kids.mp4",
+   "in": 0,
+   "out": 1.18,
+   "mute": true,
+   "description": "'VIP bakron mein': Boer goat kids (photo)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.1
+   }
+  },
+  {
+   "src": "animals-owner.mp4",
+   "in": 0.0,
+   "out": 2.44,
+   "mute": true,
+   "description": "'Aur bachhron mein, bari demand': group of calves (owner's clip)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "dispatch-bags.mp4",
+   "in": 8.36,
+   "out": 10.76,
+   "mute": true,
+   "description": "'Pure Pakistan se orders aate hain': the bag",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "animals-owner.mp4",
+   "in": 12.5,
+   "out": 13.8,
+   "mute": true,
+   "description": "'Cattle farmer': calves in the field (owner's clip)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "photo-boer-kids.mp4",
+   "in": 1.2,
+   "out": 3.4,
+   "mute": true,
+   "description": "'Aur goat farmer, bohat pasand karte hain': Boer bakre (photo)",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.1
+   }
+  },
+  {
+   "src": "dispatch-bags.mp4",
+   "in": 5.9,
+   "out": 8.02,
+   "mute": true,
+   "description": "'Wazan barhane ke liye': 'Increases Weight' on the bag",
+   "zoom": 1.35,
+   "focus_y": 0.8,
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "animals-owner.mp4",
+   "in": 6.0,
+   "out": 8.93,
+   "mute": true,
+   "description": "End card over calves (owner's clip): Buttery Milk on a glass disc, 'Brand hai brand!'",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  }
+ ],
+ "captions": false,
+ "music": {
+  "file": "voice.wav",
+  "volume": 1.0,
+  "duck": false,
+  "fade_in": 0,
+  "fade_out": 0.3
+ },
+ "look": {
+  "cinematic": 0.35,
+  "brightness": 0.03,
+  "gamma": 1.06,
+  "contrast": 1.05,
+  "saturation": 1.15,
+  "warmth": 0.02,
+  "denoise": 0.5,
+  "sharpen": 0.7,
+  "vignette": 0.15,
+  "grain": 1
+ },
+ "overlays": [
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-heading.png",
+   "start": 0.0,
+   "end": 2.9,
+   "x": 0.5,
+   "y": 0.255,
+   "width": 0.84,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s01.png",
+   "start": 0.0,
+   "end": 1.94,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.561,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s02.png",
+   "start": 1.94,
+   "end": 3.04,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.381,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s03.png",
+   "start": 3.04,
+   "end": 4.64,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.53,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s04.png",
+   "start": 4.64,
+   "end": 6.7,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.612,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s05.png",
+   "start": 6.7,
+   "end": 8.2,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.35,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s06.png",
+   "start": 8.2,
+   "end": 9.24,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.618,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s07.png",
+   "start": 9.24,
+   "end": 10.44,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.53,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s08.png",
+   "start": 10.44,
+   "end": 11.7,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.565,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s09.png",
+   "start": 11.7,
+   "end": 12.88,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.65,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s10.png",
+   "start": 12.88,
+   "end": 13.7,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.519,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s11.png",
+   "start": 13.7,
+   "end": 15.32,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.608,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s12.png",
+   "start": 15.32,
+   "end": 16.88,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.734,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s13.png",
+   "start": 16.88,
+   "end": 17.72,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.573,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s14.png",
+   "start": 17.72,
+   "end": 19.56,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.8,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s15.png",
+   "start": 19.56,
+   "end": 21.22,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.663,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s16.png",
+   "start": 21.22,
+   "end": 23.34,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.749,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s17.png",
+   "start": 23.34,
+   "end": 24.66,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.616,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/sukkur-buttery-milk/urdu-s18.png",
+   "start": 24.66,
+   "end": 26.27,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.739,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/butter-milk/butter-milk-bag-cutout.png",
+   "start": 23.4,
+   "end": 26.27,
+   "x": 0.5,
+   "y": 0.42,
+   "width": 0.42,
+   "animation": "rise"
+  }
+ ],
+ "glass": [
+  {
+   "crystal": true,
+   "x": 0.5,
+   "y": 0.42,
+   "w": 0.62,
+   "h": 0.34875,
+   "radius": 0.5,
+   "start": 23.34,
+   "end": 26.27,
+   "tint": 0.06,
+   "border": 0.9,
+   "border_width": 2.5,
+   "magnify": 1.04
+  }
+ ],
+ "backdrop": [
+  {
+   "start": 23.34,
+   "end": 26.27,
+   "blur": 16,
+   "dim": 0.3
+  }
+ ],
+ "effects": [
+  {
+   "type": "light_leak",
+   "at": 0.0,
+   "dur": 0.8,
+   "color": "#E4F04A"
+  },
+  {
+   "type": "blur_whip",
+   "at": 4.58,
+   "dur": 0.12
+  },
+  {
+   "type": "blur_whip",
+   "at": 10.38,
+   "dur": 0.12
+  },
+  {
+   "type": "blur_whip",
+   "at": 23.28,
+   "dur": 0.12
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "impact/punch",
+   "at": 0.0,
+   "volume": 0.32
+  },
+  {
+   "sound": "whoosh_fast/crisp",
+   "at": 0.03,
+   "volume": 0.2
+  },
+  {
+   "sound": "pro_whoosh_big/swell",
+   "at": 4.5,
+   "volume": 0.25
+  },
+  {
+   "sound": "whoosh_fast/crisp",
+   "at": 10.36,
+   "volume": 0.18
+  },
+  {
+   "sound": "pro_notify/ding_2045",
+   "at": 15.4,
+   "volume": 0.18
+  },
+  {
+   "sound": "pro_whoosh_big/swell",
+   "at": 23.2,
+   "volume": 0.26
+  },
+  {
+   "sound": "pro_pop/bloop",
+   "at": 23.5,
+   "volume": 0.24
+  },
+  {
+   "sound": "impact/punch",
+   "at": 24.66,
+   "volume": 0.22
+  }
+ ],
+ "fade": {
+  "out": 0.25
+ }
+}

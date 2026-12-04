@@ -46,6 +46,7 @@ PRESETS = {
     "noori-red": dict(font="Jameel Noori Nastaleeq", color="#FF2A2A", stroke=7, stroke_color="#FFFFFF", shadow=True, lh=1.7, k=1.25),
     "aslam-yellow": dict(font="Aslam", color="#FFC93C", stroke=0, stroke_color="#000", shadow=True, lh=1.5, k=1.3),
     "aslam-red": dict(font="Aslam", color="#FF3B30", stroke=0, stroke_color="#000", shadow=True, lh=1.5, k=1.3),
+    "aslam-lime": dict(font="Aslam", color="#D9EE3C", stroke=0, stroke_color="#000", shadow=True, lh=1.5, k=1.3),  # Buttery Milk bag lime
     "mehr": dict(font="Mehr Nastaliq", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.8, k=1.15),
     "aslam": dict(font="Aslam", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.5, k=1.2),
     "mushaf": dict(font="Al Mushaf", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.6, k=1.1),
