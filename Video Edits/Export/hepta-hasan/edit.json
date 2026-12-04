@@ -8,42 +8,31 @@
   {
    "src": "assets/animals/cattle-eating-trough.mp4",
    "in": 0.3,
-   "out": 4.38,
+   "out": 4.53,
    "mute": true,
-   "description": "HOOK: herd eating wanda at the trough + red heading 'ونڈا لگتا کیوں نہیں؟'",
-   "motion": {
-    "type": "zoom_in",
-    "amount": 0.05
-   }
-  },
-  {
-   "src": "assets/animals/red-brahman-bull-walking.mp4",
-   "in": 0.5,
-   "out": 3.25,
-   "mute": true,
-   "description": "Big red Brahman walks in: 'is ka hal nikala Hasan Javed bhai ne'",
-   "motion": {
-    "type": "zoom_out",
-    "amount": 0.05
-   }
-  },
-  {
-   "src": "Video Edits/Raw/hepta-hasan/hasan-javed-hepta.mov",
-   "in": 7.0,
-   "out": 9.42,
-   "mute": true,
-   "description": "Two Hepta Sef cans (wide, no zoom part): 'do can ja rahe hain'",
+   "description": "HOOK: cattle eating wanda at the trough + red heading (whole hook)",
    "motion": {
     "type": "zoom_in",
     "amount": 0.04
    }
   },
   {
-   "src": "Video Edits/Raw/hepta-hasan/hasan-javed-hepta.mov",
-   "in": 11.4,
-   "out": 13.7,
+   "src": "hasan-javed-hepta.mov",
+   "in": 6.85,
+   "out": 9.45,
    "mute": true,
-   "description": "Wide cans again: 'Hepta Sef ke, Lahore' + truck trip card Karachi to Lahore",
+   "description": "Two Hepta Sef cans (wide): 'hal nikala Hasan Javed bhai ne'",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "hasan-javed-hepta.mov",
+   "in": 11.34,
+   "out": 13.76,
+   "mute": true,
+   "description": "Wide cans: 'do can ja rahe hain, Hepta Sef ke'",
    "motion": {
     "type": "pan_left",
     "amount": 0.05
@@ -51,21 +40,32 @@
   },
   {
    "src": "assets/animals/cattle-eating-trough.mp4",
-   "in": 5.2,
-   "out": 6.93,
+   "in": 7.3,
+   "out": 9.6,
    "mute": true,
-   "description": "Trough: 'shaam ke wande se aadha ghanta pehle'",
+   "description": "Trough + can on right, truck trip Karachi to Lahore",
    "motion": {
     "type": "zoom_in",
-    "amount": 0.05
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "assets/animals/red-brahman-bull-walking.mp4",
+   "in": 3.3,
+   "out": 5.16,
+   "mute": true,
+   "description": "Bull + can: 'shaam ke wande se aadha ghanta pehle'",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
    }
   },
   {
    "src": "assets/animals/cattle-eating-trough.mp4",
-   "in": 7.0,
-   "out": 9.62,
+   "in": 4.6,
+   "out": 7.09,
    "mute": true,
-   "description": "Cattle eating hungrily: 'bhook behtar, hazma acha'",
+   "description": "Trough + can: 'bhook behtar, hazma acha'",
    "motion": {
     "type": "pan_right",
     "amount": 0.05
@@ -73,24 +73,24 @@
   },
   {
    "src": "assets/animals/red-brahman-bull-walking.mp4",
-   "in": 4.0,
-   "out": 7.29,
+   "in": 5.4,
+   "out": 8.69,
    "mute": true,
-   "description": "Bull walking: 'jo wanda khata hai wohi jism pe lagta hai'",
+   "description": "Bull + can: 'jo wanda khata hai wohi jism pe lagta hai'",
    "motion": {
     "type": "zoom_in",
-    "amount": 0.05
+    "amount": 0.04
    }
   },
   {
    "src": "assets/animals/red-brahman-bull-walking.mp4",
-   "in": 7.6,
-   "out": 9.77,
+   "in": 9.0,
+   "out": 11.17,
    "mute": true,
-   "description": "Bull close: 'WAZAN barhta hai bhai' (punch on wazan)",
+   "description": "Bull + can: 'WAZAN barhta hai bhai' (punch)",
    "motion": {
     "type": "zoom_in",
-    "amount": 0.05
+    "amount": 0.04
    },
    "punch": [
     [
@@ -98,17 +98,17 @@
      0.9
     ]
    ],
-   "punch_zoom": 1.12
+   "punch_zoom": 1.1
   },
   {
    "src": "assets/animals/red-brahman-bull-walking.mp4",
    "in": 11.5,
    "out": 15.74,
    "mute": true,
-   "description": "End: blurred bull + Hepta Sef can rises: 'wanda wohi, farq Hepta Sef ka'",
+   "description": "End card: bright lavender background, big Hepta Sef can rises",
    "motion": {
     "type": "zoom_in",
-    "amount": 0.04
+    "amount": 0.0
    }
   }
  ],
@@ -130,6 +130,24 @@
    "y": 0.24,
    "width": 0.8,
    "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/hepta-hasan/end-bg.png",
+   "start": 21.36,
+   "end": 25.6,
+   "x": 0.5,
+   "y": 0.5,
+   "width": 1.0,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/hepta-hasan/hepta-shadow.png",
+   "start": 21.5,
+   "end": 25.6,
+   "x": 0.5,
+   "y": 0.44,
+   "width": 0.56,
+   "animation": "rise"
   },
   {
    "file": "Video Edits/Raw/hepta-hasan/urdu-c1.png",
@@ -265,15 +283,6 @@
    "y": 0.71,
    "width": 0.641,
    "animation": "fade"
-  },
-  {
-   "file": "Video Edits/Raw/three-products/hepta-sef-cutout.png",
-   "start": 22.3,
-   "end": 25.6,
-   "x": 0.5,
-   "y": 0.43,
-   "width": 0.36,
-   "animation": "rise"
   }
  ],
  "cards": [
@@ -292,23 +301,15 @@
    "rtl": false
   }
  ],
- "backdrop": [
-  {
-   "start": 22.25,
-   "end": 25.6,
-   "blur": 16,
-   "dim": 0.3
-  }
- ],
  "effects": [
   {
    "type": "blur_whip",
-   "at": 6.78,
+   "at": 4.18,
    "dur": 0.15
   },
   {
    "type": "light_leak",
-   "at": 21.3,
+   "at": 21.2,
    "dur": 0.9,
    "color": "#B57CFF"
   }
@@ -328,18 +329,8 @@
    "volume": 0.45
   },
   {
-   "sound": "whoosh",
-   "at": 6.72,
-   "volume": 0.35
-  },
-  {
    "sound": "whoosh_fast",
    "at": 9.2,
-   "volume": 0.35
-  },
-  {
-   "sound": "impact",
-   "at": 19.25,
    "volume": 0.35
   },
   {
@@ -351,16 +342,27 @@
    "sound": "ding",
    "at": 22.5,
    "volume": 0.3
+  },
+  {
+   "sound": "impact",
+   "at": 19.25,
+   "volume": 0.35
+  },
+  {
+   "sound": "whoosh",
+   "at": 4.15,
+   "volume": 0.35
   }
  ],
  "sfx_bank": "pro",
  "look": {
-  "cinematic": 0.7,
-  "contrast": 1.06,
-  "saturation": 1.12,
+  "cinematic": 0.35,
+  "brightness": 0.03,
+  "contrast": 1.04,
+  "saturation": 1.15,
   "warmth": 0.03,
   "sharpen": 0.6,
-  "vignette": 0.4,
+  "vignette": 0.15,
   "grain": 2
  },
  "fade": {
