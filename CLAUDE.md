@@ -221,9 +221,7 @@ For changes, edit and send a new storyboard.
 **8. Render and deliver.** After approval: `python3 tools/render.py "<edit.json>" --preview`,
 check a few frames of it, then `python3 tools/render.py "<edit.json>"`. Send
 `Export/<name>/<name>.mp4` with SendUserFile and tell them: open it → Share → Save Video.
-Files over ~80 MB show no "Save Video" on the owner's iPhone: ALSO deliver a light copy (re-encode the final
-with libx265 -crf 18 -preset medium -tag:v hvc1 -movflags +faststart: iPhone's own HEVC format, 4K stays 4K, SSIM ~0.99
-vs the master = no visible loss, ~half the size); the owner insists quality must not drop, never go lower. Offer a 1080p backup. Commit and push
+**Delivery format (owner 2026-12-04):** the file sent to the owner is ALWAYS H.264 (libx264), 30 fps, yuv420p, -movflags +faststart, AAC audio, and UNDER 55 MB so it plays smoothly on his iPhone: 2-pass at a target bitrate = (52 MB x 8 / duration) minus 192k audio, preset slow, keep the resolution. Never send HEVC. Offer a 1080p backup. Commit and push
 edit.json, captions.json, storyboard.md and storyboard images (never media files).
 
 ## Rules
