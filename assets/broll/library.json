@@ -1,30 +1,105 @@
 {
-  "_note": "Owner's B-roll library (animals / milk). Links saved by the owner on 2026-12-06 to use whenever he asks for animal or milk shots. Download with: python3 tools/broll.py get <id|tag> --project <name>. Files land in Video Edits/Raw/<project>/broll/. Not the owner's own footage (Pinterest, 720p): crop/cover watermarks, never use their audio as-is unless it is clean ambience.",
-  "clips": [
-    {"id": "calves-cuddle", "url": "https://pin.it/1EPZwmAfC", "pin": "1036531670467003505",
-     "tags": ["animals", "calves", "cute", "grass", "red-brahman"],
-     "duration": 17.5, "use": [0, 14.8],
-     "desc": "Two red Brahman calves cuddling, heads together, green grass, soft blurred trees. Very cute, calm close-up.",
-     "watch_out": "Black 'Botero' logo card from 14.9 s: cut it (use 0-14.8)."},
-    {"id": "calves-herd", "url": "https://pin.it/1UI89MC6Y", "pin": "1101974602574961963",
-     "tags": ["animals", "calves", "herd", "farm", "wide"],
-     "duration": 11.1, "use": [0, 11.1],
-     "desc": "Herd of red calves standing in a muddy paddock by a fence, tree and cloudy sky. Wide establishing shot.",
-     "watch_out": ""},
-    {"id": "milk-pail-asmr", "url": "https://pin.it/3pxMyJr2A", "pin": "1137440449702514221",
-     "tags": ["milk", "milking", "close-up", "foam", "asmr"],
-     "duration": 16.8, "use": [0, 16.8],
-     "desc": "Hand-milking close-up, streams of milk into a pail full of white foam. Best 'full bucket of milk' shot.",
-     "watch_out": "'REAL SOUNDS • ASMR' watermark top-left: crop in / cover with the heading plate."},
-    {"id": "milk-bucket-man", "url": "https://pin.it/3IjDDTtm0", "pin": "1148910555096580292",
-     "tags": ["milk", "milking", "cow", "bucket", "farmer"],
-     "duration": 19.4, "use": [0, 19.4],
-     "desc": "Man (desi look) milking a spotted cow into a steel bucket, cow's legs and udder in frame, green field behind.",
-     "watch_out": "No audio track."},
-    {"id": "calves-curious", "url": "https://pin.it/1w3O95qj2", "pin": "930626710520562359",
-     "tags": ["animals", "calves", "funny", "close-up", "nose"],
-     "duration": 11.0, "use": [0, 11.0],
-     "desc": "Curious calves walk up to the camera and sniff it; big nose/face close-ups, blue sky. Fun, playful.",
-     "watch_out": ""}
-  ]
+ "_note": "Owner's B-roll library (animals / milk). Links saved by the owner on 2026-12-06 to use whenever he asks for animal or milk shots. Clips are stored in the repo (assets/broll/clips/, kept forever). Copy into a project with: python3 tools/broll.py get <id|tag> --project <name>. Files land in Video Edits/Raw/<project>/broll/. Not the owner's own footage (Pinterest, 720p): crop/cover watermarks, never use their audio as-is unless it is clean ambience.",
+ "clips": [
+  {
+   "id": "calves-cuddle",
+   "url": "https://pin.it/1EPZwmAfC",
+   "pin": "1036531670467003505",
+   "tags": [
+    "animals",
+    "calves",
+    "cute",
+    "grass",
+    "red-brahman"
+   ],
+   "duration": 17.5,
+   "use": [
+    0,
+    14.8
+   ],
+   "desc": "Two red Brahman calves cuddling, heads together, green grass, soft blurred trees. Very cute, calm close-up.",
+   "watch_out": "Black 'Botero' logo card from 14.9 s: cut it (use 0-14.8).",
+   "file": "assets/broll/clips/calves-cuddle.mp4"
+  },
+  {
+   "id": "calves-herd",
+   "url": "https://pin.it/1UI89MC6Y",
+   "pin": "1101974602574961963",
+   "tags": [
+    "animals",
+    "calves",
+    "herd",
+    "farm",
+    "wide"
+   ],
+   "duration": 11.1,
+   "use": [
+    0,
+    11.1
+   ],
+   "desc": "Herd of red calves standing in a muddy paddock by a fence, tree and cloudy sky. Wide establishing shot.",
+   "watch_out": "",
+   "file": "assets/broll/clips/calves-herd.mp4"
+  },
+  {
+   "id": "milk-pail-asmr",
+   "url": "https://pin.it/3pxMyJr2A",
+   "pin": "1137440449702514221",
+   "tags": [
+    "milk",
+    "milking",
+    "close-up",
+    "foam",
+    "asmr"
+   ],
+   "duration": 16.8,
+   "use": [
+    0,
+    16.8
+   ],
+   "desc": "Hand-milking close-up, streams of milk into a pail full of white foam. Best 'full bucket of milk' shot.",
+   "watch_out": "'REAL SOUNDS • ASMR' watermark top-left: crop in / cover with the heading plate.",
+   "file": "assets/broll/clips/milk-pail-asmr.mp4"
+  },
+  {
+   "id": "milk-bucket-man",
+   "url": "https://pin.it/3IjDDTtm0",
+   "pin": "1148910555096580292",
+   "tags": [
+    "milk",
+    "milking",
+    "cow",
+    "bucket",
+    "farmer"
+   ],
+   "duration": 19.4,
+   "use": [
+    0,
+    19.4
+   ],
+   "desc": "Man (desi look) milking a spotted cow into a steel bucket, cow's legs and udder in frame, green field behind.",
+   "watch_out": "No audio track.",
+   "file": "assets/broll/clips/milk-bucket-man.mp4"
+  },
+  {
+   "id": "calves-curious",
+   "url": "https://pin.it/1w3O95qj2",
+   "pin": "930626710520562359",
+   "tags": [
+    "animals",
+    "calves",
+    "funny",
+    "close-up",
+    "nose"
+   ],
+   "duration": 11.0,
+   "use": [
+    0,
+    11.0
+   ],
+   "desc": "Curious calves walk up to the camera and sniff it; big nose/face close-ups, blue sky. Fun, playful.",
+   "watch_out": "",
+   "file": "assets/broll/clips/calves-curious.mp4"
+  }
+ ]
 }

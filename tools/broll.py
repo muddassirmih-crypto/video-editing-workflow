@@ -6,7 +6,7 @@
 
 Clips are downloaded into "Video Edits/Raw/<project>/broll/<id>.mp4".
 """
-import argparse, json, subprocess, sys
+import argparse, json, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,8 +37,12 @@ def main():
         if dst.exists():
             print(f"= {dst} (already there)")
             continue
-        subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "bv*+ba/b", "--merge-output-format", "mp4",
-                        "-o", str(dst), c["url"]], check=True)
+        local = ROOT / c.get("file", "")
+        if c.get("file") and local.exists():
+            shutil.copy(local, dst)
+        else:
+            subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "bv*+ba/b", "--merge-output-format", "mp4",
+                            "-o", str(dst), c["url"]], check=True)
         print(f"+ {dst}  (use {c['use'][0]}-{c['use'][1]} s)" + (f"  ! {c['watch_out']}" if c["watch_out"] else ""))
 
 
