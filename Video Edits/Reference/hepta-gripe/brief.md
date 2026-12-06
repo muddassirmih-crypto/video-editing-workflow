@@ -9,3 +9,4 @@ Customer: Asif bhai, New Karachi (name once, at the start only).
 Final script (owner 2026-12-06): "اگر آپ بھی چاہتے ہیں آصف بھائی کی طرح... ونڈا ... ہاضمہ ... گیس، اپھارا، بدہضمی ... وہی جسم پر لگے ...
 ہیپٹا سیف ... گرائپ واٹر صبح نہار منہ پانی میں ملا کے ... دونوں کمال چیزیں مناسب پیسوں میں".
 Hook headline chosen: "جو ونڈا دیں، وہی جسم پر لگے!" (frame 1). Waiting for the owner's AI Studio voice.
+Status: delivered 2026-12-06 (30.5 s, 4K iPhone + WhatsApp + thumb). Build: Export/hepta-gripe/build.py.
