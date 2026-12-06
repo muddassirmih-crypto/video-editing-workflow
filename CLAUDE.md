@@ -15,6 +15,12 @@ treatment) while staying inside the owner's style.
 **TikTok formula (owner, 2026-11-19, styles/urdu-hook):** 2 videos a day, animals in frame instead of motion
 graphics, big Urdu heading WHITE on a RED plate on frame 1. Before EVERY video give the owner 3 heading options first.
 
+**B-ROLL LIBRARY (owner 2026-12-06):** when the owner asks for animal / cow / calf / milk shots, use his saved
+Pinterest clips: `python3 tools/broll.py list`, then `python3 tools/broll.py get <tag|id> --project <name>` (tags: animals,
+calves, milk, milking, cute, herd …; list in `assets/broll/library.json`). They are B-roll he chose for his videos (not
+style references): respect each clip's `use` range and `watch_out` (cut logo cards, crop/cover watermarks). Add new links
+he sends for this purpose to that file.
+
 **Urdu hooks (TikTok):** big Urdu-script pain/benefit hook on frame 1 with `tools/urdu_text.py` (Gulzar Nastaliq,
 Lalezar, Aref Ruqaa…), see `guides/urdu-typography.md`; it is what made the owner's biggest TikTok hits.
 
