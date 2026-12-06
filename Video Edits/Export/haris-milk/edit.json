@@ -1,0 +1,393 @@
+{
+  "project": "haris-milk",
+  "style": "bold-clean",
+  "title": "Haris bhai - 200 L Buttery Milk",
+  "summary": "Buttery Milk 20 kg bag (= 200 L milk) going to Haris bhai for qurbani animals; 1000-1200 L also goes at once; weight, golai, chamak, finishing look; farmers are crazy about it.",
+  "reference_notes": "Owner's urdu-hook TikTok formula: animal on frame 1 with white Urdu on red plate, owner's TTS voice-over, animals from his Pinterest/uploaded clips (muted), sample ad WA0087 for pace (glass widgets, product ending). 4K.",
+  "shots": [
+    {
+      "src": "upload2.mp4",
+      "in": 0.3,
+      "out": 3.16,
+      "mute": true,
+      "description": "HOOK: red Brahman bull walks to camera, heading 'Qurbani ke janwaron ke liye 200 litre doodh!'",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.06
+      }
+    },
+    {
+      "src": "haris-bag.mov",
+      "in": 1.0,
+      "out": 2.72,
+      "mute": true,
+      "description": "Buttery Milk bag in the loader, going to Haris bhai; widget 20 KG = 200 L",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.05
+      }
+    },
+    {
+      "src": "Pinterest-1095500678132547220.mp4",
+      "in": 0.3,
+      "out": 4.08,
+      "mute": true,
+      "description": "Herd of white calves: '200 to kya, 1000-1200 litre bhi ek saath jaata hai'; widget 1200 L",
+      "motion": {
+        "type": "pan_right",
+        "amount": 0.06
+      },
+      "punch": [
+        [
+          1.46,
+          2.1
+        ]
+      ],
+      "punch_zoom": 1.06
+    },
+    {
+      "src": "haris-bag.mov",
+      "in": 4.0,
+      "out": 6.2,
+      "mute": true,
+      "description": "Bag close: BUTTERY MILK title, 'cheez hi aisi hai bhai'",
+      "zoom": 1.12,
+      "focus_y": 0.45,
+      "punch": [
+        [
+          0.0,
+          0.9
+        ]
+      ],
+      "punch_zoom": 1.08
+    },
+    {
+      "src": "upload2.mp4",
+      "in": 6.0,
+      "out": 8.58,
+      "mute": true,
+      "description": "Bull close: ✔ wazan ✔ golai ✔ chamak pop in on each word",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.05
+      }
+    },
+    {
+      "src": "upload2.mp4",
+      "in": 9.6,
+      "out": 11.76,
+      "mute": true,
+      "description": "Bull closer, muscular finish: 'ek finishing wala look aa jata hai'",
+      "zoom": 1.05,
+      "motion": {
+        "type": "zoom_out",
+        "amount": 0.05
+      }
+    },
+    {
+      "src": "Pinterest-1095500678132547220.mp4",
+      "in": 15.6,
+      "out": 17.9,
+      "mute": true,
+      "description": "END: calves blurred, Buttery Milk bag on crystal disc, red plate 'Deewane hain bhai farmer is ke!'"
+    }
+  ],
+  "captions": false,
+  "look": {
+    "cinematic": 0.7,
+    "contrast": 1.06,
+    "saturation": 1.15,
+    "brightness": 0.02,
+    "warmth": 0.03,
+    "denoise": 0.6,
+    "sharpen": 0.8,
+    "vignette": 0.4,
+    "grain": 2
+  },
+  "overlays": [
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-hook.png",
+      "start": 0.0,
+      "end": 2.86,
+      "x": 0.5,
+      "y": 0.22,
+      "width": 0.84,
+      "animation": "none"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-c2.png",
+      "start": 2.86,
+      "end": 4.58,
+      "x": 0.5,
+      "y": 0.72,
+      "width": 0.668,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-c3.png",
+      "start": 4.58,
+      "end": 6.04,
+      "x": 0.5,
+      "y": 0.72,
+      "width": 0.606,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-c4.png",
+      "start": 6.04,
+      "end": 7.24,
+      "x": 0.5,
+      "y": 0.72,
+      "width": 0.717,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-c5.png",
+      "start": 7.24,
+      "end": 8.36,
+      "x": 0.5,
+      "y": 0.72,
+      "width": 0.726,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-c6a.png",
+      "start": 8.36,
+      "end": 10.56,
+      "x": 0.5,
+      "y": 0.2,
+      "width": 0.74,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-c6b.png",
+      "start": 9.3,
+      "end": 10.56,
+      "x": 0.5,
+      "y": 0.72,
+      "width": 0.621,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-b1.png",
+      "start": 10.56,
+      "end": 13.14,
+      "x": 0.6,
+      "y": 0.17,
+      "width": 0.391,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-b2.png",
+      "start": 11.36,
+      "end": 13.14,
+      "x": 0.6,
+      "y": 0.245,
+      "width": 0.482,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-b3.png",
+      "start": 12.2,
+      "end": 13.14,
+      "x": 0.6,
+      "y": 0.32,
+      "width": 0.431,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-c8.png",
+      "start": 13.14,
+      "end": 15.3,
+      "x": 0.5,
+      "y": 0.72,
+      "width": 0.814,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/../butter-milk/butter-milk-bag-cutout.png",
+      "start": 15.3,
+      "end": 17.6,
+      "x": 0.5,
+      "y": 0.42,
+      "width": 0.42,
+      "animation": "rise"
+    },
+    {
+      "file": "Video Edits/Raw/haris-milk/urdu-end.png",
+      "start": 15.4,
+      "end": 17.6,
+      "x": 0.5,
+      "y": 0.71,
+      "width": 0.672,
+      "animation": "pop"
+    }
+  ],
+  "glass": [
+    {
+      "tint_color": "#1C1C1E",
+      "tint": 0.38,
+      "border_color": "#FFFFFF",
+      "border": 0.38,
+      "border_width": 2,
+      "radius": 0.22,
+      "blur": 24,
+      "brightness": -0.04,
+      "saturation": 1.1,
+      "value_font": "Inter Tight Black",
+      "value_size": 0.4,
+      "dot": "#FFD400",
+      "x": 0.5,
+      "y": 0.2,
+      "w": 0.62,
+      "h": 0.12,
+      "start": 2.9,
+      "end": 4.58,
+      "label": "HARIS BHAI · DISPATCH",
+      "value": "200 L",
+      "sub": "20 kg bag = 200 litre doodh"
+    },
+    {
+      "tint_color": "#1C1C1E",
+      "tint": 0.38,
+      "border_color": "#FFFFFF",
+      "border": 0.38,
+      "border_width": 2,
+      "radius": 0.22,
+      "blur": 24,
+      "brightness": -0.04,
+      "saturation": 1.1,
+      "value_font": "Inter Tight Black",
+      "value_size": 0.4,
+      "dot": "#FFD400",
+      "x": 0.5,
+      "y": 0.2,
+      "w": 0.62,
+      "h": 0.12,
+      "start": 6.04,
+      "end": 8.36,
+      "label": "EK SAATH",
+      "value": "1200 L",
+      "sub": "1000 – 1200 litre doodh"
+    },
+    {
+      "crystal": true,
+      "x": 0.5,
+      "y": 0.42,
+      "w": 0.62,
+      "h": 0.34875,
+      "radius": 0.5,
+      "start": 15.3,
+      "end": 17.6,
+      "tint": 0.06,
+      "border": 0.9,
+      "border_width": 2.5,
+      "magnify": 1.04
+    }
+  ],
+  "backdrop": [
+    {
+      "start": 15.3,
+      "end": 17.6,
+      "blur": 16,
+      "dim": 0.3
+    }
+  ],
+  "effects": [
+    {
+      "type": "light_leak",
+      "at": 0.0,
+      "dur": 0.8,
+      "color": "#FFC93C"
+    },
+    {
+      "type": "blur_whip",
+      "at": 4.52,
+      "dur": 0.12
+    },
+    {
+      "type": "glitch",
+      "at": 8.32,
+      "dur": 0.15,
+      "amount": 10
+    },
+    {
+      "type": "blur_whip",
+      "at": 15.25,
+      "dur": 0.12
+    }
+  ],
+  "flashes": [
+    {
+      "at": 10.56,
+      "alpha": 0.35,
+      "dur": 0.15,
+      "color": "white"
+    }
+  ],
+  "sfx": [
+    {
+      "file": "voiceover.wav",
+      "at": 0.0,
+      "volume": 1.0
+    },
+    {
+      "sound": "impact/punch",
+      "at": 0.0,
+      "volume": 0.3
+    },
+    {
+      "sound": "whoosh_fast/crisp",
+      "at": 0.03,
+      "volume": 0.2
+    },
+    {
+      "sound": "pro_notify/ding_2045",
+      "at": 2.95,
+      "volume": 0.2
+    },
+    {
+      "sound": "whoosh_fast/crisp",
+      "at": 4.5,
+      "volume": 0.22
+    },
+    {
+      "sound": "pro_impact/short",
+      "at": 6.04,
+      "volume": 0.22
+    },
+    {
+      "sound": "pro_whoosh_big/swell",
+      "at": 8.25,
+      "volume": 0.22
+    },
+    {
+      "sound": "pro_pop/bloop",
+      "at": 10.56,
+      "volume": 0.22
+    },
+    {
+      "sound": "pro_pop/bloop",
+      "at": 11.36,
+      "volume": 0.22
+    },
+    {
+      "sound": "pro_pop/bloop",
+      "at": 12.2,
+      "volume": 0.22
+    },
+    {
+      "sound": "pro_whoosh_big/swell",
+      "at": 15.15,
+      "volume": 0.26
+    },
+    {
+      "sound": "pro_impact/swell",
+      "at": 15.32,
+      "volume": 0.2
+    }
+  ],
+  "fade": {
+    "out": 0.3
+  }
+}
