@@ -15,6 +15,10 @@ treatment) while staying inside the owner's style.
 **TikTok formula (owner, 2026-11-19, styles/urdu-hook):** 2 videos a day, animals in frame instead of motion
 graphics, big Urdu heading WHITE on a RED plate on frame 1. Before EVERY video give the owner 3 heading options first.
 
+**MOTION GRAPHICS (owner 2026-12-06, current direction):** videos now need motion graphics / video animation:
+follow `guides/motion-graphics-os.md` (HTML timeline → 4K frames, grid bg, blur-in words, footage cards, pack rings,
+meters, SFX without music; inspiration styles listed there). No shop/brand name on screen: the owner has no shop.
+
 **B-ROLL LIBRARY (owner 2026-12-06):** when the owner asks for animal / cow / calf / milk shots, use his saved
 Pinterest clips: `python3 tools/broll.py list`, then `python3 tools/broll.py get <tag|id> --project <name>` (tags: animals,
 calves, milk, milking, cute, herd …; list in `assets/broll/library.json`). They are B-roll he chose for his videos (not
