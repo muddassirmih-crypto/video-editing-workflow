@@ -8,4 +8,4 @@ backup: vew library-gripe-water clip-1 6.5-8.0 bull at trough, credit Rizwan Raf
 Hide the other customer's name on the wall ("Usman Raj Khel, Bajaur").
 Pack mockup: gripe-water-mockup-cutout-hd.png (blue label palette).
 Drinking clip: assets/broll/clips/calf-drinking-water.mp4 (pin.it/7Ci7XEYoP, owner 2026-12-06).
-Status: waiting for the owner's AI Studio voice.
+Status: delivered 2026-12-06 (4K iPhone + WhatsApp + thumb). Build script: Export/haroonabad-gripe/build.py.
