@@ -109,52 +109,52 @@
       "file": "Video Edits/Raw/haris-milk/urdu-hook.png",
       "start": 0.0,
       "end": 2.86,
-      "x": 0.5,
+      "x": 0.46,
       "y": 0.22,
-      "width": 0.84,
+      "width": 0.78,
       "animation": "none"
     },
     {
       "file": "Video Edits/Raw/haris-milk/urdu-c2.png",
       "start": 2.86,
       "end": 4.58,
-      "x": 0.5,
+      "x": 0.46,
       "y": 0.72,
-      "width": 0.668,
+      "width": 0.736,
       "animation": "pop"
     },
     {
       "file": "Video Edits/Raw/haris-milk/urdu-c3.png",
       "start": 4.58,
       "end": 6.04,
-      "x": 0.5,
+      "x": 0.46,
       "y": 0.72,
-      "width": 0.606,
+      "width": 0.78,
       "animation": "pop"
     },
     {
       "file": "Video Edits/Raw/haris-milk/urdu-c4.png",
       "start": 6.04,
       "end": 7.24,
-      "x": 0.5,
+      "x": 0.46,
       "y": 0.72,
-      "width": 0.717,
+      "width": 0.78,
       "animation": "pop"
     },
     {
       "file": "Video Edits/Raw/haris-milk/urdu-c5.png",
       "start": 7.24,
       "end": 8.36,
-      "x": 0.5,
+      "x": 0.46,
       "y": 0.72,
-      "width": 0.726,
+      "width": 0.667,
       "animation": "pop"
     },
     {
       "file": "Video Edits/Raw/haris-milk/urdu-c6a.png",
       "start": 8.36,
       "end": 10.56,
-      "x": 0.5,
+      "x": 0.46,
       "y": 0.2,
       "width": 0.74,
       "animation": "pop"
@@ -163,9 +163,9 @@
       "file": "Video Edits/Raw/haris-milk/urdu-c6b.png",
       "start": 9.3,
       "end": 10.56,
-      "x": 0.5,
+      "x": 0.46,
       "y": 0.72,
-      "width": 0.621,
+      "width": 0.756,
       "animation": "pop"
     },
     {
@@ -174,7 +174,7 @@
       "end": 13.14,
       "x": 0.25,
       "y": 0.15,
-      "width": 0.313,
+      "width": 0.265,
       "animation": "pop"
     },
     {
@@ -183,7 +183,7 @@
       "end": 13.14,
       "x": 0.25,
       "y": 0.215,
-      "width": 0.386,
+      "width": 0.342,
       "animation": "pop"
     },
     {
@@ -192,16 +192,16 @@
       "end": 13.14,
       "x": 0.25,
       "y": 0.28,
-      "width": 0.345,
+      "width": 0.32,
       "animation": "pop"
     },
     {
       "file": "Video Edits/Raw/haris-milk/urdu-c8.png",
       "start": 13.14,
       "end": 15.3,
-      "x": 0.5,
+      "x": 0.46,
       "y": 0.72,
-      "width": 0.814,
+      "width": 0.78,
       "animation": "pop"
     },
     {
@@ -217,9 +217,9 @@
       "file": "Video Edits/Raw/haris-milk/urdu-end.png",
       "start": 15.4,
       "end": 17.6,
-      "x": 0.5,
+      "x": 0.46,
       "y": 0.66,
-      "width": 0.605,
+      "width": 0.629,
       "animation": "pop"
     }
   ],
