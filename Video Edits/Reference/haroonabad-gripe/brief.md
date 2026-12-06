@@ -7,4 +7,5 @@ fresh; every farmer's real need. Add a clip of an animal drinking water in the m
 backup: vew library-gripe-water clip-1 6.5-8.0 bull at trough, credit Rizwan Rafiq sahab).
 Hide the other customer's name on the wall ("Usman Raj Khel, Bajaur").
 Pack mockup: gripe-water-mockup-cutout-hd.png (blue label palette).
-Status: hooks + voice script sent; waiting for the owner's AI Studio voice (Sadachbia) + drinking clip.
+Drinking clip: assets/broll/clips/calf-drinking-water.mp4 (pin.it/7Ci7XEYoP, owner 2026-12-06).
+Status: waiting for the owner's AI Studio voice.

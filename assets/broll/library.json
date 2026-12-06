@@ -100,6 +100,27 @@
    "desc": "Curious calves walk up to the camera and sniff it; big nose/face close-ups, blue sky. Fun, playful.",
    "watch_out": "",
    "file": "assets/broll/clips/calves-curious.mp4"
+  },
+  {
+   "id": "calf-drinking-water",
+   "url": "https://pin.it/7Ci7XEYoP",
+   "pin": "869476271821974941",
+   "tags": [
+    "animals",
+    "calves",
+    "water",
+    "drinking",
+    "close-up",
+    "blue"
+   ],
+   "duration": 7.5,
+   "use": [
+    0,
+    7.5
+   ],
+   "desc": "Black-and-white calf (yellow ear tag) drinking water from a light-blue bucket, splashes, warm sunlight. Close-up, very clean.",
+   "watch_out": "Not the customer's animal: add the small line 'Random photo for example'.",
+   "file": "assets/broll/clips/calf-drinking-water.mp4"
   }
  ]
 }
