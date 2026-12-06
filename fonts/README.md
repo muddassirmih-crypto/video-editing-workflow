@@ -27,3 +27,12 @@ For Poppins SemiBold / ExtraBold set `"bold": false` (the weight is already in t
 - Use licensed fonts only (all fonts here are Open Font License).
 - Maintain consistent typography: one font for captions, at most one more for titles.
 - Keep text readable on mobile screens.
+
+## Owner's Urdu fonts (sent 2026-12-06, fonts/Urdu Fonts/)
+| File | CSS family | Use |
+|---|---|---|
+| JameelNooriNastaleeq-400.ttf | Jameel Noori Nastaleeq | main Urdu on-screen text |
+| Aslam-400.ttf | Aslam | ONE bold key word per line |
+| MehrNastaliq-400.ttf | Mehr Nastaliq Web 3 | elegant calligraphic headings, naat |
+| AlMushaf-400.ttf | Al_Mushaf (Alvi) | Arabic / Quranic text |
+| AlQalamQuranMajeed-400.otf | Al Qalam Quran Majeed Web2_D | Arabic / Quranic text, naat |
