@@ -6,7 +6,7 @@ from pathlib import Path
 D = Path(__file__).resolve().parent
 FD = Path("/home/user/video-editing-workflow/fonts/Urdu Fonts")
 SF = Path("/home/claude/vew/fonts/Subtitle Fonts")
-DUR, FPS = 18.0, 30
+DUR, FPS = 16.0, 30
 
 def face(fam, path, w=400):
     return f"@font-face{{font-family:'{fam}';src:url(data:font/ttf;base64,{base64.b64encode(Path(path).read_bytes()).decode()});font-weight:{w}}}"
@@ -49,7 +49,6 @@ body = f"""
 
 <!-- S2 two cans going -->
 {card("cans2", C[0], 150, 470, 780, 900, C[0], C[1], "slideL", -2)}
-<div class="row wh sm" data-in="{C[0]}" data-out="{C[1]}" style="top:250px">{W([("وہاں","n"),("جا","n"),("رہے","n"),("ہیں","n")],[C[0],3.28,3.40,3.56])}</div>
 <div class="badge" data-in="3.78" data-out="{C[1]}" data-a="pop" style="left:560px;top:1180px"><b>2</b><span>کین</span></div>
 
 <!-- S3 product -->
@@ -61,7 +60,6 @@ body = f"""
 {card("water", C[2], 130, 560, 820, 860, C[2], C[3], "pop", 1.5)}
 <div class="sun" data-in="{C[2]}" data-out="{C[3]}" style="left:690px;top:430px"><div class="core"></div></div>
 <div class="row sm" data-in="{C[2]}" data-out="{C[3]}" style="top:250px">{W([("صبح","n"),("نہار منہ","b")],[C[2],6.28])}</div>
-<div class="row xs" data-in="6.68" data-out="{C[3]}" style="top:400px">{W([("جانور","n"),("کو","n"),("پلائیں","n")],[6.68,6.98,7.08])}</div>
 {note(1330, C[2] + 0.3, C[3])}
 
 <!-- S5 helps with -->
@@ -70,7 +68,6 @@ body = f"""
 <div class="pill" data-in="8.16" data-out="{C[4]}" data-a="slideL" style="top:760px;left:470px">اپھارا</div>
 <div class="pill" data-in="8.84" data-out="{C[4]}" data-a="slideL" style="top:920px;left:470px">بدہضمی</div>
 <div class="row" data-in="9.26" data-out="{C[4]}" style="top:260px">{W([("میں","n"),("مددگار","g")],[9.26,9.36])}</div>
-<div class="tick" data-in="9.5" data-out="{C[4]}" data-a="pop" style="left:470px;top:1100px">✓</div>
 
 <!-- S6 fresh -->
 {card("fresh", C[4], 130, 520, 820, 900, C[4], C[5], "slideR", -1.5)}
@@ -163,6 +160,16 @@ window.setT=async function(t){
 };
 """ % (C,)
 
+import re, json
+CUTS = json.load(open(D / "cuts.json"))
+def M(t):
+    t = float(t); r = t
+    for a, b in CUTS:
+        if t >= b: r -= (b - a)
+        elif t > a: r -= (t - a)
+    return round(r, 3)
+body = re.sub(r'data-(in|out|start|t0|c)="(-?[\d.]+)"', lambda m: f'data-{m.group(1)}="{M(m.group(2)) if float(m.group(2)) < 90 else m.group(2)}"', body)
+js = js.replace(str(C), str([M(x) for x in C]), 1)
 (D / "index.html").write_text(f"<!doctype html><html><head><meta charset='utf-8'><style>{fonts}{css}</style></head><body>{body}<script>{js}</script></body></html>")
 
 from playwright.sync_api import sync_playwright
@@ -174,7 +181,7 @@ with sync_playwright() as p:
     ts = only or [i / FPS for i in range(int(DUR * FPS))]
     for k, t in enumerate(ts):
         pg.evaluate(f"setT({t})")
-        out = D / (f"test_{k:02d}.jpg" if only else f"frames/f{k:05d}.jpg")
+        out = D / (f"test_{k:02d}.jpg" if only else f"frames2/f{k:05d}.jpg")
         pg.screenshot(path=str(out), type="jpeg", quality=90 if only else 95)
     b.close()
 print("done", len(ts))
