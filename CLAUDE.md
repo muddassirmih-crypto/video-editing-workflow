@@ -19,6 +19,11 @@ graphics, big Urdu heading WHITE on a RED plate on frame 1. Before EVERY video g
 follow `guides/motion-graphics-os.md` (HTML timeline → 4K frames, grid bg, blur-in words, footage cards, pack rings,
 meters, SFX without music; inspiration styles listed there). No shop/brand name on screen: the owner has no shop.
 
+**PRODUCT-COLOUR SCENES (owner 2026-12-06, inspiration for upcoming videos):** `styles/product-colour-scenes/`
+(reference.mp4 + style.md): full-frame backgrounds in the product's own colours (green / yellow / cream radial
+gradients), big pack with brand caps, pack-colour pills, seesaw diagram, iOS-style benefit cards, red Urdu plates.
+Inspiration only: don't remake that video.
+
 **B-ROLL LIBRARY (owner 2026-12-06):** when the owner asks for animal / cow / calf / milk shots, use his saved
 Pinterest clips: `python3 tools/broll.py list`, then `python3 tools/broll.py get <tag|id> --project <name>` (tags: animals,
 calves, milk, milking, cute, herd …; list in `assets/broll/library.json`). They are B-roll he chose for his videos (not
