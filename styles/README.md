@@ -22,3 +22,4 @@ or `"style": "<name>"` to pick a specific one.
 
 Create one with `python tools/save_style.py <name> --project <p> --reference <video> [--default]`,
 then fill in `style.json` and `style.md` from what you saw in the reference.
+- ar-glass: Pinterest-style floating glass cards + 3D carousel (Remotion), styles/ar-glass

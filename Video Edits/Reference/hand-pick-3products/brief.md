@@ -49,3 +49,5 @@ and to pick 1 of 3 Urdu hooks. Cutouts exist: Raw/three-products/hepta-sef-cutou
 Raw/bacha-hairan/gripe-water-mockup-cutout.png, Raw/butter-milk/butter-milk-bag-cutout.png.
 - Owner: CUT the part with the man (hand-footage.mov 0:14.3–0:17.4). Usable: 0:00–0:14.3 and 0:17.4–end (shelf shots).
 - Hook chosen: بچھڑے اور بکرے کی / صحت کے 3 راز (Noori, white on red plate). Raw/hand-pick-3products/urdu-hook.png; person-free cut: work/footage-clean.mp4 (15.3 s).
+- 2026-12-07: style = styles/ar-glass. Hand shots optional: if none, products fly up from the shop shelf footage.
+- Name on screen: "Muhammad Mubeen" (Karachi -> Lahore). Script sent to owner (7 lines, see chat); waiting for voice.
