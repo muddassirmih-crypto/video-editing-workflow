@@ -6,16 +6,16 @@ import {
 import caps from "../public/captions.json";
 import pak from "../public/pak.json";
 
-const FPS = 30;
-const s2f = (s: number) => Math.round(s * FPS);
-const clamp = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
+export const FPS = 30;
+export const s2f = (s: number) => Math.round(s * FPS);
+export const clamp = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 
-const fontCss = `
+export const fontCss = `
 @font-face{font-family:Aslam;src:url(${staticFile("Aslam-400.ttf")});}
 @font-face{font-family:Anton;src:url(${staticFile("Anton-400.ttf")});}
 @font-face{font-family:MontBlack;src:url(${staticFile("Montserrat-900.ttf")});}`;
 
-const glass: React.CSSProperties = {
+export const glass: React.CSSProperties = {
   background: "linear-gradient(160deg, rgba(255,255,255,0.20), rgba(18,18,26,0.38))",
   border: "2px solid rgba(255,255,255,0.45)",
   borderRadius: 44,
@@ -23,7 +23,7 @@ const glass: React.CSSProperties = {
   boxShadow: "0 30px 80px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.6)",
 };
 
-const Pill: React.FC<{ text: string; color: string; size?: number }> = ({ text, color, size = 34 }) => (
+export const Pill: React.FC<{ text: string; color: string; size?: number }> = ({ text, color, size = 34 }) => (
   <div style={{ display: "inline-flex", alignItems: "center", gap: 12, padding: "10px 26px", borderRadius: 999,
     background: "rgba(15,15,20,0.6)", border: "1.5px solid rgba(255,255,255,0.35)", backdropFilter: "blur(10px)",
     color: "#fff", fontFamily: "Anton", fontSize: size, letterSpacing: 1.5, whiteSpace: "nowrap" }}>
@@ -32,7 +32,7 @@ const Pill: React.FC<{ text: string; color: string; size?: number }> = ({ text, 
   </div>
 );
 
-const PRODUCTS = {
+export const PRODUCTS = {
   hepta: { img: "hepta.png", name: "HEPTA SEF", color: "#C04BC6" },
   gripe: { img: "gripe.png", name: "GRIPE WATER", color: "#4A63E0" },
   butter: { img: "butter.png", name: "BUTTERY MILK", color: "#E6D21E" },
@@ -247,12 +247,14 @@ const LineUp: React.FC = () => {
 };
 
 /* ---------- captions: Montserrat Black caps, spoken word in a yellow box ---------- */
-const Captions: React.FC = () => {
+export const Captions: React.FC<{ data?: any[] }> = ({ data = caps as any[] }) => {
   const f = useCurrentFrame();
   const t = f / FPS;
-  const line = (caps as any[]).find((l) => t >= l.start && t < l.end);
+  const line = data.find((l) => t >= l.start && t < l.end);
   if (!line) return null;
   const k = interpolate(t - line.start, [0, 0.12], [0.85, 1], clamp);
+  const chars = line.words.reduce((a: number, w: any) => a + w.t.length, 0);
+  const fs = Math.min(56, 860 / (chars * 0.78 + line.words.length * 1.1));
   return (
     <div style={{ position: "absolute", top: 1290, left: 40, right: 120, textAlign: "center", whiteSpace: "nowrap", transform: `scale(${k})` }}>
       {line.words.map((w: any, i: number) => {
@@ -260,7 +262,7 @@ const Captions: React.FC = () => {
         return (
           <span key={i} style={{ display: "inline-block", margin: "0 8px", padding: "4px 16px", borderRadius: 16,
             background: on ? "#FFD400" : "transparent", color: on ? "#111" : "#fff", fontFamily: "MontBlack",
-            fontSize: 56, whiteSpace: "nowrap", textTransform: "uppercase", textShadow: on ? "none" : "0 4px 14px rgba(0,0,0,0.85)" }}>{w.t}</span>
+            fontSize: fs, whiteSpace: "nowrap", textTransform: "uppercase", textShadow: on ? "none" : "0 4px 14px rgba(0,0,0,0.85)" }}>{w.t}</span>
         );
       })}
     </div>
