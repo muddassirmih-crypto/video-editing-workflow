@@ -39,14 +39,15 @@ const PRODUCTS = {
 };
 
 /* ---------- background footage segments (footage.mp4 = person-free cut, 15.3 s) ---------- */
-const BG: { from: number; to: number; src: number; rate: number; dim?: number; blur?: number }[] = [
-  { from: 0, to: 8.2, src: 0.0, rate: 0.55 },
+const BG: { from: number; to: number; src: number; rate: number; dim?: number; blur?: number; file?: string }[] = [
+  { from: 0, to: 3.4, src: 9.0, rate: 1, file: "calf_clip3.mp4" },
+  { from: 3.4, to: 8.2, src: 0.0, rate: 0.7 },
   { from: 8.2, to: 11.62, src: 4.6, rate: 1.05 },
-  { from: 11.62, to: 15.1, src: 0.4, rate: 0.9, dim: 0.35, blur: 10 },
+  { from: 11.62, to: 15.1, src: 2.6, rate: 1, dim: 0.2, file: "calf_clip3.mp4" },
   { from: 15.1, to: 19.48, src: 0.2, rate: 0.5 },
   { from: 19.48, to: 24.1, src: 8.8, rate: 0.8 },
-  { from: 24.1, to: 28.12, src: 4.9, rate: 0.85 },
-  { from: 28.12, to: 31.8, src: 0.5, rate: 0.6, dim: 0.35, blur: 12 },
+  { from: 24.1, to: 28.12, src: 0.5, rate: 1, file: "calf_clip2.mp4" },
+  { from: 28.12, to: 31.8, src: 6.2, rate: 1, dim: 0.3, blur: 6, file: "calf_clip3.mp4" },
 ];
 
 const BgSeg: React.FC<{ seg: typeof BG[0] }> = ({ seg }) => {
@@ -60,7 +61,7 @@ const BgSeg: React.FC<{ seg: typeof BG[0] }> = ({ seg }) => {
   const cardDim = interpolate(f, [12, 30], [0, 0.22], clamp);
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
-      <OffthreadVideo src={staticFile("footage.mp4")} muted startFrom={s2f(seg.src)} playbackRate={seg.rate}
+      <OffthreadVideo src={staticFile(seg.file ?? "footage.mp4")} muted startFrom={s2f(seg.src)} playbackRate={seg.rate}
         style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})`,
           filter: `contrast(1.1) saturate(1.0) brightness(${1 - (seg.dim ?? cardDim)}) blur(${(seg.blur ?? 0) + w * 16}px)` }} />
     </AbsoluteFill>
