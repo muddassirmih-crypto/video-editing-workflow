@@ -28,3 +28,4 @@ assets/emoji/
 remotion/node_modules/
 remotion/out/
 remotion/public/*.mp4
+remotion/public/*.wav
