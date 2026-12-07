@@ -90,6 +90,7 @@ from the owner's viral CapCut reel), with good SFX, in ultra 4K.
 - For product reels the owner likes the **brand-cards** look (styles/brand-cards): framed
   footage + full-frame brand cards with the product cutout, stats and contact card.
 
+**Reply to the owner in ROMAN URDU (owner 2026-12-07), even when they write in Hindi/Urdu script.**
 The owner writes in Urdu (sometimes English or Roman Urdu). Reply in the language
 they used. Keep replies short and non-technical; they are a video creator, not a
 programmer. Never ask them to run commands.
