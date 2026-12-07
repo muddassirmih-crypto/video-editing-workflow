@@ -47,3 +47,5 @@ Aur kyun na ho bhai, taqreeban poore Pakistan se is ke orders aate hain. / Cheez
 golai bhi aati hai, chamak bhi aati hai. / Aur yeh jin sahab ko ja raha hai, Abuzar bhai, wo na jaane ab tak kitne bag
 le chuke hain. / (optional) Result hai na, bhai.
 Heading options sent: 1 قربانی کے جانور پالتے ہیں؟  2 پورے پاکستان سے آرڈر  3 وزن، گولائی اور چمک
+- Owner: heading = option 3 "وزن، گولائی اور چمک". Use ONLY footage.mov + clip2 (calf drinking) + clip3 (calves in field),
+  plus animal clips the owner sends. Do NOT use Mubeen-video shop clips. (No other animal clips are in the container.)
