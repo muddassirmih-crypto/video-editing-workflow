@@ -47,3 +47,4 @@ big glass card with the benefit line (e.g. "Buttery Milk se wazan barhega"). Own
 Asked owner for: POV hand clips (still pinch 2 s, then tap up, x3), original-quality footage, voice,
 and to pick 1 of 3 Urdu hooks. Cutouts exist: Raw/three-products/hepta-sef-cutout.png,
 Raw/bacha-hairan/gripe-water-mockup-cutout.png, Raw/butter-milk/butter-milk-bag-cutout.png.
+- Owner: CUT the part with the man (hand-footage.mov 0:14.3–0:17.4). Usable: 0:00–0:14.3 and 0:17.4–end (shelf shots).
