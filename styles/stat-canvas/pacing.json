@@ -1,0 +1,15 @@
+{
+  "reference": "inspiration.mp4",
+  "stats": {
+    "shots": 2,
+    "avg_shot": 12.52,
+    "median_shot": 12.52,
+    "min_shot": 4.01,
+    "max_shot": 21.03,
+    "cuts_per_minute": 2.4
+  },
+  "shot_lengths": [
+    21.03,
+    4.01
+  ]
+}
