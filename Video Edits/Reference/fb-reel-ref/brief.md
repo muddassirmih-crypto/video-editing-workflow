@@ -6,3 +6,5 @@
   - Raw/animal-feeder.mov — white calf drinking from feeder bottle (720x1280, 6.6 s)
   - 1–2 more animal clips coming from the owner.
 - Script: same as the inspiration (owner makes the voice in Google AI Studio and sends it back).
+  - Raw/Pinterest-1095922890603515314.mp4 — cow + calf in sunny green field (720x1280, 8 s)
+  - Raw/Pinterest-1003669466988168919.mp4 — goat kids drinking from bottle feeders in barn (720x1280, 29 s)
