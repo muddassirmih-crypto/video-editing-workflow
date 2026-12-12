@@ -1,0 +1,17 @@
+{
+  "reference": "hammoodi-order.mov",
+  "stats": {
+    "shots": 4,
+    "avg_shot": 6.35,
+    "median_shot": 4.45,
+    "min_shot": 2.3,
+    "max_shot": 14.2,
+    "cuts_per_minute": 7.1
+  },
+  "shot_lengths": [
+    2.3,
+    14.2,
+    5.9,
+    3.0
+  ]
+}

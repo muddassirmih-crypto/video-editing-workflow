@@ -46,6 +46,8 @@ LOOK v2" (4K, bright colourful grade, white-box captions, light glass widgets wi
 map card, product mockups on glass discs, product line-up ending, SFX recipe). Master example:
 `Video Edits/Export/three-products/`. The owner should never have to explain it again.
 
+**NEXT VIDEO (owner 2026-12-12):** make it in `styles/order-voicenote/style.md` (customer order: "نیا آرڈر آیا!" hook, customer brand card, WhatsApp voice-note bubble over farm footage, "آرڈر روانہ!" dispatch card + thank-you), from his reference TikTok.
+
 **NEXT VIDEO LAYOUT (owner 2026-11-20):** `styles/window-canvas/style.md`: illustration on a light canvas, the
 edited video inside rounded window(s) with label pills (from his IG reference).
 
