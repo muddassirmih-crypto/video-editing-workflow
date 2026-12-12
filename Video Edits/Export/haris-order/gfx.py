@@ -68,7 +68,7 @@ if True:
     page = None
     for k, v in pills.items():
         shot(page, k, f"<div class='wrap'>{v}</div>")
-    shot(page, "hook", "<div class='wrap'><span class='plate'>جانور ونڈا کھینچ کے کھائے گا!</span></div>")
+    shot(page, "hook", "<div class='wrap'><span class='plate' style='text-align:center;line-height:1.25'>جانور ونڈا<br>کھینچ کے کھائے گا!</span></div>")
     # farm card background with gold monogram ring + gold name (full frame)
     shot(page, "farm_card", f"""
     <div style="position:relative;width:2160px;height:3840px;overflow:hidden;{GREEN_BG}">

@@ -77,8 +77,8 @@
    "start": 0,
    "end": 3.6,
    "x": 0.5,
-   "y": 0.15,
-   "width": 0.357,
+   "y": 0.145,
+   "width": 0.518,
    "animation": "none"
   },
   {
@@ -86,8 +86,8 @@
    "start": 0,
    "end": 3.6,
    "x": 0.5,
-   "y": 0.225,
-   "width": 0.8,
+   "y": 0.245,
+   "width": 0.82,
    "animation": "none"
   },
   {
@@ -104,8 +104,8 @@
    "start": 4.2,
    "end": 6.0,
    "x": 0.5,
-   "y": 0.6,
-   "width": 0.342,
+   "y": 0.62,
+   "width": 0.513,
    "animation": "pop"
   },
   {
@@ -113,8 +113,8 @@
    "start": 4.84,
    "end": 6.0,
    "x": 0.5,
-   "y": 0.675,
-   "width": 0.244,
+   "y": 0.7,
+   "width": 0.342,
    "animation": "pop"
   },
   {
@@ -123,7 +123,7 @@
    "end": 7.48,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.402,
+   "width": 0.625,
    "animation": "pop"
   },
   {
@@ -132,7 +132,7 @@
    "end": 9.12,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.368,
+   "width": 0.573,
    "animation": "pop"
   },
   {
@@ -141,7 +141,7 @@
    "end": 10.18,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.3,
+   "width": 0.467,
    "animation": "pop"
   },
   {
@@ -150,7 +150,7 @@
    "end": 11.82,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.306,
+   "width": 0.476,
    "animation": "pop"
   },
   {
@@ -159,7 +159,7 @@
    "end": 13.04,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.246,
+   "width": 0.383,
    "animation": "pop"
   },
   {
@@ -168,7 +168,7 @@
    "end": 14.36,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.307,
+   "width": 0.478,
    "animation": "pop"
   },
   {
@@ -177,7 +177,7 @@
    "end": 15.26,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.218,
+   "width": 0.339,
    "animation": "pop"
   },
   {
@@ -186,7 +186,7 @@
    "end": 16.26,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.3,
+   "width": 0.467,
    "animation": "pop"
   },
   {
@@ -195,7 +195,7 @@
    "end": 17.6,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.316,
+   "width": 0.492,
    "animation": "pop"
   },
   {
@@ -204,7 +204,7 @@
    "end": 22.96,
    "x": 0.5,
    "y": 0.7,
-   "width": 0.359,
+   "width": 0.559,
    "animation": "pop"
   },
   {
@@ -230,8 +230,8 @@
    "start": 17.66,
    "end": 22.96,
    "x": 0.5,
-   "y": 0.145,
-   "width": 0.249,
+   "y": 0.15,
+   "width": 0.416,
    "animation": "pop"
   },
   {
@@ -239,8 +239,8 @@
    "start": 18.82,
    "end": 22.96,
    "x": 0.5,
-   "y": 0.21,
-   "width": 0.243,
+   "y": 0.225,
+   "width": 0.405,
    "animation": "pop"
   },
   {
@@ -248,8 +248,8 @@
    "start": 19.84,
    "end": 22.96,
    "x": 0.5,
-   "y": 0.275,
-   "width": 0.303,
+   "y": 0.3,
+   "width": 0.505,
    "animation": "pop"
   },
   {
@@ -266,26 +266,26 @@
    "start": 23.0,
    "end": 26.8,
    "x": 0.5,
-   "y": 0.15,
-   "width": 0.356,
+   "y": 0.145,
+   "width": 0.516,
    "animation": "pop"
   },
   {
    "file": "Video Edits/Raw/mega-vmix/mega-vmix-bag-cutout.png",
    "start": 23.2,
    "end": 26.8,
-   "x": 0.36,
-   "y": 0.46,
-   "width": 0.4,
+   "x": 0.34,
+   "y": 0.45,
+   "width": 0.37,
    "animation": "rise"
   },
   {
    "file": "Video Edits/Raw/heavy-gold/heavy-gold-bag-cutout.png",
    "start": 23.5,
    "end": 26.8,
-   "x": 0.62,
-   "y": 0.47,
-   "width": 0.4,
+   "x": 0.63,
+   "y": 0.45,
+   "width": 0.37,
    "animation": "rise"
   },
   {
@@ -293,8 +293,8 @@
    "start": 24.0,
    "end": 26.8,
    "x": 0.5,
-   "y": 0.625,
-   "width": 0.328,
+   "y": 0.655,
+   "width": 0.475,
    "animation": "pop"
   },
   {
@@ -302,8 +302,8 @@
    "start": 24.66,
    "end": 26.8,
    "x": 0.5,
-   "y": 0.695,
-   "width": 0.393,
+   "y": 0.73,
+   "width": 0.545,
    "animation": "pop"
   }
  ],
