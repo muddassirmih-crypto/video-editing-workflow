@@ -1,0 +1,426 @@
+{
+ "project": "haris-order",
+ "style": "order-voicenote",
+ "title": "Haris bhai ka order",
+ "summary": "Hook: janwar wanda kheench ke khata hai (cattle at trough), new order from Haris bhai's farm, Mega-VMix (Turkey) + Heavy Gold (Pakistan, Japanese DCP) bags in the vehicle, strong structure/bones/immunity over calf, 'Order rawana!' dispatch card + thank-you.",
+ "reference_notes": "order-voicenote: red-plate Urdu hook on frame 1, green farm card with gold monogram, white Urdu caption pills with red product words, green sunburst dispatch card with bag cutouts, red thank-you pill. No voice-note bubble (owner VO only).",
+ "output": {
+  "width": 2160,
+  "height": 3840,
+  "fps": 30,
+  "fit": "crop"
+ },
+ "shots": [
+  {
+   "src": "animals1.mov",
+   "in": 0,
+   "out": 3.6,
+   "mute": true,
+   "description": "HOOK: cattle pulling feed at the trough",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "animals1.mov",
+   "in": 3.6,
+   "out": 6.0,
+   "mute": true,
+   "description": "under farm card"
+  },
+  {
+   "src": "haris-order.mov",
+   "in": 0,
+   "out": 11.6,
+   "mute": true,
+   "description": "Heavy Gold + Mega-VMix bags in the vehicle",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "punch": [
+    [
+     4.18,
+     5.0
+    ],
+    [
+     6.2,
+     7.0
+    ]
+   ],
+   "punch_zoom": 1.06
+  },
+  {
+   "src": "animals2.mp4",
+   "in": 0,
+   "out": 5.36,
+   "mute": true,
+   "description": "Calf + cow strong in sunset field: structure, bones, immunity",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "animals1.mov",
+   "in": 6.0,
+   "out": 9.75,
+   "mute": true,
+   "description": "under dispatch card"
+  }
+ ],
+ "captions": false,
+ "overlays": [
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/hook_top.png",
+   "start": 0,
+   "end": 3.6,
+   "x": 0.5,
+   "y": 0.15,
+   "width": 0.357,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/hook.png",
+   "start": 0,
+   "end": 3.6,
+   "x": 0.5,
+   "y": 0.225,
+   "width": 0.8,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/farm_card.png",
+   "start": 3.6,
+   "end": 6.0,
+   "x": 0.5,
+   "y": 0.5,
+   "width": 1.0,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/farm_pill.png",
+   "start": 4.2,
+   "end": 6.0,
+   "x": 0.5,
+   "y": 0.6,
+   "width": 0.342,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/farm_new.png",
+   "start": 4.84,
+   "end": 6.0,
+   "x": 0.5,
+   "y": 0.675,
+   "width": 0.244,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c1.png",
+   "start": 6.04,
+   "end": 7.48,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.402,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c2.png",
+   "start": 7.48,
+   "end": 9.12,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.368,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c3.png",
+   "start": 9.12,
+   "end": 10.18,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.3,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c4.png",
+   "start": 10.18,
+   "end": 11.82,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.306,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c5.png",
+   "start": 11.82,
+   "end": 13.04,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.246,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c6.png",
+   "start": 13.04,
+   "end": 14.36,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.307,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c7.png",
+   "start": 14.36,
+   "end": 15.26,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.218,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c8.png",
+   "start": 15.26,
+   "end": 16.26,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.3,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c9.png",
+   "start": 16.26,
+   "end": 17.6,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.316,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/c10.png",
+   "start": 21.18,
+   "end": 22.96,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.359,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/mega-vmix/mega-vmix-bag-cutout.png",
+   "start": 10.18,
+   "end": 17.6,
+   "x": 0.31,
+   "y": 0.37,
+   "width": 0.36,
+   "animation": "rise"
+  },
+  {
+   "file": "Video Edits/Raw/heavy-gold/heavy-gold-bag-cutout.png",
+   "start": 12.2,
+   "end": 17.6,
+   "x": 0.65,
+   "y": 0.37,
+   "width": 0.36,
+   "animation": "rise"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/s1.png",
+   "start": 17.66,
+   "end": 22.96,
+   "x": 0.5,
+   "y": 0.145,
+   "width": 0.249,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/s2.png",
+   "start": 18.82,
+   "end": 22.96,
+   "x": 0.5,
+   "y": 0.21,
+   "width": 0.243,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/s3.png",
+   "start": 19.84,
+   "end": 22.96,
+   "x": 0.5,
+   "y": 0.275,
+   "width": 0.303,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/dispatch_bg.png",
+   "start": 22.96,
+   "end": 26.8,
+   "x": 0.5,
+   "y": 0.5,
+   "width": 1.0,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/d_top.png",
+   "start": 23.0,
+   "end": 26.8,
+   "x": 0.5,
+   "y": 0.15,
+   "width": 0.356,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/mega-vmix/mega-vmix-bag-cutout.png",
+   "start": 23.2,
+   "end": 26.8,
+   "x": 0.36,
+   "y": 0.46,
+   "width": 0.4,
+   "animation": "rise"
+  },
+  {
+   "file": "Video Edits/Raw/heavy-gold/heavy-gold-bag-cutout.png",
+   "start": 23.5,
+   "end": 26.8,
+   "x": 0.62,
+   "y": 0.47,
+   "width": 0.4,
+   "animation": "rise"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/d_prod.png",
+   "start": 24.0,
+   "end": 26.8,
+   "x": 0.5,
+   "y": 0.625,
+   "width": 0.328,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/haris-order/gfx/d_thanks.png",
+   "start": 24.66,
+   "end": 26.8,
+   "x": 0.5,
+   "y": 0.695,
+   "width": 0.393,
+   "animation": "pop"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "voice.wav",
+   "at": 0,
+   "volume": 1.0
+  },
+  {
+   "sound": "impact",
+   "at": 0.0,
+   "volume": 0.45
+  },
+  {
+   "sound": "whoosh",
+   "at": 3.5,
+   "volume": 0.4
+  },
+  {
+   "sound": "pop",
+   "at": 4.2,
+   "volume": 0.35
+  },
+  {
+   "sound": "pop",
+   "at": 4.84,
+   "volume": 0.35
+  },
+  {
+   "sound": "whoosh",
+   "at": 5.95,
+   "volume": 0.35
+  },
+  {
+   "sound": "pop",
+   "at": 10.18,
+   "volume": 0.4
+  },
+  {
+   "sound": "pop",
+   "at": 12.2,
+   "volume": 0.4
+  },
+  {
+   "sound": "ding",
+   "at": 16.26,
+   "volume": 0.35
+  },
+  {
+   "sound": "pop",
+   "at": 17.66,
+   "volume": 0.3
+  },
+  {
+   "sound": "pop",
+   "at": 18.82,
+   "volume": 0.3
+  },
+  {
+   "sound": "pop",
+   "at": 19.84,
+   "volume": 0.3
+  },
+  {
+   "sound": "whoosh",
+   "at": 22.9,
+   "volume": 0.4
+  },
+  {
+   "sound": "pop",
+   "at": 23.2,
+   "volume": 0.35
+  },
+  {
+   "sound": "pop",
+   "at": 23.5,
+   "volume": 0.35
+  },
+  {
+   "sound": "ching",
+   "at": 25.74,
+   "volume": 0.4
+  }
+ ],
+ "sfx_bank": "pro",
+ "backdrop": [
+  {
+   "start": 10.18,
+   "end": 17.6,
+   "blur": 0,
+   "dim": 0.22
+  }
+ ],
+ "look": {
+  "cinematic": 0.6,
+  "contrast": 1.06,
+  "saturation": 1.18,
+  "warmth": 0.03,
+  "sharpen": 0.6,
+  "vignette": 0.4,
+  "grain": 2,
+  "brightness": 0.02
+ },
+ "safe": {
+  "top": 0.12,
+  "bottom": 0.25,
+  "left": 0.06,
+  "right": 0.14
+ },
+ "fade": {
+  "in": 0,
+  "out": 0.4
+ },
+ "loudness": -14,
+ "quality": {
+  "crf": 17,
+  "preset": "slow"
+ }
+}
