@@ -393,7 +393,7 @@ _HDR_CACHE: dict = {}
 
 def hdr_to_sdr(src) -> str:
     """iPhone clips are HDR (HLG / PQ, BT.2020, 10-bit). Without tone mapping they come out grey and dull.
-    Tone-map them to BT.709 SDR (mobius, npl 150: natural whites, full colour). Empty string for SDR clips."""
+    Tone-map them to BT.709 SDR (mobius 0.3, npl 300: whites keep texture, natural colour; npl 150 blew out white bags). Empty string for SDR clips."""
     key = str(src)
     if key not in _HDR_CACHE:
         try:
@@ -405,7 +405,7 @@ def hdr_to_sdr(src) -> str:
         _HDR_CACHE[key] = t in ("arib-std-b67", "smpte2084")
     if not _HDR_CACHE[key]:
         return ""
-    return ("zscale=t=linear:npl=150,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:param=0.5:desat=0,"
+    return ("zscale=t=linear:npl=300,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:param=0.3:desat=0,"
             "zscale=t=bt709:m=bt709:r=tv,format=yuv420p10le,")
 
 
