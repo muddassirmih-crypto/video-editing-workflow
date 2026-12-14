@@ -1,0 +1,438 @@
+{
+  "project": "javed-hyderabad",
+  "style": "bold-clean",
+  "summary": "Buttery Milk bag going Karachi to Hyderabad for Javed Ansari bhai (repeat order): qurbani animals' weight, roundness, shine, finishing look. TikTok urdu-hook formula, owner's TTS voice with gaps cut.",
+  "reference_notes": "styles/urdu-hook: white Urdu on red plate at 0.0 s, real animals, Noori + Aslam subtitles, clean (owner: no clutter), 4K.",
+  "shots": [
+    {
+      "src": "animals2.mp4",
+      "in": 2.95,
+      "out": 6.3,
+      "mute": true,
+      "description": "Hook: Brahman calf running (heading on red plate)",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.05
+      },
+      "speed": 0.92
+    },
+    {
+      "src": "animals2.mp4",
+      "in": 9.15,
+      "out": 11.55,
+      "mute": true,
+      "description": "'Javed bhai ki tarah': calf facing camera",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.06
+      },
+      "speed": 0.89
+    },
+    {
+      "src": "bag.mov",
+      "in": 0.3,
+      "out": 1.55,
+      "mute": true,
+      "description": "'To yeh hai Buttery Milk!': bag reveal",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.04
+      },
+      "punch": [
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "punch_zoom": 1.07
+    },
+    {
+      "src": "bag.mov",
+      "in": 1.55,
+      "out": 6.05,
+      "mute": true,
+      "description": "Karachi se Hyderabad: Javed Ansari bhai's bag (trip card)",
+      "motion": {
+        "type": "zoom_out",
+        "amount": 0.05
+      }
+    },
+    {
+      "src": "Pinterest-1095922890603515314.mp4",
+      "in": 0.0,
+      "out": 4.3,
+      "mute": true,
+      "description": "Wazan, golai, chamak: cow + calf in golden light",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.05
+      }
+    },
+    {
+      "src": "animals2.mp4",
+      "in": 6.4,
+      "out": 9.05,
+      "mute": true,
+      "description": "Finishing wala look: calves side on",
+      "motion": {
+        "type": "zoom_out",
+        "amount": 0.05
+      },
+      "speed": 0.815
+    },
+    {
+      "src": "Pinterest-1095922890603515314.mp4",
+      "in": 4.3,
+      "out": 7.3,
+      "mute": true,
+      "description": "Emotional: 'bade dil se maal paalte hain'",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.06
+      }
+    },
+    {
+      "src": "animals2.mp4",
+      "in": 0.05,
+      "out": 2.85,
+      "mute": true,
+      "description": "Repeat order: calves together",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.05
+      },
+      "speed": 0.85
+    },
+    {
+      "src": "animals2.mp4",
+      "in": 11.65,
+      "out": 14.95,
+      "mute": true,
+      "description": "Ending: 'koi na koi khaas baat to hai' + Buttery Milk bag",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.04
+      }
+    }
+  ],
+  "captions": false,
+  "look": {
+    "cinematic": 0.7,
+    "contrast": 1.06,
+    "saturation": 1.12,
+    "warmth": 0.03,
+    "denoise": 0.6,
+    "sharpen": 0.7,
+    "vignette": 0.4,
+    "grain": 2
+  },
+  "overlays": [
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-heading.png",
+      "start": 0.0,
+      "end": 3.6,
+      "x": 0.5,
+      "y": 0.27,
+      "width": 0.84,
+      "animation": "none"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s01.png",
+      "start": 0.0,
+      "end": 2.2,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.86,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s02.png",
+      "start": 2.2,
+      "end": 3.65,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.518,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s03.png",
+      "start": 3.65,
+      "end": 5.42,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.796,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s04.png",
+      "start": 5.42,
+      "end": 6.35,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.22,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s05.png",
+      "start": 6.35,
+      "end": 7.6,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.641,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s06.png",
+      "start": 7.6,
+      "end": 9.7,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.851,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s07.png",
+      "start": 9.7,
+      "end": 12.1,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.765,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s08.png",
+      "start": 12.1,
+      "end": 13.4,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.444,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s09.png",
+      "start": 13.4,
+      "end": 14.7,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.54,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s10.png",
+      "start": 14.7,
+      "end": 16.4,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.51,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s11.png",
+      "start": 16.4,
+      "end": 18.2,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.528,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s12.png",
+      "start": 18.2,
+      "end": 19.65,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.585,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s13.png",
+      "start": 19.65,
+      "end": 21.2,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.506,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s14.png",
+      "start": 21.2,
+      "end": 21.9,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.332,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s15.png",
+      "start": 21.9,
+      "end": 22.65,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.614,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s16.png",
+      "start": 22.65,
+      "end": 24.25,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.746,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s17.png",
+      "start": 24.25,
+      "end": 25.95,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.655,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s18.png",
+      "start": 25.95,
+      "end": 27.5,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.491,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/javed-hyderabad/urdu-s19.png",
+      "start": 27.5,
+      "end": 29.0,
+      "x": 0.5,
+      "y": 0.7,
+      "width": 0.493,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/butter-milk/butter-milk-bag-cutout.png",
+      "start": 26.0,
+      "end": 29.2,
+      "x": 0.5,
+      "y": 0.4,
+      "width": 0.46,
+      "animation": "rise"
+    }
+  ],
+  "backdrop": [
+    {
+      "start": 26.0,
+      "end": 29.2,
+      "blur": 14,
+      "dim": 0.3
+    }
+  ],
+  "cards": [
+    {
+      "type": "trip",
+      "from": "KARACHI",
+      "to": "HYDERABAD",
+      "vehicle": "🚚",
+      "x": 0.46,
+      "y": 0.14,
+      "w": 0.66,
+      "h": 0.05,
+      "start": 7.6,
+      "end": 12.1,
+      "drive_time": 1.8,
+      "rtl": true
+    }
+  ],
+  "effects": [
+    {
+      "type": "light_leak",
+      "at": 0.0,
+      "dur": 0.8,
+      "color": "#FFC93C"
+    },
+    {
+      "type": "blur_whip",
+      "at": 6.33,
+      "dur": 0.12
+    },
+    {
+      "type": "light_leak",
+      "at": 19.6,
+      "dur": 0.9,
+      "color": "#FFB347"
+    },
+    {
+      "type": "blur_whip",
+      "at": 25.93,
+      "dur": 0.12
+    }
+  ],
+  "sfx": [
+    {
+      "file": "voice-tight.wav",
+      "at": 0.0,
+      "volume": 1.0
+    },
+    {
+      "sound": "impact",
+      "at": 0.0,
+      "volume": 0.32
+    },
+    {
+      "sound": "whoosh_fast",
+      "at": 0.03,
+      "volume": 0.2
+    },
+    {
+      "sound": "whoosh",
+      "at": 6.3,
+      "volume": 0.3
+    },
+    {
+      "sound": "pop",
+      "at": 6.4,
+      "volume": 0.3
+    },
+    {
+      "sound": "swoosh_up",
+      "at": 7.55,
+      "volume": 0.22
+    },
+    {
+      "sound": "whoosh",
+      "at": 12.05,
+      "volume": 0.22
+    },
+    {
+      "sound": "ding",
+      "at": 12.15,
+      "volume": 0.18
+    },
+    {
+      "sound": "ding",
+      "at": 13.45,
+      "volume": 0.18
+    },
+    {
+      "sound": "ding",
+      "at": 14.75,
+      "volume": 0.2
+    },
+    {
+      "sound": "whoosh",
+      "at": 25.9,
+      "volume": 0.28
+    },
+    {
+      "sound": "pop",
+      "at": 26.05,
+      "volume": 0.3
+    },
+    {
+      "sound": "ching",
+      "at": 27.55,
+      "volume": 0.25
+    }
+  ],
+  "fade": {
+    "out": 0.3
+  }
+}
