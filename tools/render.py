@@ -12,6 +12,7 @@ import argparse
 import os
 import re
 import shutil
+import subprocess
 import time
 from pathlib import Path
 
@@ -387,6 +388,27 @@ def esc(p: str) -> str:
     return p.replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
 
 
+_HDR_CACHE: dict = {}
+
+
+def hdr_to_sdr(src) -> str:
+    """iPhone clips are HDR (HLG / PQ, BT.2020, 10-bit). Without tone mapping they come out grey and dull.
+    Tone-map them to BT.709 SDR (mobius, npl 150: natural whites, full colour). Empty string for SDR clips."""
+    key = str(src)
+    if key not in _HDR_CACHE:
+        try:
+            t = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                "stream=color_transfer", "-of", "csv=p=0", key],
+                               capture_output=True, text=True).stdout.strip().strip(",").split(",")[0]
+        except Exception:
+            t = ""
+        _HDR_CACHE[key] = t in ("arib-std-b67", "smpte2084")
+    if not _HDR_CACHE[key]:
+        return ""
+    return ("zscale=t=linear:npl=150,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:param=0.5:desat=0,"
+            "zscale=t=bt709:m=bt709:r=tv,format=yuv420p10le,")
+
+
 def build_graph(edit: dict, work: Path, preview: bool) -> tuple[list[str], str, str, str]:
     o = edit["output"]
     fps = o["fps"]
@@ -397,7 +419,7 @@ def build_graph(edit: dict, work: Path, preview: bool) -> tuple[list[str], str, 
         inputs += ["-ss", f"{s['in']:.3f}", "-t", f"{s['out'] - s['in']:.3f}", "-i", str(s["_src"])]
         L = s["_len"]
         sp = f",setpts=PTS/{s['speed']}" if s["speed"] != 1 else ""
-        g.append(f"[{idx}:v]setpts=PTS-STARTPTS{sp}[r{n}]")
+        g.append(f"[{idx}:v]{hdr_to_sdr(s['_src'])}setpts=PTS-STARTPTS{sp}[r{n}]")
         g.append(edl.fit_filter(edit, s, f"[r{n}]", f"[f{n}]"))
         g.append(f"[f{n}]fps={fps}{edl.motion_filter(edit, s)},format=yuv420p,trim=duration={L:.3f},setpts=PTS-STARTPTS,settb=AVTB[v{n}]")
         vol = float(s.get("volume", 1.0))

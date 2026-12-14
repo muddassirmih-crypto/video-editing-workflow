@@ -57,6 +57,11 @@ yellow Bebas hero words, words clearing from blur), styles/glow-stack/style.md.
 from the owner's viral CapCut reel), with good SFX, in ultra 4K.
 
 **Owner's working rules (learned the hard way):**
+- (2026-12-14) Urdu text: ONLY two fonts, Jameel Noori Nastaleeq (`noori`) + Aslam (`aslam`, `aslam-yellow`, `aslam-red`)
+  for key words. But NEVER the same banner/caption look twice in a row: change the plate colour, contrast and design
+  per video (e.g. take the product's colours: Buttery Milk = deep green plate + white Noori + yellow Aslam).
+- (2026-12-14) iPhone clips are HDR (HLG): render.py now tone-maps them to SDR automatically (they used to look dull
+  and grey). Grade well but gently (nothing harsh), keep denoise low (<=0.3) so detail stays sharp.
 - Confirm caption WORDING with the owner first (Caption Review page), then do the rest.
   Never guess unclear words; mark them `_` with a note and ask.
 - Keep replies short: the owner works on a phone with limited usage. Do the work, show the

@@ -117,13 +117,13 @@
   ],
   "captions": false,
   "look": {
-    "cinematic": 0.7,
+    "cinematic": 0.6,
     "contrast": 1.06,
-    "saturation": 1.12,
+    "saturation": 1.1,
     "warmth": 0.03,
-    "denoise": 0.6,
-    "sharpen": 0.7,
-    "vignette": 0.4,
+    "denoise": 0.25,
+    "sharpen": 0.75,
+    "vignette": 0.35,
     "grain": 2
   },
   "overlays": [
@@ -142,7 +142,7 @@
       "end": 2.2,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.86,
+      "width": 0.847,
       "animation": "pop"
     },
     {
@@ -151,7 +151,7 @@
       "end": 3.65,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.518,
+      "width": 0.545,
       "animation": "pop"
     },
     {
@@ -160,7 +160,7 @@
       "end": 5.42,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.796,
+      "width": 0.803,
       "animation": "pop"
     },
     {
@@ -169,7 +169,7 @@
       "end": 6.35,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.22,
+      "width": 0.284,
       "animation": "pop"
     },
     {
@@ -178,7 +178,7 @@
       "end": 7.6,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.641,
+      "width": 0.684,
       "animation": "pop"
     },
     {
@@ -187,7 +187,7 @@
       "end": 9.7,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.851,
+      "width": 0.86,
       "animation": "pop"
     },
     {
@@ -196,7 +196,7 @@
       "end": 12.1,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.765,
+      "width": 0.781,
       "animation": "pop"
     },
     {
@@ -205,7 +205,7 @@
       "end": 13.4,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.444,
+      "width": 0.484,
       "animation": "pop"
     },
     {
@@ -214,7 +214,7 @@
       "end": 14.7,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.54,
+      "width": 0.572,
       "animation": "pop"
     },
     {
@@ -223,7 +223,7 @@
       "end": 16.4,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.51,
+      "width": 0.547,
       "animation": "pop"
     },
     {
@@ -232,7 +232,7 @@
       "end": 18.2,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.528,
+      "width": 0.55,
       "animation": "pop"
     },
     {
@@ -241,7 +241,7 @@
       "end": 19.65,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.585,
+      "width": 0.614,
       "animation": "pop"
     },
     {
@@ -250,7 +250,7 @@
       "end": 21.2,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.506,
+      "width": 0.547,
       "animation": "pop"
     },
     {
@@ -259,7 +259,7 @@
       "end": 21.9,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.332,
+      "width": 0.38,
       "animation": "pop"
     },
     {
@@ -268,7 +268,7 @@
       "end": 22.65,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.614,
+      "width": 0.651,
       "animation": "pop"
     },
     {
@@ -277,7 +277,7 @@
       "end": 24.25,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.746,
+      "width": 0.731,
       "animation": "pop"
     },
     {
@@ -286,7 +286,7 @@
       "end": 25.95,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.655,
+      "width": 0.669,
       "animation": "pop"
     },
     {
@@ -295,7 +295,7 @@
       "end": 27.5,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.491,
+      "width": 0.513,
       "animation": "pop"
     },
     {
@@ -304,16 +304,16 @@
       "end": 29.0,
       "x": 0.5,
       "y": 0.7,
-      "width": 0.493,
+      "width": 0.542,
       "animation": "pop"
     },
     {
-      "file": "Video Edits/Raw/butter-milk/butter-milk-bag-cutout.png",
+      "file": "Video Edits/Raw/javed-hyderabad/bag-card.png",
       "start": 26.0,
       "end": 29.2,
       "x": 0.5,
-      "y": 0.4,
-      "width": 0.46,
+      "y": 0.41,
+      "width": 0.56,
       "animation": "rise"
     }
   ],
@@ -338,7 +338,7 @@
       "start": 7.6,
       "end": 12.1,
       "drive_time": 1.8,
-      "rtl": true
+      "rtl": false
     }
   ],
   "effects": [
