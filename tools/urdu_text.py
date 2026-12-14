@@ -9,6 +9,7 @@ Each --line is "text:preset". Presets (see guides/urdu-typography.md):
   noori / noori-gold / noori-red   Jameel Noori Nastaleeq (owner's font, real Noori look)
   mehr            Mehr Nastaliq (ITU), elegant Nastaliq
   aslam           Aslam display Urdu
+  noori-on-yellow / aslam-on-red   owner's poster heading: small black Noori on yellow plate + big white Aslam on red plate
   mushaf          Al Mushaf (Arabic / Quranic naskh: Arabic text only)
   nastaliq        Noori-style Nastaliq (Gulzar), white, soft dark shadow  - the classic
   nastaliq-gold   same, gold #FFD400 with a thin dark stroke
@@ -48,6 +49,10 @@ PRESETS = {
     "aslam-red": dict(font="Aslam", color="#FF3B30", stroke=0, stroke_color="#000", shadow=True, lh=1.5, k=1.3),
     "mehr": dict(font="Mehr Nastaliq", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.8, k=1.15),
     "aslam": dict(font="Aslam", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.5, k=1.2),
+    # owner's TikTok poster heading (2026-12-14 sample): small black Noori line on a yellow plate above a big
+    # white Aslam line on a red plate. Each line carries its own plate.
+    "noori-on-yellow": dict(font="Jameel Noori Nastaleeq", color="#111111", stroke=0, stroke_color="#000", shadow=False, lh=1.7, k=1.25, plate="#FFD21F"),
+    "aslam-on-red": dict(font="Aslam", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.5, k=1.2, plate="#E0141E"),
     "mushaf": dict(font="Al Mushaf", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.6, k=1.1),
     "bold": dict(font="Lalezar", color="#FFFFFF", stroke=9, stroke_color="#000000", shadow=True, lh=1.25, k=1.05),
     "bold-yellow": dict(font="Lalezar", color="#FFD400", stroke=9, stroke_color="#000000", shadow=True, lh=1.25, k=1.05),
@@ -102,7 +107,8 @@ def main() -> None:
         size = args.size * p["k"] * sc
         stroke = f"-webkit-text-stroke:{p['stroke']}px {p['stroke_color']};paint-order:stroke fill;" if p["stroke"] else ""
         shadow = "text-shadow:0 6px 18px rgba(0,0,0,.55),0 2px 3px rgba(0,0,0,.5);" if p["shadow"] else ""
-        plate = {"dark": "rgba(0,0,0,.62)", "black": "#000", "red": "#E3121B", "blue": "#1E3FA0", "yellow": "#FFD400"}.get(args.plate, args.plate)
+        pl = p.get("plate") or args.plate
+        plate = {"dark": "rgba(0,0,0,.62)", "black": "#000", "red": "#E3121B", "blue": "#1E3FA0", "yellow": "#FFD400"}.get(pl, pl)
         box = (f"background:{plate};padding:.02em .45em .12em;border-radius:.22em;box-shadow:0 10px 30px rgba(0,0,0,.35);"
                if plate else "")
         rows.append(f'<div dir="{"ltr" if p.get("ltr") else "rtl"}" style="white-space:nowrap;font-family:\'{p["font"]}\';font-size:{size:.0f}px;'
