@@ -159,12 +159,21 @@
  },
  "overlays": [
   {
-   "file": "Video Edits/Raw/bachra-25-lakh/urdu-heading.png",
-   "start": 0.0,
+   "file": "Video Edits/Raw/bachra-25-lakh/urdu-head1.png",
+   "start": 0,
    "end": 2.88,
    "x": 0.47,
-   "y": 0.245,
-   "width": 0.72,
+   "y": 0.565,
+   "width": 0.4,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-25-lakh/urdu-head2.png",
+   "start": 0,
+   "end": 2.88,
+   "x": 0.47,
+   "y": 0.711,
+   "width": 0.66,
    "animation": "none"
   },
   {
