@@ -9,3 +9,5 @@
   could not download; asked owner to save + attach. Cut them to the script, no clip stays long.
 - Owner sends script → we return copy-paste VO text with style directions for Google AI Studio TTS → owner
   sends generated voice.
+
+- Frame-1 heading (owner chose option 2): کراچی سے ہزار کلومیٹر دور آرڈر! (white on red plate)
