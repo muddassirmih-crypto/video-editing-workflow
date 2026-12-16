@@ -22,15 +22,13 @@ body{width:1080px;height:1920px;position:relative;direction:rtl;font-family:Asla
 
 // ---------- static plates ----------
 const plates = {
-  bg: `<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,#5a3ee0 0%,#33208f 45%,#140a40 100%)"></div>
-  <div style="position:absolute;inset:0;background-image:radial-gradient(#ffffff22 2px,transparent 2.6px);background-size:36px 36px;-webkit-mask:linear-gradient(#000,#0000 60%)"></div>
-  <div style="position:absolute;left:120px;right:120px;top:1650px;height:260px;background:#b9f23a40;filter:blur(90px)"></div>
-  <div style="position:absolute;left:${WIN.x}px;top:${WIN.y}px;width:${WIN.w}px;height:${WIN.h}px;border-radius:${WIN.r}px;box-shadow:0 50px 90px #000a,0 0 0 16px #ffffff1c;background:#000"></div>`,
+  bg: `<div style="position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(#000a,#0000)"></div>
+  <div style="position:absolute;left:${WIN.x}px;top:${WIN.y}px;width:${WIN.w}px;height:${WIN.h}px;border-radius:${WIN.r}px;box-shadow:0 50px 90px #000b,0 0 0 16px #ffffff26;background:#000"></div>`,
   mask: `<div style="position:absolute;inset:0;background:#000"></div><div style="position:absolute;left:${WIN.x}px;top:${WIN.y}px;width:${WIN.w}px;height:${WIN.h}px;border-radius:${WIN.r}px;background:#fff"></div>`,
   // window-sized plates (900x1100) drawn at the window position, cropped later
-  sun: `<div style="position:absolute;left:${WIN.x}px;top:${WIN.y}px;width:${WIN.w}px;height:${WIN.h}px;overflow:hidden;background:repeating-conic-gradient(from 0deg at 50% 58%,#4a2fc4 0 7.5deg,#35209a 7.5deg 15deg)">
-    <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 58%,#8f78ff88,#0000 60%)"></div>
-    <img src="file://${RAW}/gripe-render.png" style="position:absolute;left:190px;top:250px;width:520px;filter:drop-shadow(0 40px 40px #0009)">
+  sun: `<div style="position:absolute;left:${WIN.x}px;top:${WIN.y}px;width:${WIN.w}px;height:${WIN.h}px;overflow:hidden">
+    <div style="position:absolute;left:250px;right:250px;top:700px;height:200px;background:#0008;filter:blur(40px);border-radius:50%"></div>
+    <img src="file://${RAW}/gripe-render.png" style="position:absolute;left:190px;top:250px;width:520px;filter:drop-shadow(0 40px 40px #000a)">
   </div>`,
   dark: `<div style="position:absolute;left:${WIN.x}px;top:${WIN.y}px;width:${WIN.w}px;height:${WIN.h}px;background:radial-gradient(ellipse at 50% 30%,#3c1a24,#120709)"></div>`,
 };
@@ -121,7 +119,7 @@ function page(){
       const f = path.join(OUT, `plate_${k}.html`);
       fs.writeFileSync(f, `<meta charset=utf-8><style>${font}</style>${plates[k]}`);
       await p.goto('file://'+f); await p.evaluate(()=>document.fonts.ready); await p.waitForTimeout(300);
-      await p.screenshot({path: path.join(OUT, `${k}.png`)});
+      await p.screenshot({path: path.join(OUT, `${k}.png`), omitBackground:true});
     }
   }
   const f = path.join(OUT, 'overlay.html');
