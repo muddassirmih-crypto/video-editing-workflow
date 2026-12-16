@@ -38,3 +38,11 @@
 - رنگ / لُک (گرم، ٹھنڈا، زیادہ رنگین، سیاہ و سفید...):
 - لوگو یا واٹر مارک:
 - آخری تاریخ:
+
+## Owner notes (2026-12-16)
+- Hook heading: "ونڈے کے سوا کچھ نہیں… پر گرائپ واٹر ضرور!" Noori Nastaliq + Aslam mix. NO red plate / white, something new.
+  Shown concepts: gold 3D + red stamp, purple 3D (label look), huge "گرائپ واٹر". Waiting for his pick.
+- Do NOT use the Hepta Sef / Gripe Water reference video. Use the owner's big-animal-drinking-water clip (to be re-sent).
+- Grade: subtle, only contrast/colour a little (not bright, not eye-catching):
+  eq=contrast=1.08:saturation=1.12:gamma=0.98:brightness=0.005, mild S-curve, colorbalance rm=0.02 bm=-0.01, unsharp 0.4
+- Voice: owner generates it in AI Studio from the Urdu script (گرائپ واٹر spelling).
