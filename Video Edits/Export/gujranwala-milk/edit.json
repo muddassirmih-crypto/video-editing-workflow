@@ -7,8 +7,8 @@
  "shots": [
   {
    "src": "gujranwala-3.mov",
-   "in": 0.3,
-   "out": 4.35,
+   "in": 5.1,
+   "out": 9.15,
    "mute": true,
    "description": "Hook: aerial Gujranwala, red-plate heading",
    "motion": {
@@ -18,8 +18,8 @@
   },
   {
    "src": "gujranwala-3.mov",
-   "in": 13.0,
-   "out": 16.1,
+   "in": 13.4,
+   "out": 16.5,
    "mute": true,
    "description": "Aerial river bridge: Abdul Hannan bhai ko maal",
    "motion": {
@@ -186,8 +186,8 @@
   },
   {
    "src": "gujranwala-3.mov",
-   "in": 4.5,
-   "out": 6.6,
+   "in": 24.5,
+   "out": 26.6,
    "mute": true,
    "description": "Aerial: jab cheez achhi ho",
    "motion": {
@@ -208,8 +208,8 @@
   },
   {
    "src": "gujranwala-3.mov",
-   "in": 8.0,
-   "out": 10.7,
+   "in": 9.1,
+   "out": 11.8,
    "mute": true,
    "description": "Aerial + route card Karachi to Gujranwala",
    "motion": {
