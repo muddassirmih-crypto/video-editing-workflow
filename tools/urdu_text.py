@@ -44,6 +44,8 @@ PRESETS = {
     "noori": dict(font="Jameel Noori Nastaleeq", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.7, k=1.25),
     "noori-gold": dict(font="Jameel Noori Nastaleeq", color="#FFD400", stroke=5, stroke_color="#1a1200", shadow=True, lh=1.7, k=1.25),
     "noori-red": dict(font="Jameel Noori Nastaleeq", color="#FF2A2A", stroke=7, stroke_color="#FFFFFF", shadow=True, lh=1.7, k=1.25),
+    "noori-ink": dict(font="Jameel Noori Nastaleeq", color="#10331F", stroke=0, stroke_color="#000", shadow=False, lh=1.7, k=1.25),
+    "aslam-green": dict(font="Aslam", color="#0E8A3E", stroke=0, stroke_color="#000", shadow=False, lh=1.5, k=1.3),
     "aslam-yellow": dict(font="Aslam", color="#FFC93C", stroke=0, stroke_color="#000", shadow=True, lh=1.5, k=1.3),
     "aslam-red": dict(font="Aslam", color="#FF3B30", stroke=0, stroke_color="#000", shadow=True, lh=1.5, k=1.3),
     "mehr": dict(font="Mehr Nastaliq", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.8, k=1.15),

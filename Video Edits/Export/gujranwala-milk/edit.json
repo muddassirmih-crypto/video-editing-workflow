@@ -1,0 +1,561 @@
+{
+ "project": "gujranwala-milk",
+ "style": "bold-clean",
+ "title": "Gujranwala Milk",
+ "summary": "42 s dispatch reel: Buttery Milk + Hepta Sef + Life Gripe Water going from Karachi to Abdul Hannan bhai in Gujranwala (pehlwanon ka shehar). Owner's TTS voice-over, Urdu red-plate hook, white-pill Urdu captions, route card, thank-you end card.",
+ "reference_notes": "Naveed bhai TikTok (@ktvet1): full voice-over, white pill Urdu captions with green ink, green accent, end card in green. Owner's urdu-hook formula: white Urdu on red plate at frame 1, animals in frame. No reference footage or logos used.",
+ "shots": [
+  {
+   "src": "gujranwala-3.mov",
+   "in": 0.3,
+   "out": 3.4,
+   "mute": true,
+   "description": "Hook: aerial Gujranwala, red-plate heading",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   }
+  },
+  {
+   "src": "gujranwala-3.mov",
+   "in": 13.0,
+   "out": 16.1,
+   "mute": true,
+   "description": "Aerial river bridge: Abdul Hannan bhai ko maal",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "gujranwala-1.mov",
+   "in": 0.5,
+   "out": 2.7,
+   "mute": true,
+   "description": "Calf in the field: janwaron ka wazan",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "raw-milk.mov",
+   "in": 1.6,
+   "out": 3.6,
+   "mute": true,
+   "description": "Buttery Milk bag (product reveal)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   }
+  },
+  {
+   "src": "gujranwala-1.mov",
+   "in": 5.0,
+   "out": 7.0,
+   "mute": true,
+   "description": "Calf: wazan barhega",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   }
+  },
+  {
+   "src": "gujranwala-2.mov",
+   "in": 0.5,
+   "out": 1.9,
+   "mute": true,
+   "description": "Goat kids: chamak aayegi",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "raw-milk.mov",
+   "in": 4.8,
+   "out": 6.2,
+   "mute": true,
+   "description": "Shelf: Hepta Sef + Gripe Water",
+   "motion": {
+    "type": "pan_right",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "raw-milk.mov",
+   "in": 9.3,
+   "out": 10.5,
+   "mute": true,
+   "description": "Life Gripe Water close",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "gujranwala-1.mov",
+   "in": 8.0,
+   "out": 10.2,
+   "mute": true,
+   "description": "Calf: jo wanda de rahe hain",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "raw-milk.mov",
+   "in": 20.0,
+   "out": 21.9,
+   "mute": true,
+   "description": "Buttery Milk bag + Hepta Sef: hazam",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "raw-milk.mov",
+   "in": 11.0,
+   "out": 12.9,
+   "mute": true,
+   "description": "Gripe Water: subah nihaar munh",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "gujranwala-2.mov",
+   "in": 2.5,
+   "out": 4.4,
+   "mute": true,
+   "description": "Goat kids: fresh feel",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "gujranwala-1.mov",
+   "in": 3.0,
+   "out": 4.6,
+   "mute": true,
+   "description": "Calf: shaam ko wande se pehle",
+   "zoom": 1.15,
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "raw-milk.mov",
+   "in": 14.0,
+   "out": 15.1,
+   "mute": true,
+   "description": "Hepta Sef bottle",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   }
+  },
+  {
+   "src": "gujranwala-2.mov",
+   "in": 4.4,
+   "out": 6.1,
+   "mute": true,
+   "description": "Goat kids: jo wanda khilayein",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "gujranwala-1.mov",
+   "in": 1.0,
+   "out": 2.8,
+   "mute": true,
+   "description": "Calf close: jism ko lage",
+   "zoom": 1.35,
+   "focus_y": 0.3,
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "gujranwala-3.mov",
+   "in": 4.5,
+   "out": 6.6,
+   "mute": true,
+   "description": "Aerial: jab cheez achhi ho",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "gujranwala-3.mov",
+   "in": 17.0,
+   "out": 19.2,
+   "mute": true,
+   "description": "Aerial river: fasla",
+   "motion": {
+    "type": "pan_left",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "gujranwala-3.mov",
+   "in": 8.0,
+   "out": 10.7,
+   "mute": true,
+   "description": "Aerial + route card Karachi to Gujranwala",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "gujranwala-3.mov",
+   "in": 22.0,
+   "out": 23.5,
+   "mute": true,
+   "description": "Aerial: ye order ja raha hai",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "raw-milk.mov",
+   "in": 1.6,
+   "out": 3.76,
+   "mute": true,
+   "description": "End: Buttery Milk bag slow, thank-you card",
+   "speed": 0.6,
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  }
+ ],
+ "captions": false,
+ "overlays": [
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-hook.png",
+   "start": 0.0,
+   "end": 3.05,
+   "x": 0.46,
+   "y": 0.3,
+   "width": 0.78,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c01.png",
+   "start": 0.24,
+   "end": 3.1,
+   "x": 0.47,
+   "y": 0.669,
+   "width": 0.78,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c02.png",
+   "start": 3.2,
+   "end": 6.2,
+   "x": 0.47,
+   "y": 0.63,
+   "width": 0.78,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c03.png",
+   "start": 6.42,
+   "end": 9.4,
+   "x": 0.47,
+   "y": 0.616,
+   "width": 0.737,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c04.png",
+   "start": 9.42,
+   "end": 10.45,
+   "x": 0.47,
+   "y": 0.647,
+   "width": 0.707,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c05.png",
+   "start": 10.5,
+   "end": 11.65,
+   "x": 0.47,
+   "y": 0.665,
+   "width": 0.463,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c06.png",
+   "start": 11.7,
+   "end": 12.65,
+   "x": 0.47,
+   "y": 0.665,
+   "width": 0.493,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c07.png",
+   "start": 12.7,
+   "end": 13.8,
+   "x": 0.47,
+   "y": 0.662,
+   "width": 0.567,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c08.png",
+   "start": 13.88,
+   "end": 16.3,
+   "x": 0.47,
+   "y": 0.61,
+   "width": 0.772,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c09.png",
+   "start": 16.36,
+   "end": 17.9,
+   "x": 0.47,
+   "y": 0.665,
+   "width": 0.707,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c10.png",
+   "start": 17.96,
+   "end": 20.4,
+   "x": 0.47,
+   "y": 0.613,
+   "width": 0.552,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c11.png",
+   "start": 20.62,
+   "end": 22.45,
+   "x": 0.47,
+   "y": 0.662,
+   "width": 0.77,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c12.png",
+   "start": 22.5,
+   "end": 24.3,
+   "x": 0.47,
+   "y": 0.662,
+   "width": 0.743,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c13.png",
+   "start": 24.36,
+   "end": 27.0,
+   "x": 0.47,
+   "y": 0.613,
+   "width": 0.63,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c14.png",
+   "start": 27.12,
+   "end": 28.8,
+   "x": 0.47,
+   "y": 0.665,
+   "width": 0.576,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c15.png",
+   "start": 28.84,
+   "end": 30.5,
+   "x": 0.47,
+   "y": 0.662,
+   "width": 0.752,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c16.png",
+   "start": 30.92,
+   "end": 32.28,
+   "x": 0.47,
+   "y": 0.665,
+   "width": 0.57,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c17.png",
+   "start": 32.32,
+   "end": 34.7,
+   "x": 0.47,
+   "y": 0.664,
+   "width": 0.78,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c18.png",
+   "start": 35.06,
+   "end": 37.6,
+   "x": 0.47,
+   "y": 0.623,
+   "width": 0.78,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c19.png",
+   "start": 37.66,
+   "end": 38.95,
+   "x": 0.47,
+   "y": 0.662,
+   "width": 0.554,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-end.png",
+   "start": 39.1,
+   "end": 42.6,
+   "x": 0.46,
+   "y": 0.42,
+   "width": 0.78,
+   "animation": "pop"
+  }
+ ],
+ "cards": [
+  {
+   "type": "route",
+   "from": "Karachi",
+   "to": "Gujranwala",
+   "label": "Dispatch · 1000+ KM",
+   "title": "Karachi → Gujranwala",
+   "x": 0.46,
+   "y": 0.3,
+   "w": 0.76,
+   "h": 0.3,
+   "route_time": 1.2,
+   "color": "#E3121B",
+   "vehicle": "🚚",
+   "start": 35.0,
+   "end": 38.9
+  }
+ ],
+ "backdrop": [
+  {
+   "start": 39.0,
+   "end": 42.6,
+   "blur": 16,
+   "dim": 0.3
+  }
+ ],
+ "look": {
+  "cinematic": 0.6,
+  "contrast": 1.06,
+  "saturation": 1.15,
+  "brightness": 0.02,
+  "warmth": 0.03,
+  "denoise": 0.8,
+  "sharpen": 0.8,
+  "vignette": 0.4,
+  "grain": 2
+ },
+ "effects": [
+  {
+   "type": "blur_whip",
+   "at": 3.05,
+   "dur": 0.12
+  },
+  {
+   "type": "blur_whip",
+   "at": 13.75,
+   "dur": 0.1
+  },
+  {
+   "type": "blur_whip",
+   "at": 30.45,
+   "dur": 0.12
+  },
+  {
+   "type": "blur_whip",
+   "at": 34.75,
+   "dur": 0.12
+  },
+  {
+   "type": "light_leak",
+   "at": 38.95,
+   "dur": 0.9,
+   "color": "#FFD27A"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "voice-trim.wav",
+   "at": 0.15,
+   "volume": 1.0
+  },
+  {
+   "sound": "impact",
+   "at": 0.0,
+   "volume": 0.35
+  },
+  {
+   "sound": "whoosh",
+   "at": 3.0,
+   "volume": 0.3
+  },
+  {
+   "sound": "pop",
+   "at": 9.42,
+   "volume": 0.25
+  },
+  {
+   "sound": "ding",
+   "at": 12.7,
+   "volume": 0.18
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 13.8,
+   "volume": 0.22
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 30.4,
+   "volume": 0.22
+  },
+  {
+   "sound": "whoosh",
+   "at": 34.75,
+   "volume": 0.28
+  },
+  {
+   "sound": "ching",
+   "at": 36.3,
+   "volume": 0.18
+  },
+  {
+   "sound": "whoosh",
+   "at": 38.95,
+   "volume": 0.25
+  },
+  {
+   "sound": "ding",
+   "at": 39.15,
+   "volume": 0.18
+  }
+ ],
+ "fade": {
+  "out": 0.3
+ }
+}
