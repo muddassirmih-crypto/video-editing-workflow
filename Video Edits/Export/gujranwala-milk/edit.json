@@ -2,7 +2,7 @@
  "project": "gujranwala-milk",
  "style": "bold-clean",
  "title": "Gujranwala Milk",
- "summary": "43 s dispatch reel. INTRO: 'janwaron ka wazan barhane wala zabardast doodh, Buttery Milk' with green highlight heading, then Karachi -> Gujranwala order for Abdul Hannan bhai (blue hook), Hepta Sef + Gripe Water, route card, thank-you card.",
+ "summary": "47.5 s dispatch reel: 4 s highlight intro (copy of the Buttery Milk line with green heading) + the full v2 video (Karachi -> Gujranwala order for Abdul Hannan bhai).",
  "reference_notes": "Naveed bhai TikTok (@ktvet1): full voice-over, white pill Urdu captions with green ink, green accent, end card in green. Owner's urdu-hook formula: white Urdu on red plate at frame 1, animals in frame. No reference footage or logos used.",
  "shots": [
   {
@@ -30,7 +30,7 @@
   {
    "src": "gujranwala-3.mov",
    "in": 5.1,
-   "out": 9.1,
+   "out": 9.15,
    "mute": true,
    "description": "Hook: aerial Gujranwala, red-plate heading",
    "motion": {
@@ -41,12 +41,34 @@
   {
    "src": "gujranwala-3.mov",
    "in": 13.4,
-   "out": 16.4,
+   "out": 16.5,
    "mute": true,
    "description": "Aerial river bridge: Abdul Hannan bhai ko maal",
    "motion": {
     "type": "zoom_out",
     "amount": 0.06
+   }
+  },
+  {
+   "src": "gujranwala-1.mov",
+   "in": 0.5,
+   "out": 2.7,
+   "mute": true,
+   "description": "Calf in the field: janwaron ka wazan",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "raw-milk.mov",
+   "in": 1.6,
+   "out": 3.6,
+   "mute": true,
+   "description": "Buttery Milk bag (product reveal)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
    }
   },
   {
@@ -264,7 +286,7 @@
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-hook.png",
    "start": 4.0,
-   "end": 7.9,
+   "end": 8.0,
    "x": 0.46,
    "y": 0.3,
    "width": 0.78,
@@ -272,8 +294,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c01.png",
-   "start": 4.15,
-   "end": 7.9,
+   "start": 4.3,
+   "end": 8.05,
    "x": 0.47,
    "y": 0.669,
    "width": 0.78,
@@ -281,17 +303,35 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c02.png",
-   "start": 8.0,
-   "end": 6.8,
+   "start": 8.15,
+   "end": 11.15,
    "x": 0.47,
    "y": 0.63,
    "width": 0.78,
    "animation": "pop"
   },
   {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c03.png",
+   "start": 11.37,
+   "end": 14.35,
+   "x": 0.47,
+   "y": 0.616,
+   "width": 0.737,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/gujranwala-milk/urdu-c04.png",
+   "start": 14.37,
+   "end": 15.4,
+   "x": 0.47,
+   "y": 0.647,
+   "width": 0.707,
+   "animation": "pop"
+  },
+  {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c05.png",
-   "start": 11.1,
-   "end": 12.25,
+   "start": 15.45,
+   "end": 16.6,
    "x": 0.47,
    "y": 0.665,
    "width": 0.463,
@@ -299,8 +339,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c06.png",
-   "start": 12.3,
-   "end": 13.25,
+   "start": 16.65,
+   "end": 17.6,
    "x": 0.47,
    "y": 0.665,
    "width": 0.493,
@@ -308,8 +348,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c07.png",
-   "start": 13.3,
-   "end": 14.4,
+   "start": 17.65,
+   "end": 18.75,
    "x": 0.47,
    "y": 0.662,
    "width": 0.567,
@@ -317,8 +357,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c08.png",
-   "start": 14.48,
-   "end": 16.9,
+   "start": 18.83,
+   "end": 21.25,
    "x": 0.47,
    "y": 0.61,
    "width": 0.772,
@@ -326,8 +366,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c09.png",
-   "start": 16.96,
-   "end": 18.5,
+   "start": 21.31,
+   "end": 22.85,
    "x": 0.47,
    "y": 0.665,
    "width": 0.707,
@@ -335,8 +375,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c10.png",
-   "start": 18.56,
-   "end": 21.0,
+   "start": 22.91,
+   "end": 25.35,
    "x": 0.47,
    "y": 0.613,
    "width": 0.552,
@@ -344,8 +384,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c11.png",
-   "start": 21.22,
-   "end": 23.05,
+   "start": 25.57,
+   "end": 27.4,
    "x": 0.47,
    "y": 0.662,
    "width": 0.77,
@@ -353,8 +393,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c12.png",
-   "start": 23.1,
-   "end": 24.9,
+   "start": 27.45,
+   "end": 29.25,
    "x": 0.47,
    "y": 0.662,
    "width": 0.743,
@@ -362,8 +402,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c13.png",
-   "start": 24.96,
-   "end": 27.6,
+   "start": 29.31,
+   "end": 31.95,
    "x": 0.47,
    "y": 0.613,
    "width": 0.63,
@@ -371,8 +411,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c14.png",
-   "start": 27.72,
-   "end": 29.4,
+   "start": 32.07,
+   "end": 33.75,
    "x": 0.47,
    "y": 0.665,
    "width": 0.576,
@@ -380,8 +420,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c15.png",
-   "start": 29.44,
-   "end": 31.1,
+   "start": 33.79,
+   "end": 35.45,
    "x": 0.47,
    "y": 0.662,
    "width": 0.752,
@@ -389,8 +429,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c16.png",
-   "start": 31.52,
-   "end": 32.88,
+   "start": 35.87,
+   "end": 37.23,
    "x": 0.47,
    "y": 0.665,
    "width": 0.57,
@@ -398,8 +438,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c17.png",
-   "start": 32.92,
-   "end": 35.3,
+   "start": 37.27,
+   "end": 39.65,
    "x": 0.47,
    "y": 0.664,
    "width": 0.78,
@@ -407,8 +447,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c18.png",
-   "start": 35.66,
-   "end": 38.2,
+   "start": 40.01,
+   "end": 42.55,
    "x": 0.47,
    "y": 0.623,
    "width": 0.78,
@@ -416,8 +456,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-c19.png",
-   "start": 38.26,
-   "end": 39.55,
+   "start": 42.61,
+   "end": 43.9,
    "x": 0.47,
    "y": 0.662,
    "width": 0.554,
@@ -425,8 +465,8 @@
   },
   {
    "file": "Video Edits/Raw/gujranwala-milk/urdu-end.png",
-   "start": 39.7,
-   "end": 43.2,
+   "start": 44.05,
+   "end": 47.55,
    "x": 0.46,
    "y": 0.42,
    "width": 0.78,
@@ -447,14 +487,14 @@
    "route_time": 1.2,
    "color": "#E3121B",
    "vehicle": "🚚",
-   "start": 35.6,
-   "end": 39.5
+   "start": 39.95,
+   "end": 43.85
   }
  ],
  "backdrop": [
   {
-   "start": 39.6,
-   "end": 43.2,
+   "start": 43.95,
+   "end": 47.55,
    "blur": 16,
    "dim": 0.3
   }
@@ -473,44 +513,44 @@
  "effects": [
   {
    "type": "blur_whip",
-   "at": 7.85,
+   "at": 8.0,
    "dur": 0.12
   },
   {
    "type": "blur_whip",
-   "at": 14.35,
+   "at": 18.7,
    "dur": 0.1
   },
   {
    "type": "blur_whip",
-   "at": 31.05,
+   "at": 35.4,
    "dur": 0.12
   },
   {
    "type": "blur_whip",
-   "at": 35.35,
+   "at": 39.7,
    "dur": 0.12
   },
   {
    "type": "light_leak",
-   "at": 39.55,
+   "at": 43.9,
    "dur": 0.9,
    "color": "#FFD27A"
   },
   {
    "type": "blur_whip",
-   "at": 3.95,
-   "dur": 0.12
+   "at": 2.55,
+   "dur": 0.1
   },
   {
    "type": "blur_whip",
-   "at": 2.55,
-   "dur": 0.1
+   "at": 3.95,
+   "dur": 0.12
   }
  ],
  "sfx": [
   {
-   "file": "voice-v2.wav",
+   "file": "voice-intro.wav",
    "at": 0.0,
    "volume": 1.0
   },
@@ -518,6 +558,11 @@
    "sound": "impact",
    "at": 0.0,
    "volume": 0.35
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 2.55,
+   "volume": 0.22
   },
   {
    "sound": "pop",
@@ -530,49 +575,59 @@
    "volume": 0.3
   },
   {
+   "file": "voice-v1.wav",
+   "at": 4.15,
+   "volume": 1.0
+  },
+  {
+   "sound": "impact",
+   "at": 4.0,
+   "volume": 0.25
+  },
+  {
    "sound": "whoosh",
-   "at": 7.8,
+   "at": 7.95,
    "volume": 0.3
   },
   {
-   "sound": "ding",
-   "at": 13.3,
-   "volume": 0.18
-  },
-  {
-   "sound": "swoosh_up",
-   "at": 14.4,
-   "volume": 0.22
-  },
-  {
-   "sound": "whoosh_fast",
-   "at": 31.0,
-   "volume": 0.22
-  },
-  {
-   "sound": "whoosh",
-   "at": 35.35,
-   "volume": 0.28
-  },
-  {
-   "sound": "ching",
-   "at": 36.9,
-   "volume": 0.18
-  },
-  {
-   "sound": "whoosh",
-   "at": 39.55,
+   "sound": "pop",
+   "at": 14.37,
    "volume": 0.25
   },
   {
    "sound": "ding",
-   "at": 39.75,
+   "at": 17.65,
    "volume": 0.18
   },
   {
-   "sound": "whoosh_fast",
-   "at": 2.55,
+   "sound": "swoosh_up",
+   "at": 18.75,
    "volume": 0.22
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 35.35,
+   "volume": 0.22
+  },
+  {
+   "sound": "whoosh",
+   "at": 39.7,
+   "volume": 0.28
+  },
+  {
+   "sound": "ching",
+   "at": 41.25,
+   "volume": 0.18
+  },
+  {
+   "sound": "whoosh",
+   "at": 43.9,
+   "volume": 0.25
+  },
+  {
+   "sound": "ding",
+   "at": 44.1,
+   "volume": 0.18
   }
  ],
  "fade": {
