@@ -337,14 +337,23 @@
   {
    "file": "Video Edits/Raw/copper-capsule/g-sub15.png",
    "start": 22.98,
-   "end": 25.2,
-   "x": 0.4988,
+   "end": 23.94,
+   "x": 0.4991,
    "y": 0.6996,
-   "width": 0.6616,
+   "width": 0.3333,
    "animation": "fade"
   },
   {
    "file": "Video Edits/Raw/copper-capsule/g-sub16.png",
+   "start": 23.94,
+   "end": 25.2,
+   "x": 0.4981,
+   "y": 0.6957,
+   "width": 0.3667,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/copper-capsule/g-sub17.png",
    "start": 25.2,
    "end": 26.16,
    "x": 0.5019,
@@ -353,7 +362,7 @@
    "animation": "fade"
   },
   {
-   "file": "Video Edits/Raw/copper-capsule/g-sub17.png",
+   "file": "Video Edits/Raw/copper-capsule/g-sub18.png",
    "start": 26.16,
    "end": 27.95,
    "x": 0.4981,
@@ -362,7 +371,7 @@
    "animation": "fade"
   },
   {
-   "file": "Video Edits/Raw/copper-capsule/g-sub18.png",
+   "file": "Video Edits/Raw/copper-capsule/g-sub19.png",
    "start": 28.16,
    "end": 29.58,
    "x": 0.4991,
@@ -371,7 +380,7 @@
    "animation": "fade"
   },
   {
-   "file": "Video Edits/Raw/copper-capsule/g-sub19.png",
+   "file": "Video Edits/Raw/copper-capsule/g-sub20.png",
    "start": 29.58,
    "end": 30.9,
    "x": 0.4981,
@@ -380,7 +389,7 @@
    "animation": "fade"
   },
   {
-   "file": "Video Edits/Raw/copper-capsule/g-sub20.png",
+   "file": "Video Edits/Raw/copper-capsule/g-sub21.png",
    "start": 30.98,
    "end": 32.46,
    "x": 0.4998,
