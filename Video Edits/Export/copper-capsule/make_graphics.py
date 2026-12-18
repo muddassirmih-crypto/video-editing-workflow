@@ -52,7 +52,7 @@ CSS = f"""
 .good{{background:rgba(255,255,255,.95);color:#111;border:none;box-shadow:0 10px 28px rgba(0,0,0,.35);}}
 .tag{{font-family:Lalezar;font-size:76px;line-height:1.35;color:#1b1400;background:{YEL};border-radius:18px;padding:0 .5em .06em;
       box-shadow:0 10px 26px rgba(0,0,0,.35);}}
-.cap{{font-family:Noori;font-size:84px;line-height:1.75;color:{CREAM};direction:rtl;white-space:nowrap;text-align:center;
+.cap{{font-family:Noori;font-size:96px;line-height:1.75;color:{CREAM};direction:rtl;white-space:nowrap;text-align:center;
       -webkit-text-stroke:7px rgba(20,12,6,.88);paint-order:stroke fill;
       text-shadow:0 5px 16px rgba(0,0,0,.6);}}
 .cap b{{font-weight:400;color:{AMBER};}}
@@ -74,11 +74,11 @@ def add(name, html, start, end, anim="pop"):
 add("heading", f'<div class="box" style="top:300px"><div class="ur pill">اچھی خوراک، پھر بھی</div>'
                f'<div class="ur plate">رنگ پھیکا؟</div></div>', 0.0, 3.44, "none")
 # 2. problem card
-add("problem", f'<div class="box" style="top:520px"><div class="card">'
+add("problem", f'<div class="box" style="top:900px"><div class="card">'
                f'<div class="row">{X_SVG}<span>رنگ پھیکا</span></div>'
                f'<div class="row">{X_SVG}<span>بال گرنا</span></div></div></div>', 8.0, 9.96, "pop")
 # 3. cause
-add("cause", f'<div class="box" style="top:470px"><div class="ur pill" style="font-size:54px">وجہ ہو سکتی ہے</div>'
+add("cause", f'<div class="box" style="top:900px"><div class="ur pill" style="font-size:54px">وجہ ہو سکتی ہے</div>'
              f'<div class="ur plate" style="background:{COPPER};font-size:118px">کاپر کی کمی</div></div>', 10.9, 12.46, "pop")
 # 4. product name with a capsule for the I + imported badge
 add("name", f'<div class="box" style="top:300px"><div style="font-family:MontBlack;font-size:118px;letter-spacing:2px;color:#fff;'
