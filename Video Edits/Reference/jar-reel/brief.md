@@ -10,3 +10,6 @@ no milk/meat withdrawal; use on vet's advice. Layout: animal photo card + 3 numb
 then product clip with green pill "ek khurak, lamba asar".
 
 Status: script + 3 headings sent, waiting for owner's audio + animal photo.
+
+Owner edits: add "6 mahine mein ek baar deni hai", remove "gabhan" (just bheron).
+Heading chosen: جانور کے بال روکھے؟ (white on red plate, frame 1).
