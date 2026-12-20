@@ -50,3 +50,4 @@
 - Captions (owner): URDU SCRIPT in Jameel Noori Nastaleeq (not Roman Urdu), with design/animation/motion graphics like the inspiration (dark pill, highlighted key word, UI-style cards). Needs an RTL caption template.
 - Owner feedback on storyboard v1 (2026-12-21): loves the Karachi→Hafizabad route card and the ingredient tiles (bone/DCP).
   Heading on ONE line. Do NOT use internet goat clips: owner will send his own animal videos; replace shots 1,2,4-10 with them.
+- Heading v2 (owner): colours from the Power Vimix bag: royal blue plate #14348B, white Noori text, لپک in gold.
