@@ -1,0 +1,409 @@
+{
+  "project": "coppraid-reel",
+  "style": "bold-clean",
+  "summary": "Coppraid copper capsules, 24 s TikTok/FB ad: Urdu hook (white plate \"qurbani wale janwaron mein\" + red plate \"baal rookhe, rang phika?\") on the bull, symptoms as Urdu keywords over animals, jar (owner-approved cutout) rises on glass, features, animals it is for, doctor line + order CTA. Owner TTS voice-over.",
+  "reference_notes": "Reference: Claude-made Coppraid reel (same voice idea). Owner formula styles/urdu-hook: animals in frame, red plate on frame 1. No hand-held jar clip, no milk/meat line (owner).",
+  "shots": [
+    {
+      "src": "animal-2.mov",
+      "in": 0.0,
+      "out": 3.7,
+      "description": "Bull walks straight at camera; hook heading on frame 1",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.06
+      },
+      "mute": true
+    },
+    {
+      "src": "animal-1.mov",
+      "in": 0.0,
+      "out": 3.18,
+      "description": "Goat kids resting: \"janwar barh hi nahi raha?\"",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.05
+      },
+      "mute": true
+    },
+    {
+      "src": "animal-2.mov",
+      "in": 4.0,
+      "out": 5.92,
+      "description": "Bull close: \"heat par der se aata hai?\"",
+      "motion": {
+        "type": "zoom_out",
+        "amount": 0.06
+      },
+      "mute": true
+    },
+    {
+      "src": "animal-2.mov",
+      "in": 6.0,
+      "out": 9.84,
+      "description": "Bull: copper (taamba) ki kami ki nishaniyan, red punch word",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.07
+      },
+      "punch": [
+        [
+          0.5,
+          3.8
+        ]
+      ],
+      "punch_zoom": 1.06,
+      "mute": true
+    },
+    {
+      "src": "animal-2.mov",
+      "in": 10.0,
+      "out": 15.48,
+      "description": "Product: blurred bull behind, Coppraid jar rises on glass disc; badges ek khurak / lambe arse tak asar",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.04
+      },
+      "mute": true
+    },
+    {
+      "src": "animal-1.mov",
+      "in": 3.3,
+      "out": 5.84,
+      "description": "Goat kids: oont / bachre / bhair pop in",
+      "motion": {
+        "type": "zoom_out",
+        "amount": 0.05
+      },
+      "mute": true
+    },
+    {
+      "src": "animal-1.mov",
+      "in": 0.2,
+      "out": 3.9,
+      "description": "End card: jar + doctor line + order CTA on blurred goats",
+      "motion": {
+        "type": "zoom_in",
+        "amount": 0.04
+      },
+      "mute": true
+    }
+  ],
+  "captions": false,
+  "look": {
+    "cinematic": 0.7,
+    "contrast": 1.06,
+    "saturation": 1.15,
+    "brightness": 0.02,
+    "warmth": 0.03,
+    "denoise": 0.6,
+    "sharpen": 0.8,
+    "vignette": 0.4,
+    "grain": 2
+  },
+  "overlays": [
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-hook-top.png",
+      "start": 0,
+      "end": 3.7,
+      "x": 0.5,
+      "y": 0.2034,
+      "width": 0.62,
+      "animation": "none"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-hook-main.png",
+      "start": 0,
+      "end": 3.7,
+      "x": 0.5,
+      "y": 0.3128,
+      "width": 0.8,
+      "animation": "none"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-barh.png",
+      "start": 3.74,
+      "end": 6.7,
+      "x": 0.47,
+      "y": 0.66,
+      "width": 0.689,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-heat.png",
+      "start": 6.88,
+      "end": 8.75,
+      "x": 0.47,
+      "y": 0.66,
+      "width": 0.748,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-kami.png",
+      "start": 9.34,
+      "end": 12.55,
+      "x": 0.47,
+      "y": 0.62,
+      "width": 0.738,
+      "animation": "pop"
+    },
+    {
+      "file": "assets/products/coppraid/jar-cutout.png",
+      "start": 12.62,
+      "end": 18.1,
+      "x": 0.47,
+      "y": 0.45,
+      "width": 0.35,
+      "animation": "rise"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-name.png",
+      "start": 13.74,
+      "end": 18.1,
+      "x": 0.47,
+      "y": 0.17,
+      "width": 0.464,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-dose.png",
+      "start": 15.18,
+      "end": 18.1,
+      "x": 0.66,
+      "y": 0.7,
+      "width": 0.309,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-long.png",
+      "start": 16.56,
+      "end": 18.1,
+      "x": 0.285,
+      "y": 0.7,
+      "width": 0.394,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-an1.png",
+      "start": 18.16,
+      "end": 18.88,
+      "x": 0.47,
+      "y": 0.27,
+      "width": 0.293,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-an2.png",
+      "start": 18.88,
+      "end": 19.4,
+      "x": 0.47,
+      "y": 0.27,
+      "width": 0.51,
+      "animation": "none"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-an3.png",
+      "start": 19.4,
+      "end": 20.65,
+      "x": 0.47,
+      "y": 0.27,
+      "width": 0.689,
+      "animation": "none"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-teeno.png",
+      "start": 19.78,
+      "end": 20.65,
+      "x": 0.47,
+      "y": 0.37,
+      "width": 0.382,
+      "animation": "pop"
+    },
+    {
+      "file": "assets/products/coppraid/jar-cutout.png",
+      "start": 20.7,
+      "end": 24.4,
+      "x": 0.47,
+      "y": 0.36,
+      "width": 0.32,
+      "animation": "rise"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-doctor.png",
+      "start": 20.7,
+      "end": 24.4,
+      "x": 0.47,
+      "y": 0.595,
+      "width": 0.633,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-order.png",
+      "start": 22.38,
+      "end": 24.4,
+      "x": 0.47,
+      "y": 0.675,
+      "width": 0.762,
+      "animation": "pop"
+    }
+  ],
+  "glass": [
+    {
+      "crystal": true,
+      "x": 0.47,
+      "y": 0.45,
+      "w": 0.56,
+      "h": 0.34875,
+      "radius": 0.5,
+      "start": 12.62,
+      "end": 18.1,
+      "tint": 0.05,
+      "border": 0.9,
+      "border_width": 2.5,
+      "magnify": 1.05
+    },
+    {
+      "crystal": true,
+      "x": 0.47,
+      "y": 0.36,
+      "w": 0.52,
+      "h": 0.31500000000000006,
+      "radius": 0.5,
+      "start": 20.7,
+      "end": 24.4,
+      "tint": 0.05,
+      "border": 0.9,
+      "border_width": 2.5,
+      "magnify": 1.05
+    }
+  ],
+  "backdrop": [
+    {
+      "start": 12.6,
+      "end": 18.1,
+      "blur": 16,
+      "dim": 0.28
+    },
+    {
+      "start": 20.7,
+      "end": 24.4,
+      "blur": 18,
+      "dim": 0.32
+    }
+  ],
+  "effects": [
+    {
+      "type": "blur_whip",
+      "at": 3.65,
+      "dur": 0.12
+    },
+    {
+      "type": "blur_whip",
+      "at": 6.83,
+      "dur": 0.1
+    },
+    {
+      "type": "glitch",
+      "at": 11.2,
+      "dur": 0.25
+    },
+    {
+      "type": "blur_whip",
+      "at": 12.55,
+      "dur": 0.12
+    },
+    {
+      "type": "light_leak",
+      "at": 15.1,
+      "dur": 0.8,
+      "color": "#F5B800"
+    },
+    {
+      "type": "blur_whip",
+      "at": 18.1,
+      "dur": 0.12
+    },
+    {
+      "type": "blur_whip",
+      "at": 20.65,
+      "dur": 0.12
+    }
+  ],
+  "sfx": [
+    {
+      "file": "voiceover.wav",
+      "at": 0.0,
+      "volume": 1.0
+    },
+    {
+      "sound": "impact",
+      "at": 0.0,
+      "volume": 0.35
+    },
+    {
+      "sound": "whoosh",
+      "at": 3.6,
+      "volume": 0.28
+    },
+    {
+      "sound": "whoosh_fast",
+      "at": 6.8,
+      "volume": 0.22
+    },
+    {
+      "sound": "glitch",
+      "at": 11.2,
+      "volume": 0.2
+    },
+    {
+      "sound": "whoosh",
+      "at": 12.5,
+      "volume": 0.3
+    },
+    {
+      "sound": "swoosh_up",
+      "at": 12.65,
+      "volume": 0.25
+    },
+    {
+      "sound": "pop",
+      "at": 15.18,
+      "volume": 0.18
+    },
+    {
+      "sound": "pop",
+      "at": 16.56,
+      "volume": 0.18
+    },
+    {
+      "sound": "whoosh",
+      "at": 18.05,
+      "volume": 0.25
+    },
+    {
+      "sound": "pop",
+      "at": 18.16,
+      "volume": 0.16
+    },
+    {
+      "sound": "pop",
+      "at": 18.88,
+      "volume": 0.16
+    },
+    {
+      "sound": "pop",
+      "at": 19.4,
+      "volume": 0.16
+    },
+    {
+      "sound": "whoosh",
+      "at": 20.6,
+      "volume": 0.28
+    },
+    {
+      "sound": "ding",
+      "at": 22.4,
+      "volume": 0.2
+    }
+  ]
+}
