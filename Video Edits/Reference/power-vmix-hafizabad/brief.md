@@ -47,3 +47,4 @@
 - Animals: use strong goats (own footage or search). Inspiration = inspiration.mp4 (talking head + UI cards, dark pill captions with yellow key word).
 - Strong hook in first 2 s.
 - Heading chosen (owner): بکرے لپک کے کھائیں! (white on red plate, frame 1)
+- Captions (owner): URDU SCRIPT in Jameel Noori Nastaleeq (not Roman Urdu), with design/animation/motion graphics like the inspiration (dark pill, highlighted key word, UI-style cards). Needs an RTL caption template.
