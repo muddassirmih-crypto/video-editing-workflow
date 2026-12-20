@@ -23,10 +23,10 @@ from pathlib import Path
 from common import FONTS, REPO, die, load_json, need, resolve, run
 
 HERE = Path(__file__).resolve().parent / "htmlcaps"
-TEMPLATES = ["box-pop", "editorial", "minimal", "outline-3d", "press", "glass", "swiss", "explainer", "script-mix", "pill", "clean", "glow-stack"]
+TEMPLATES = ["box-pop", "editorial", "minimal", "outline-3d", "press", "glass", "swiss", "explainer", "script-mix", "pill", "clean", "glow-stack", "noori"]
 STACKED = {"editorial", "press"}  # templates that put the big word on its own row
 ENTRANCE = [0.0, 0.62, 1.12, 1.0]  # eased progress per frame (overshoot, settle)
-ENTRANCE_BY_TPL = {"script-mix": [i / 9 for i in range(10)], "glow-stack": [i / 6 for i in range(7)]}  # letters type in over ~0.3 s
+ENTRANCE_BY_TPL = {"script-mix": [i / 9 for i in range(10)], "glow-stack": [i / 6 for i in range(7)], "noori": [0.4, 0.8, 1.06, 1.0]}  # letters type in over ~0.3 s
 FONT_FILES = [  # (css family, file stem, weight, style)
     ("Montserrat Black", "Montserrat-900", 400, "normal"),
     ("Poppins SemiBold", "Poppins-600", 400, "normal"),
@@ -41,6 +41,7 @@ FONT_FILES = [  # (css family, file stem, weight, style)
     ("Yellowtail", "Yellowtail-400", 400, "normal"),
     ("Poppins", "Poppins-700", 700, "normal"),
     ("Poppins", "Poppins-800", 800, "normal"),
+    ("Jameel Noori Nastaleeq", "JameelNooriNastaleeq-400", 400, "normal"),
 ]
 
 

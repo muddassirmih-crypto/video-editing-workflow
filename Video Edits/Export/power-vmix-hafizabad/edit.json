@@ -1,0 +1,480 @@
+{
+ "project": "power-vmix-hafizabad",
+ "style": "bold-clean",
+ "title": "Power Vimix → Hafizabad",
+ "summary": "Power Vimix dispatch reel, Karachi → Hafizabad (Muhammad Naveed bhai). 27.7 s, 4K TikTok/FB. Red Urdu hook 'بکرے لپک کے کھائیں!' on frame 1, strong desi goats eating, the real bag, route card, Naveed bhai's 'book hua?' message cards, ingredient tiles, product end. Urdu Noori Nastaleeq captions. Owner's TTS voice-over.",
+ "reference_notes": "Inspiration (creator reel): dark rounded caption plate with yellow key words, UI cards popping over the footage (here: WhatsApp-style message cards + 20+ badge), quick cuts ~3 s. Owner: captions in Urdu script, Noori Nastaleeq.",
+ "output": {
+  "width": 2160,
+  "height": 3840,
+  "fps": 30,
+  "fit": "crop"
+ },
+ "safe": {
+  "top": 0.12,
+  "bottom": 0.25,
+  "left": 0.06,
+  "right": 0.14
+ },
+ "shots": [
+  {
+   "src": "goat-lucerne.mp4",
+   "in": 2.5,
+   "out": 5.78,
+   "mute": true,
+   "description": "Hook: makhi-cheeni goat eating green lucerne close-up, red Urdu heading",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   },
+   "focus_x": 0.4
+  },
+  {
+   "src": "bakra-white-decorated.mp4",
+   "in": 3.5,
+   "out": 6.44,
+   "mute": true,
+   "description": "Taqat / haddiyan / khoon: big decorated white bakra",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "dispatch.mov",
+   "in": 1.0,
+   "out": 2.9,
+   "mute": true,
+   "description": "To yeh hai Power Vimix: the real 5 kg bag in the shop",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   },
+   "focus_x": 0.3,
+   "punch": [
+    [
+     0.72,
+     1.9
+    ]
+   ],
+   "punch_zoom": 1.12
+  },
+  {
+   "src": "bakre-street.mp4",
+   "in": 1.0,
+   "out": 2.5,
+   "mute": true,
+   "description": "Karachi se Hafizabad: bakre in a Karachi street + route card",
+   "motion": {
+    "type": "pan_left",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "beetal-black.mp4",
+   "in": 3.0,
+   "out": 5.7,
+   "mute": true,
+   "description": "Naveed bhai, 20 messages: black beetal, message cards pop in",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "goats-browsing.mp4",
+   "in": 8.0,
+   "out": 10.68,
+   "mute": true,
+   "description": "Bhai kya hua, book hua? goats stretching up to eat",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "goats-eating-leaves.mp4",
+   "in": 2.0,
+   "out": 4.96,
+   "mute": true,
+   "description": "Betaab, lapak ke khaate: black goats grabbing leaves",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  },
+  {
+   "src": "goat-feeder.mp4",
+   "in": 0.5,
+   "out": 4.04,
+   "mute": true,
+   "description": "20-22 items: goat eating at the hay feeder",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "goat-lucerne.mp4",
+   "in": 9.0,
+   "out": 12.64,
+   "mute": true,
+   "description": "Vitamins, minerals, DCP, biotin, vanilla tiles over goat eating lucerne",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "bakra-hug.mp4",
+   "in": 3.0,
+   "out": 5.56,
+   "mute": true,
+   "description": "Result hai na bhai: man with his big bakra, product card",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  }
+ ],
+ "captions": {
+  "file": "captions.json",
+  "style": {
+   "mode": "html",
+   "template": "noori",
+   "accent": "#FFD400",
+   "y": 0.69
+  },
+  "keywords": {
+   "لپک": {
+    "color": "#FFD400"
+   },
+   "طاقت": {
+    "color": "#FFD400"
+   },
+   "ہڈیاں": {
+    "color": "#FFD400"
+   },
+   "خون": {
+    "color": "#FFD400"
+   },
+   "پاور": {
+    "color": "#FFD400"
+   },
+   "وی": {
+    "color": "#FFD400"
+   },
+   "مکس": {
+    "color": "#FFD400"
+   },
+   "حافظ": {
+    "color": "#FFD400"
+   },
+   "آباد": {
+    "color": "#FFD400"
+   },
+   "نوید": {
+    "color": "#FFD400"
+   },
+   "بیس": {
+    "color": "#FFD400"
+   },
+   "میسج": {
+    "color": "#FFD400"
+   },
+   "بےتاب": {
+    "color": "#FFD400"
+   },
+   "وٹامنز": {
+    "color": "#FFD400"
+   },
+   "منرلز": {
+    "color": "#FFD400"
+   },
+   "ڈیسی": {
+    "color": "#FFD400"
+   },
+   "پی": {
+    "color": "#FFD400"
+   },
+   "بایوٹن": {
+    "color": "#FFD400"
+   },
+   "ونیلا": {
+    "color": "#FFD400"
+   },
+   "رزلٹ": {
+    "color": "#FFD400"
+   },
+   "انتظار": {
+    "color": "#FFD400"
+   }
+  }
+ },
+ "overlays": [
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/urdu-hook.png",
+   "start": 0.0,
+   "end": 3.2,
+   "x": 0.46,
+   "y": 0.2,
+   "width": 0.84,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/msg-badge.png",
+   "start": 10.95,
+   "end": 15.0,
+   "x": 0.47,
+   "y": 0.16,
+   "width": 0.3,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/msg-m1.png",
+   "start": 11.7,
+   "end": 15.0,
+   "x": 0.46,
+   "y": 0.25,
+   "width": 0.78,
+   "animation": "slide_up"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/msg-m2.png",
+   "start": 12.3,
+   "end": 15.0,
+   "x": 0.46,
+   "y": 0.335,
+   "width": 0.78,
+   "animation": "slide_up"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/msg-m3.png",
+   "start": 13.94,
+   "end": 15.0,
+   "x": 0.46,
+   "y": 0.42,
+   "width": 0.78,
+   "animation": "slide_up"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/power-vimix-mockup-cutout.png",
+   "start": 25.14,
+   "end": 27.7,
+   "x": 0.47,
+   "y": 0.42,
+   "width": 0.44,
+   "animation": "rise"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/tile-vitamins.png",
+   "start": 20.14,
+   "end": 25.0,
+   "x": 0.17,
+   "y": 0.33,
+   "width": 0.13,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/tile-minerals.png",
+   "start": 21.02,
+   "end": 25.0,
+   "x": 0.32,
+   "y": 0.33,
+   "width": 0.13,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/tile-dcp.png",
+   "start": 21.74,
+   "end": 25.0,
+   "x": 0.47,
+   "y": 0.33,
+   "width": 0.13,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/tile-biotin.png",
+   "start": 22.46,
+   "end": 25.0,
+   "x": 0.62,
+   "y": 0.33,
+   "width": 0.13,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/power-vmix-hafizabad/tile-vanilla.png",
+   "start": 23.52,
+   "end": 25.0,
+   "x": 0.77,
+   "y": 0.33,
+   "width": 0.13,
+   "animation": "pop"
+  }
+ ],
+ "cards": [
+  {
+   "type": "route",
+   "start": 8.12,
+   "end": 9.6,
+   "label": "Dispatch · Live",
+   "title": "Karachi → Hafizabad",
+   "from": "Karachi",
+   "to": "Hafizabad",
+   "x": 0.46,
+   "y": 0.3,
+   "w": 0.76,
+   "h": 0.3,
+   "route_time": 0.8,
+   "color": "#FF3B3B",
+   "vehicle": "🚚"
+  }
+ ],
+ "backdrop": [
+  {
+   "start": 25.14,
+   "end": 27.7,
+   "blur": 16,
+   "dim": 0.3
+  }
+ ],
+ "effects": [
+  {
+   "type": "blur_whip",
+   "at": 3.22,
+   "dur": 0.12
+  },
+  {
+   "type": "blur_whip",
+   "at": 6.16,
+   "dur": 0.12
+  },
+  {
+   "type": "light_leak",
+   "at": 17.9,
+   "dur": 0.8,
+   "color": "#FFD27A"
+  },
+  {
+   "type": "blur_whip",
+   "at": 25.08,
+   "dur": 0.12
+  }
+ ],
+ "sfx": [
+  {
+   "file": "voiceover.wav",
+   "at": 0.0,
+   "volume": 1.0
+  },
+  {
+   "sound": "impact",
+   "at": 0.0,
+   "volume": 0.35
+  },
+  {
+   "sound": "whoosh",
+   "at": 3.22,
+   "volume": 0.3
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 6.16,
+   "volume": 0.3
+  },
+  {
+   "sound": "ding",
+   "at": 6.94,
+   "volume": 0.3
+  },
+  {
+   "sound": "whoosh",
+   "at": 8.06,
+   "volume": 0.28
+  },
+  {
+   "sound": "notify/m1",
+   "at": 10.95,
+   "volume": 0.35
+  },
+  {
+   "sound": "notify/m2",
+   "at": 11.7,
+   "volume": 0.3
+  },
+  {
+   "sound": "notify/m4",
+   "at": 12.3,
+   "volume": 0.3
+  },
+  {
+   "sound": "notify/m1",
+   "at": 13.94,
+   "volume": 0.3
+  },
+  {
+   "sound": "whoosh",
+   "at": 14.95,
+   "volume": 0.28
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 17.9,
+   "volume": 0.25
+  },
+  {
+   "sound": "pop",
+   "at": 20.14,
+   "volume": 0.35
+  },
+  {
+   "sound": "pop",
+   "at": 21.02,
+   "volume": 0.35
+  },
+  {
+   "sound": "pop",
+   "at": 21.74,
+   "volume": 0.35
+  },
+  {
+   "sound": "pop",
+   "at": 22.46,
+   "volume": 0.35
+  },
+  {
+   "sound": "pop",
+   "at": 23.52,
+   "volume": 0.35
+  },
+  {
+   "sound": "whoosh",
+   "at": 25.08,
+   "volume": 0.3
+  },
+  {
+   "sound": "ching",
+   "at": 25.5,
+   "volume": 0.3
+  }
+ ],
+ "sfx_bank": "pro",
+ "look": {
+  "cinematic": 0.6,
+  "contrast": 1.06,
+  "saturation": 1.2,
+  "warmth": 0.03,
+  "sharpen": 0.6,
+  "vignette": 0.4,
+  "grain": 2,
+  "brightness": 0.03
+ },
+ "fade": {
+  "out": 0.3
+ },
+ "loudness": -14,
+ "quality": {
+  "crf": 17,
+  "preset": "slow"
+ }
+}

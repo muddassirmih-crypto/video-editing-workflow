@@ -111,3 +111,17 @@
 .t-glow-stack .row:has(.hero) { column-gap: .3em; }
 .t-glow-stack .w.future { visibility: visible; opacity: .28; filter: blur(5px); }
 .t-glow-stack .w.active { transform: none; opacity: clamp(.28, var(--p, 1), 1); filter: blur(calc((1 - min(var(--p, 1), 1)) * 6px)); }
+
+/* 13. NOORI — Urdu-script captions in Jameel Noori Nastaleeq, right-to-left (owner 2026-12-21, Power Vimix
+   Hafizabad; look from his creator-reel reference): the line sits on a dark smoky rounded plate, words pop in
+   one by one as spoken (reading right to left), keywords / the *big* word in the accent yellow.
+   Nastaliq needs tall leading: the plate gets extra vertical padding. 2-4 words per line reads best. */
+.t-noori { font-family: "Jameel Noori Nastaleeq", serif; font-size: 92px; line-height: 1.55; color: #fff;
+  text-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.t-noori .row { direction: rtl; column-gap: .22em; background: rgba(28,28,30,.80); border: 1.5px solid rgba(255,255,255,.16);
+  border-radius: .42em; padding: .02em .5em .18em; box-shadow: 0 14px 34px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.12);
+  backdrop-filter: blur(6px); }
+.t-noori .w.big, .t-noori .w.kw { color: var(--accent); }
+.t-noori .w.big { font-size: 1.12em; }
+.t-noori .w.active { transform-origin: 50% 60%; }
+.t-noori .w.future { display: none; }
