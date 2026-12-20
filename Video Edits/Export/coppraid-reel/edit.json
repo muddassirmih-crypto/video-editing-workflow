@@ -139,12 +139,21 @@
       "animation": "pop"
     },
     {
-      "file": "Video Edits/Raw/coppraid-reel/urdu-k-kami.png",
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-kami1.png",
       "start": 9.34,
       "end": 12.55,
       "x": 0.47,
-      "y": 0.62,
-      "width": 0.738,
+      "y": 0.585,
+      "width": 0.468,
+      "animation": "pop"
+    },
+    {
+      "file": "Video Edits/Raw/coppraid-reel/urdu-k-kami2.png",
+      "start": 11.2,
+      "end": 12.55,
+      "x": 0.47,
+      "y": 0.665,
+      "width": 0.508,
       "animation": "pop"
     },
     {
