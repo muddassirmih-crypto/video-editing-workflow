@@ -46,3 +46,4 @@
 - Contents: 20-22 items, vitamins, minerals, DCP, biotin, vanilla flavour.
 - Animals: use strong goats (own footage or search). Inspiration = inspiration.mp4 (talking head + UI cards, dark pill captions with yellow key word).
 - Strong hook in first 2 s.
+- Heading chosen (owner): بکرے لپک کے کھائیں! (white on red plate, frame 1)
