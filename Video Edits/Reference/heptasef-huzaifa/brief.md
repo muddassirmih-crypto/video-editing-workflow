@@ -6,4 +6,6 @@
 - Structure: AI Studio voice-over (hook + benefits + "Huzaifa bhai 5 L can dobara le ja rahe hain")
   -> Huzaifa bhai testimonial audio (owner will send); shorten breathing pauses (~1.5x / cut gaps).
 - Footage: clip-4k-IMG_0448.mov (5 L can in hands, 4K), animal-1.mov (goat kids), animal-2.mov (red bull running).
-- Status 2026-12-21: script sent, waiting for voice-over + Huzaifa audio + heading choice.
+- Hook (owner OK): "بکرا، بچھڑا یا قربانی کا جانور، ونڈا پورا کھاتا ہے، پھر بھی کمزور کیوں؟"
+- Heading: "بھوک کھلے، جانور پلے" in Jameel Noori, Hepta Sef purple plate #6B1F8F + yellow text (NOT red, NOT Aslam).
+- Voice-over: owner records my script himself; then sends Huzaifa feedback audio.
