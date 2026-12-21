@@ -1,0 +1,615 @@
+{
+ "project": "heptasef-huzaifa",
+ "style": "bold-clean",
+ "title": "Hepta Sef - Huzaifa bhai",
+ "summary": "Hepta Sef 5 L: AI voice-over hook (bakra/bachra kamzor kyun?) -> bhook + hazma benefit -> Huzaifa bhai le ja rahe hain -> his own feedback (3 saal, hazma, energy, bhook, khurak, out class). Pauses cut.",
+ "reference_notes": "Bilal Munir reel: light confetti canvas with the video in a rounded window, label pills popping in, big headline words, captions on a pill with the spoken word highlighted. Captions in Urdu script, Jameel Noori Nastaleeq, Hepta Sef purple + yellow.",
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "fit": "crop"
+ },
+ "safe": {
+  "top": 0.12,
+  "bottom": 0.25,
+  "left": 0.06,
+  "right": 0.14
+ },
+ "shots": [
+  {
+   "src": "animal-2.mov",
+   "in": 1.9,
+   "out": 5.0,
+   "description": "HOOK: bull charging at camera, heading plate on frame 1",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   },
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-1.mov",
+   "in": 2.0,
+   "out": 5.1,
+   "description": "'kamzor kyun?': goat kids walk up to camera, punch on kamzor",
+   "punch": [
+    [
+     1.9,
+     2.9
+    ]
+   ],
+   "punch_zoom": 1.14,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "clip-4k-IMG_0448.mov",
+   "in": 0.0,
+   "out": 3.04,
+   "description": "Hepta Sef 5 L can in a window on the light canvas, pills bhook / hazma",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-2.mov",
+   "in": 5.3,
+   "out": 9.62,
+   "description": "'jism pe lagega': bull running, punch on jism",
+   "punch": [
+    [
+     3.14,
+     3.95
+    ]
+   ],
+   "punch_zoom": 1.12,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-1.mov",
+   "in": 0.0,
+   "out": 1.72,
+   "description": "'kya waqai aisa hai?': blurred goats + big gold question",
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "clip-4k-IMG_0448.mov",
+   "in": 2.2,
+   "out": 5.6,
+   "description": "Huzaifa bhai's 5 L can, '5 litre ka can' pill",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   },
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-1.mov",
+   "in": 3.8,
+   "out": 7.24,
+   "description": "rooftop goats: name card Huzaifa bhai / chhat par bakron ke shauqeen",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.06
+   },
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-2.mov",
+   "in": 0.0,
+   "out": 1.9,
+   "speed": 0.59,
+   "description": "'aaiye unse sunte hain': bull in a window on canvas, Hepta Sef cutout + pill",
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "clip-4k-IMG_0448.mov",
+   "in": 0.5,
+   "out": 3.58,
+   "description": "FEEDBACK starts: can in window, 'Huzaifa bhai' pill",
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-1.mov",
+   "in": 0.0,
+   "out": 3.02,
+   "description": "'3 saal se use': goats, '3 saal se istemaal' pill",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   },
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-2.mov",
+   "in": 2.0,
+   "out": 5.09,
+   "description": "'bakre set ho gaye': bull running",
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-1.mov",
+   "in": 4.0,
+   "out": 6.75,
+   "description": "'tang nahi karte': goats close",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.07
+   },
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-2.mov",
+   "in": 5.5,
+   "out": 9.19,
+   "description": "hazma / energy / bhook / khurak chips pop one by one over a window on canvas",
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "clip-4k-IMG_0448.mov",
+   "in": 1.0,
+   "out": 2.67,
+   "description": "'out class cheez hai': can punch-in, big gold AAUT CLASS",
+   "punch": [
+    [
+     0.6,
+     1.67
+    ]
+   ],
+   "punch_zoom": 1.12,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "animal-1.mov",
+   "in": 3.3,
+   "out": 7.56,
+   "description": "END: recommend; blur + Hepta Sef cutout rises + end card",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   },
+   "mute": true,
+   "no_captions": true
+  }
+ ],
+ "captions": {
+  "file": "captions.json",
+  "style": {
+   "mode": "html",
+   "template": "urdu-noori",
+   "accent": "#FFD400",
+   "pill": "#5B1A7C",
+   "y": 0.71
+  },
+  "sfx": {
+   "line": {
+    "sound": "swish",
+    "volume": 0.05
+   },
+   "big": {
+    "sound": "whoosh_fast",
+    "volume": 0.08
+   }
+  }
+ },
+ "frames": [
+  {
+   "start": 6.2,
+   "end": 9.24,
+   "scale": 0.6,
+   "top": 0.17,
+   "radius": 0.045,
+   "bg": "image",
+   "bg_file": "canvas.png",
+   "border": 0.006,
+   "border_color": "#6B1F8F",
+   "border_alpha": 0.9
+  },
+  {
+   "start": 22.12,
+   "end": 25.35,
+   "scale": 0.6,
+   "top": 0.17,
+   "radius": 0.045,
+   "bg": "image",
+   "bg_file": "canvas.png",
+   "border": 0.006,
+   "border_color": "#6B1F8F",
+   "border_alpha": 0.9
+  },
+  {
+   "start": 25.35,
+   "end": 28.43,
+   "scale": 0.6,
+   "top": 0.17,
+   "radius": 0.045,
+   "bg": "image",
+   "bg_file": "canvas.png",
+   "border": 0.006,
+   "border_color": "#6B1F8F",
+   "border_alpha": 0.9
+  },
+  {
+   "start": 37.29,
+   "end": 40.98,
+   "scale": 0.56,
+   "top": 0.2,
+   "radius": 0.045,
+   "bg": "image",
+   "bg_file": "canvas.png",
+   "border": 0.006,
+   "border_color": "#6B1F8F",
+   "border_alpha": 0.9
+  }
+ ],
+ "overlays": [
+  {
+   "file": "urdu-heading.png",
+   "start": 0,
+   "end": 5.9,
+   "x": 0.46,
+   "y": 0.165,
+   "width": 0.8,
+   "animation": "none"
+  },
+  {
+   "file": "urdu-pill-bhook.png",
+   "start": 6.82,
+   "end": 9.24,
+   "x": 0.46,
+   "y": 0.13,
+   "width": 0.36,
+   "animation": "pop"
+  },
+  {
+   "file": "urdu-pill-hazma.png",
+   "start": 7.82,
+   "end": 9.24,
+   "x": 0.46,
+   "y": 0.205,
+   "width": 0.36,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/three-products/hepta-sef-cutout.png",
+   "start": 6.4,
+   "end": 9.24,
+   "x": 0.83,
+   "y": 0.58,
+   "width": 0.24,
+   "animation": "rise"
+  },
+  {
+   "file": "urdu-q.png",
+   "start": 13.56,
+   "end": 15.28,
+   "x": 0.46,
+   "y": 0.42,
+   "width": 0.62,
+   "animation": "pop"
+  },
+  {
+   "file": "urdu-can5.png",
+   "start": 16.42,
+   "end": 18.68,
+   "x": 0.46,
+   "y": 0.2,
+   "width": 0.5,
+   "animation": "pop"
+  },
+  {
+   "file": "urdu-name.png",
+   "start": 18.68,
+   "end": 22.12,
+   "x": 0.46,
+   "y": 0.2,
+   "width": 0.62,
+   "animation": "slide_up"
+  },
+  {
+   "file": "urdu-sunte.png",
+   "start": 22.36,
+   "end": 25.35,
+   "x": 0.46,
+   "y": 0.125,
+   "width": 0.5,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/three-products/hepta-sef-cutout.png",
+   "start": 22.5,
+   "end": 25.35,
+   "x": 0.8,
+   "y": 0.6,
+   "width": 0.26,
+   "animation": "rise"
+  },
+  {
+   "file": "urdu-name.png",
+   "start": 25.35,
+   "end": 28.43,
+   "x": 0.46,
+   "y": 0.125,
+   "width": 0.48,
+   "animation": "fade"
+  },
+  {
+   "file": "urdu-saal.png",
+   "start": 29.87,
+   "end": 31.45,
+   "x": 0.46,
+   "y": 0.2,
+   "width": 0.56,
+   "animation": "pop"
+  },
+  {
+   "file": "urdu-f1.png",
+   "start": 37.76,
+   "end": 40.98,
+   "x": 0.24,
+   "y": 0.135,
+   "width": 0.2,
+   "animation": "pop"
+  },
+  {
+   "file": "urdu-f2.png",
+   "start": 38.52,
+   "end": 40.98,
+   "x": 0.42,
+   "y": 0.135,
+   "width": 0.2,
+   "animation": "pop"
+  },
+  {
+   "file": "urdu-f3.png",
+   "start": 39.88,
+   "end": 40.98,
+   "x": 0.6,
+   "y": 0.135,
+   "width": 0.18,
+   "animation": "pop"
+  },
+  {
+   "file": "urdu-f4.png",
+   "start": 40.51,
+   "end": 40.98,
+   "x": 0.78,
+   "y": 0.135,
+   "width": 0.2,
+   "animation": "pop"
+  },
+  {
+   "file": "urdu-outclass.png",
+   "start": 41.66,
+   "end": 42.65,
+   "x": 0.46,
+   "y": 0.3,
+   "width": 0.62,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/three-products/hepta-sef-cutout.png",
+   "start": 44.6,
+   "end": 46.9,
+   "x": 0.46,
+   "y": 0.45,
+   "width": 0.36,
+   "animation": "rise"
+  },
+  {
+   "file": "urdu-end.png",
+   "start": 44.75,
+   "end": 46.9,
+   "x": 0.46,
+   "y": 0.18,
+   "width": 0.62,
+   "animation": "slide_up"
+  }
+ ],
+ "backdrop": [
+  {
+   "start": 13.56,
+   "end": 15.28,
+   "blur": 16,
+   "dim": 0.35
+  },
+  {
+   "start": 44.6,
+   "end": 46.9,
+   "blur": 18,
+   "dim": 0.3
+  }
+ ],
+ "effects": [
+  {
+   "type": "blur_whip",
+   "at": 3.08,
+   "dur": 0.12
+  },
+  {
+   "type": "light_leak",
+   "at": 6.15,
+   "dur": 0.8,
+   "color": "#E9B8FF"
+  },
+  {
+   "type": "glitch",
+   "at": 13.56,
+   "dur": 0.18,
+   "amount": 14
+  },
+  {
+   "type": "blur_whip",
+   "at": 15.26,
+   "dur": 0.12
+  },
+  {
+   "type": "light_leak",
+   "at": 22.1,
+   "dur": 0.8,
+   "color": "#FFE7A0"
+  },
+  {
+   "type": "blur_whip",
+   "at": 31.43,
+   "dur": 0.12
+  },
+  {
+   "type": "glitch",
+   "at": 41.66,
+   "dur": 0.14
+  }
+ ],
+ "sfx_bank": "pro",
+ "sfx": [
+  {
+   "file": "voice.wav",
+   "at": 0,
+   "volume": 1.0
+  },
+  {
+   "sound": "impact",
+   "at": 0.0,
+   "volume": 0.42
+  },
+  {
+   "sound": "whoosh",
+   "at": 3.05,
+   "volume": 0.3
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 6.15,
+   "volume": 0.32
+  },
+  {
+   "sound": "pop",
+   "at": 6.82,
+   "volume": 0.32
+  },
+  {
+   "sound": "pop",
+   "at": 7.82,
+   "volume": 0.32
+  },
+  {
+   "sound": "whoosh",
+   "at": 9.2,
+   "volume": 0.28
+  },
+  {
+   "sound": "glitch",
+   "at": 13.56,
+   "volume": 0.3
+  },
+  {
+   "sound": "whoosh",
+   "at": 15.25,
+   "volume": 0.28
+  },
+  {
+   "sound": "ding",
+   "at": 16.42,
+   "volume": 0.22
+  },
+  {
+   "sound": "pop",
+   "at": 18.7,
+   "volume": 0.3
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 22.08,
+   "volume": 0.32
+  },
+  {
+   "sound": "pop",
+   "at": 22.5,
+   "volume": 0.3
+  },
+  {
+   "sound": "ding",
+   "at": 29.87,
+   "volume": 0.2
+  },
+  {
+   "sound": "whoosh",
+   "at": 31.42,
+   "volume": 0.26
+  },
+  {
+   "sound": "pop",
+   "at": 37.76,
+   "volume": 0.3
+  },
+  {
+   "sound": "pop",
+   "at": 38.52,
+   "volume": 0.3
+  },
+  {
+   "sound": "pop",
+   "at": 39.88,
+   "volume": 0.3
+  },
+  {
+   "sound": "pop",
+   "at": 40.51,
+   "volume": 0.3
+  },
+  {
+   "sound": "ching",
+   "at": 41.66,
+   "volume": 0.28
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 44.55,
+   "volume": 0.3
+  },
+  {
+   "sound": "impact",
+   "at": 44.75,
+   "volume": 0.25
+  }
+ ],
+ "music": null,
+ "look": {
+  "cinematic": 0.5,
+  "brightness": 0.03,
+  "contrast": 1.05,
+  "saturation": 1.2,
+  "warmth": 0.03,
+  "sharpen": 0.4,
+  "grain": 2
+ },
+ "progress_bar": {
+  "color": "#FFD400",
+  "height": 12,
+  "position": "top"
+ },
+ "fade": {
+  "out": 0.4
+ },
+ "loudness": -14,
+ "quality": {
+  "crf": 17,
+  "preset": "slow"
+ }
+}
