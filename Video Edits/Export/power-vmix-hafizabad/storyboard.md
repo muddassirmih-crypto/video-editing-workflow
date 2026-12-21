@@ -16,18 +16,18 @@ Inspiration (creator reel): dark rounded caption plate with yellow key words, UI
 
 <img src="storyboard/shot_01.jpg" height="320">
 
-- **Clip:** `goat-lucerne.mp4` 0:02.5–0:05.8 (muted)
-- **What happens:** Hook: makhi-cheeni goat eating green lucerne close-up, red Urdu heading
-- **Captions:** بکروں کو ایسا / کیا کھلائیں، / کہ بکرے لپک کے کھائیں؟ / طاقت بھی آئے،
+- **Clip:** `owner-goats-2.mov` 0:00.0–0:03.3 (muted)
+- **What happens:** Hook: goat kid close-up, mouth open, blue Urdu heading
+- **Captions:** بکروں کو ایسا / کیا کھلائیں، / کہ بکرے لپک کے کھائیں؟
 - **Then:** hard cut
 
 ### 2. 0:03.3 – 0:06.2 (2.9s)
 
 <img src="storyboard/shot_02.jpg" height="320">
 
-- **Clip:** `bakra-white-decorated.mp4` 0:03.5–0:06.4 (muted)
-- **What happens:** Taqat / haddiyan / khoon: big decorated white bakra
-- **Captions:** ہڈیاں بھی مضبوط ہوں، / خون بھی بنے، / تو یہ ہے
+- **Clip:** `owner-goats-1.mov` 0:00.5–0:03.4 (zoom 1.15x, muted)
+- **What happens:** Taqat / haddiyan / khoon: the flock, brown-and-white kid in front
+- **Captions:** طاقت بھی آئے، / ہڈیاں بھی مضبوط ہوں، / خون بھی بنے،
 - **Then:** hard cut
 
 ### 3. 0:06.2 – 0:08.1 (1.9s)
@@ -35,34 +35,34 @@ Inspiration (creator reel): dark rounded caption plate with yellow key words, UI
 <img src="storyboard/shot_03.jpg" height="320">
 
 - **Clip:** `dispatch.mov` 0:01.0–0:02.9 (muted)
-- **What happens:** To yeh hai Power Vimix: the real 5 kg bag in the shop
-- **Captions:** پاور وی مکس / کراچی سے جا رہا ہے
+- **What happens:** To yeh hai Power Vimix: the real 5 kg bag
+- **Captions:** تو یہ ہے / پاور وی مکس
 - **Then:** hard cut
 
 ### 4. 0:08.1 – 0:09.6 (1.5s)
 
 <img src="storyboard/shot_04.jpg" height="320">
 
-- **Clip:** `bakre-street.mp4` 0:01.0–0:02.5 (muted)
-- **What happens:** Karachi se Hafizabad: bakre in a Karachi street + route card
-- **Captions:** حافظ آباد / ہمارے محمد نوید بھائی کو
+- **Clip:** `owner-goats-1.mov` 0:03.5–0:05.0 (muted)
+- **What happens:** Karachi se Hafizabad: flock + route card
+- **Captions:** کراچی سے جا رہا ہے / حافظ آباد
 - **Then:** hard cut
 
 ### 5. 0:09.6 – 0:12.3 (2.7s)
 
 <img src="storyboard/shot_05.jpg" height="320">
 
-- **Clip:** `beetal-black.mp4` 0:03.0–0:05.7 (muted)
-- **What happens:** Naveed bhai, 20 messages: black beetal, message cards pop in
-- **Captions:** بیس کے قریب / میسج کر چکے
+- **Clip:** `owner-goats-1.mov` 0:07.5–0:10.2 (muted)
+- **What happens:** Naveed bhai, 20 messages: brown kid close-up, message cards
+- **Captions:** ہمارے محمد نوید بھائی کو / بیس کے قریب / میسج کر چکے
 - **Then:** hard cut
 
 ### 6. 0:12.3 – 0:15.0 (2.7s)
 
 <img src="storyboard/shot_06.jpg" height="320">
 
-- **Clip:** `goats-browsing.mp4` 0:08.0–0:10.7 (muted)
-- **What happens:** Bhai kya hua, book hua? goats stretching up to eat
+- **Clip:** `owner-goats-1.mov` 0:04.9–0:07.6 (zoom 1.2x, muted)
+- **What happens:** Bhai kya hua, book hua? kids in the pen
 - **Captions:** بھائی، پاور وی مکس / کا کیا ہوا؟ / بُک ہوا کہ نہیں؟
 - **Then:** hard cut
 
@@ -70,8 +70,8 @@ Inspiration (creator reel): dark rounded caption plate with yellow key words, UI
 
 <img src="storyboard/shot_07.jpg" height="320">
 
-- **Clip:** `goats-eating-leaves.mp4` 0:02.0–0:05.0 (muted)
-- **What happens:** Betaab, lapak ke khaate: black goats grabbing leaves
+- **Clip:** `owner-goats-2.mov` 0:03.4–0:06.4 (muted)
+- **What happens:** Betaab, lapak ke khaate: goat kid turns to camera
 - **Captions:** اور کیوں نہ ہوں بےتاب؟ / بکرے لپک کے / جو کھاتے ہیں
 - **Then:** hard cut
 
@@ -79,8 +79,8 @@ Inspiration (creator reel): dark rounded caption plate with yellow key words, UI
 
 <img src="storyboard/shot_08.jpg" height="320">
 
-- **Clip:** `goat-feeder.mp4` 0:00.5–0:04.0 (muted)
-- **What happens:** 20-22 items: goat eating at the hay feeder
+- **Clip:** `owner-goats-1.mov` 0:00.0–0:03.5 (zoom 1.45x, muted)
+- **What happens:** 20-22 items: the flock resting, black-head kid
 - **Captions:** اس میں بیس بائیس / آئٹمز ہیں بھائی / وٹامنز، / منرلز،
 - **Then:** hard cut
 
@@ -88,8 +88,8 @@ Inspiration (creator reel): dark rounded caption plate with yellow key words, UI
 
 <img src="storyboard/shot_09.jpg" height="320">
 
-- **Clip:** `goat-lucerne.mp4` 0:09.0–0:12.6 (muted)
-- **What happens:** Vitamins, minerals, DCP, biotin, vanilla tiles over goat eating lucerne
+- **Clip:** `dispatch.mov` 0:00.4–0:04.0 (muted)
+- **What happens:** Vitamins, minerals, DCP, biotin, vanilla tiles over the real bag
 - **Captions:** ڈی‌سی پی، / بایوٹن / اور ونیلا فلیور / بھی ڈلا ہوا ہے
 - **Then:** hard cut
 
@@ -97,8 +97,8 @@ Inspiration (creator reel): dark rounded caption plate with yellow key words, UI
 
 <img src="storyboard/shot_10.jpg" height="320">
 
-- **Clip:** `bakra-hug.mp4` 0:03.0–0:05.6 (muted)
-- **What happens:** Result hai na bhai: man with his big bakra, product card
+- **Clip:** `owner-goats-2.mov` 0:00.6–0:03.2 (zoom 1.1x, muted)
+- **What happens:** Result hai na bhai: goat kid + product card
 - **Captions:** رزلٹ ہے نا بھائی / اسی لیے انتظار ہوتا ہے!
 
 ## Audio

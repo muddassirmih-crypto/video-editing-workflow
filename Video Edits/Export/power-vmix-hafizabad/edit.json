@@ -18,34 +18,36 @@
  },
  "shots": [
   {
-   "src": "goat-lucerne.mp4",
-   "in": 2.5,
-   "out": 5.78,
+   "src": "owner-goats-2.mov",
+   "in": 0.0,
+   "out": 3.28,
    "mute": true,
-   "description": "Hook: makhi-cheeni goat eating green lucerne close-up, red Urdu heading",
+   "description": "Hook: goat kid close-up, mouth open, blue Urdu heading",
    "motion": {
     "type": "zoom_in",
     "amount": 0.06
-   },
-   "focus_x": 0.4
+   }
   },
   {
-   "src": "bakra-white-decorated.mp4",
-   "in": 3.5,
-   "out": 6.44,
+   "src": "owner-goats-1.mov",
+   "in": 0.5,
+   "out": 3.44,
    "mute": true,
-   "description": "Taqat / haddiyan / khoon: big decorated white bakra",
+   "description": "Taqat / haddiyan / khoon: the flock, brown-and-white kid in front",
    "motion": {
-    "type": "zoom_out",
-    "amount": 0.06
-   }
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "zoom": 1.15,
+   "focus_x": 0.3,
+   "focus_y": 0.55
   },
   {
    "src": "dispatch.mov",
    "in": 1.0,
    "out": 2.9,
    "mute": true,
-   "description": "To yeh hai Power Vimix: the real 5 kg bag in the shop",
+   "description": "To yeh hai Power Vimix: the real 5 kg bag",
    "motion": {
     "type": "zoom_in",
     "amount": 0.08
@@ -60,81 +62,89 @@
    "punch_zoom": 1.12
   },
   {
-   "src": "bakre-street.mp4",
-   "in": 1.0,
-   "out": 2.5,
+   "src": "owner-goats-1.mov",
+   "in": 3.5,
+   "out": 5.0,
    "mute": true,
-   "description": "Karachi se Hafizabad: bakre in a Karachi street + route card",
+   "description": "Karachi se Hafizabad: flock + route card",
    "motion": {
     "type": "pan_left",
     "amount": 0.05
    }
   },
   {
-   "src": "beetal-black.mp4",
-   "in": 3.0,
-   "out": 5.7,
+   "src": "owner-goats-1.mov",
+   "in": 7.5,
+   "out": 10.2,
    "mute": true,
-   "description": "Naveed bhai, 20 messages: black beetal, message cards pop in",
+   "description": "Naveed bhai, 20 messages: brown kid close-up, message cards",
    "motion": {
     "type": "zoom_in",
     "amount": 0.05
    }
   },
   {
-   "src": "goats-browsing.mp4",
-   "in": 8.0,
-   "out": 10.68,
+   "src": "owner-goats-1.mov",
+   "in": 4.9,
+   "out": 7.58,
    "mute": true,
-   "description": "Bhai kya hua, book hua? goats stretching up to eat",
+   "description": "Bhai kya hua, book hua? kids in the pen",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.06
+   },
+   "zoom": 1.2,
+   "focus_x": 0.7,
+   "focus_y": 0.6
+  },
+  {
+   "src": "owner-goats-2.mov",
+   "in": 3.4,
+   "out": 6.36,
+   "mute": true,
+   "description": "Betaab, lapak ke khaate: goat kid turns to camera",
    "motion": {
     "type": "zoom_in",
     "amount": 0.05
    }
   },
   {
-   "src": "goats-eating-leaves.mp4",
-   "in": 2.0,
-   "out": 4.96,
+   "src": "owner-goats-1.mov",
+   "in": 0.0,
+   "out": 3.54,
    "mute": true,
-   "description": "Betaab, lapak ke khaate: black goats grabbing leaves",
+   "description": "20-22 items: the flock resting, black-head kid",
+   "motion": {
+    "type": "pan_right",
+    "amount": 0.06
+   },
+   "zoom": 1.45,
+   "focus_x": 0.5,
+   "focus_y": 0.05
+  },
+  {
+   "src": "dispatch.mov",
+   "in": 0.4,
+   "out": 4.04,
+   "mute": true,
+   "description": "Vitamins, minerals, DCP, biotin, vanilla tiles over the real bag",
    "motion": {
     "type": "zoom_in",
     "amount": 0.06
-   }
+   },
+   "focus_x": 0.3
   },
   {
-   "src": "goat-feeder.mp4",
-   "in": 0.5,
-   "out": 4.04,
+   "src": "owner-goats-2.mov",
+   "in": 0.6,
+   "out": 3.16,
    "mute": true,
-   "description": "20-22 items: goat eating at the hay feeder",
-   "motion": {
-    "type": "zoom_out",
-    "amount": 0.05
-   }
-  },
-  {
-   "src": "goat-lucerne.mp4",
-   "in": 9.0,
-   "out": 12.64,
-   "mute": true,
-   "description": "Vitamins, minerals, DCP, biotin, vanilla tiles over goat eating lucerne",
+   "description": "Result hai na bhai: goat kid + product card",
    "motion": {
     "type": "zoom_in",
     "amount": 0.05
-   }
-  },
-  {
-   "src": "bakra-hug.mp4",
-   "in": 3.0,
-   "out": 5.56,
-   "mute": true,
-   "description": "Result hai na bhai: man with his big bakra, product card",
-   "motion": {
-    "type": "zoom_in",
-    "amount": 0.05
-   }
+   },
+   "zoom": 1.1
   }
  ],
  "captions": {
@@ -271,7 +281,7 @@
    "start": 20.14,
    "end": 25.0,
    "x": 0.17,
-   "y": 0.33,
+   "y": 0.555,
    "width": 0.13,
    "animation": "pop"
   },
@@ -280,7 +290,7 @@
    "start": 21.02,
    "end": 25.0,
    "x": 0.32,
-   "y": 0.33,
+   "y": 0.555,
    "width": 0.13,
    "animation": "pop"
   },
@@ -289,7 +299,7 @@
    "start": 21.74,
    "end": 25.0,
    "x": 0.47,
-   "y": 0.33,
+   "y": 0.555,
    "width": 0.13,
    "animation": "pop"
   },
@@ -298,7 +308,7 @@
    "start": 22.46,
    "end": 25.0,
    "x": 0.62,
-   "y": 0.33,
+   "y": 0.555,
    "width": 0.13,
    "animation": "pop"
   },
@@ -307,7 +317,7 @@
    "start": 23.52,
    "end": 25.0,
    "x": 0.77,
-   "y": 0.33,
+   "y": 0.555,
    "width": 0.13,
    "animation": "pop"
   }
