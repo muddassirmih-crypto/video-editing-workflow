@@ -48,3 +48,14 @@
 - 3 headings sent (heading-options.jpg); waiting for the owner's pick. Hook frame: clip2 at 9.3 s.
 - Owner: use Noori Nastaleeq for the Urdu text of this video (presets noori-white on red, noori-ink on yellow).
 - Customer clips have no usable speech; the inspiration has a voice-over. Asked: owner's voice note or AI voice.
+- Owner picked heading 3 (بکرے دانہ چھوڑ دیتے ہیں؟ / یہ ملا کر دیکھیں!). Voice-over still open.
+- Owner: do NOT use the Khyber Traders logo bag; use only the bag they sent (Raw/power-vimix-2/power-vimix-bag.jpg).
+- Owner takes the voice-over script (copy-paste, strong emotional male delivery) and opens with: what is in the goats' feed that they pounce on it? Details from the inspiration. Wait for their voice file, then time the edit to it.
+
+Voice script v1:
+رکو بھائی! بکروں کے دانے میں ایسا کیا ملا دیا، کہ بکرے دانے پر ٹوٹ پڑے؟
+یہ ہے پاور وی مکس! پانچ کلو کا پیک۔
+وٹامنز، منرلز، ییسٹ، بایوٹن اور ٹاکسن بائنڈر، سب ایک ہی پاؤڈر میں!
+اور اوپر سے ونیلا فلیور! دانہ ڈالتے ہی بکرے لپک کے کھاتے ہیں۔
+یقین نہیں آتا؟ سلمان گوٹ فارم کے بکرے خود دیکھ لو!
+پاور وی مکس۔ اپنے بکروں کو بھی دو، بھائی!
