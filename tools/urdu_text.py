@@ -39,6 +39,8 @@ FONT_FILES = [("Gulzar", "Gulzar-400", 400), ("Jameel Noori Nastaleeq", "JameelN
               ("Noto Naskh Arabic", "NotoNaskhArabic-700", 700), ("Montserrat Black", "Montserrat-900", 400)]
 PRESETS = {
     "ink": dict(font="Gulzar", color="#111111", stroke=0, stroke_color="#000", shadow=False, lh=1.55, k=0.62),
+    "noori-ink": dict(font="Jameel Noori Nastaleeq", color="#111111", stroke=0, stroke_color="#000", shadow=False, lh=1.3, k=0.8),
+    "noori-white": dict(font="Jameel Noori Nastaleeq", color="#FFFFFF", stroke=2, stroke_color="#FFFFFF", shadow=False, lh=1.3, k=1.3),
     "white": dict(font="Lalezar", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=False, lh=1.25, k=1.05),
     "nastaliq": dict(font="Gulzar", color="#FFFFFF", stroke=0, stroke_color="#000", shadow=True, lh=1.55, k=1.15),
     "nastaliq-gold": dict(font="Gulzar", color="#FFD400", stroke=5, stroke_color="#1a1200", shadow=True, lh=1.55, k=1.15),
@@ -105,7 +107,7 @@ def main() -> None:
         stroke = f"-webkit-text-stroke:{p['stroke']}px {p['stroke_color']};paint-order:stroke fill;" if p["stroke"] else ""
         shadow = "text-shadow:0 6px 18px rgba(0,0,0,.55),0 2px 3px rgba(0,0,0,.5);" if p["shadow"] else ""
         plate = {"dark": "rgba(0,0,0,.62)", "black": "#000", "red": "#E3121B", "blue": "#1E3FA0", "yellow": "#FFD400"}.get(args.plate, args.plate)
-        box = (f"background:{plate};padding:{'.34em .6em .1em' if p['font'] == 'Gulzar' else '.02em .45em .12em'};border-radius:.22em;box-shadow:0 10px 30px rgba(0,0,0,.35);"
+        box = (f"background:{plate};padding:{'.34em .6em .1em' if p['font'] == 'Gulzar' else '.1em .42em .04em;word-spacing:.16em' if p['font'] == 'Jameel Noori Nastaleeq' else '.02em .45em .12em'};border-radius:.22em;box-shadow:0 10px 30px rgba(0,0,0,.35);"
                if plate else "")
         rows.append(f'<div dir="{"ltr" if p.get("ltr") else "rtl"}" style="white-space:nowrap;font-family:\'{p["font"]}\';font-size:{size:.0f}px;'
                     f'line-height:{p["lh"]};color:{p["color"]};{stroke}{shadow}{box}">{inline(text, args.accent, size)}</div>')

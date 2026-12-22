@@ -46,3 +46,5 @@
   plate) > product + bag + "5 kilo" badge > ingredient chips ticking in > feeding caption (white/yellow Lalezar) >
   farm name + compliment > blue sunburst end card (bag, chips, yellow CTA).
 - 3 headings sent (heading-options.jpg); waiting for the owner's pick. Hook frame: clip2 at 9.3 s.
+- Owner: use Noori Nastaleeq for the Urdu text of this video (presets noori-white on red, noori-ink on yellow).
+- Customer clips have no usable speech; the inspiration has a voice-over. Asked: owner's voice note or AI voice.
