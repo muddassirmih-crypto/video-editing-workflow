@@ -61,3 +61,4 @@ Voice script v1:
 پاور وی مکس۔ اپنے بکروں کو بھی دو، بھائی!
 - Owner sent the voice-over (Raw voice.wav, AI voice of script v1); tightened to 22.6 s. Storyboard sent, waiting for OK.
   `build_edit.py draft` = small fast storyboard; without `draft` = 4K edit.json for the final.
+- Owner OK'd the storyboard; original clip sound must be OFF (noise). Final = voice-over + SFX only.

@@ -21,7 +21,7 @@ fr=lambda t: round(t*30)/30
 B=fr(m(5.70)-.06); C=fr(m(9.67)-.08); D=fr(m(16.13)-.06); D2=fr(m(17.81)-.06); F=fr(m(20.57)-.08); F2=fr(m(22.80)); G=fr(m(24.50)-.10); END=fr(m(26.95)+.9)
 shots=[]
 def shot(src,start,dur,desc,speed=1.0,motion='zoom_in',amt=.05,**k):
-    shots.append(dict(src=src,**{'in':round(start,3),'out':round(start+dur*speed,3)},speed=speed,volume=.22,description=desc,motion=dict(type=motion,amount=amt),**k))
+    shots.append(dict(src=src,**{'in':round(start,3),'out':round(start+dur*speed,3)},speed=speed,mute=True,description=desc,motion=dict(type=motion,amount=amt),**k))
 shot('clip2.mov',9.2,2.3,'Hook: the whole herd on the feed')
 shot('clip3.mov',17.3,B-2.3,'Hook: white goat head-down in the trough',.9)
 bs=1.3

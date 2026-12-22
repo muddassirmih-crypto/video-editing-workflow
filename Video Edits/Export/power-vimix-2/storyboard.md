@@ -101,7 +101,7 @@ From the inspiration: yellow+red hook, product + 5 kilo badge, ingredient chips 
 
 ## Audio
 
-- Original sound from the clips is kept (except muted shots)
+- Original clip sound OFF (owner: background noise); voice-over + SFX only
 - Loudness normalised to -14 LUFS
 
 ## Approval
