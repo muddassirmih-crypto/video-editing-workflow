@@ -544,8 +544,10 @@ def build_graph(edit: dict, work: Path, preview: bool) -> tuple[list[str], str, 
         if img.suffix.lower() == ".gif":  # animated: loop it for the whole video
             inputs += ["-stream_loop", "-1", "-t", f"{total:.3f}", "-i", str(img)]
         else:
-            inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{total:.3f}", "-i", str(img)]
-        g += overlay_chain(ov, idx, j, cv, W, H)
+            # only decode/scale a still while it is on screen (many overlays made renders very slow)
+            s0, s1 = float(ov["start"]), min(float(ov["end"]), total)
+            inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{max(s1 - s0, 0) + 0.1:.3f}", "-i", str(img)]
+        g += overlay_chain(ov, idx, j, cv, W, H, still=img.suffix.lower() != ".gif")
         cv = f"[ov{j}]"
     capc = edit.get("captions") or {}
     if capc and capc.get("style", {}).get("mode") == "html":
@@ -679,7 +681,7 @@ def overlay_image(edit: dict, ov: dict) -> Path:
     return dest
 
 
-def overlay_chain(ov: dict, idx: int, j: int, base: str, W: int, H: int) -> list[str]:
+def overlay_chain(ov: dict, idx: int, j: int, base: str, W: int, H: int, still: bool = False) -> list[str]:
     s0, s1 = float(ov["start"]), float(ov["end"])
     wo = max(2, int(W * float(ov.get("width", 0.18))) // 2 * 2)
     anim = ov.get("animation", "pop")
@@ -689,7 +691,8 @@ def overlay_chain(ov: dict, idx: int, j: int, base: str, W: int, H: int) -> list
         sc = f"scale=w='max(2,trunc({wo}*max(0.02,{f})/2)*2)':h=-2:eval=frame"
     else:
         sc = f"scale={wo}:-2"
-    chain = f"[{idx}:v]format=rgba,{sc}"
+    shift = f"setpts=PTS-STARTPTS+{s0}/TB," if still else ""
+    chain = f"[{idx}:v]{shift}format=rgba,{sc}"
     if anim not in ("none", "rise"):
         chain += f",fade=t=in:st={s0}:d=0.2:alpha=1"
     if anim != "none":
@@ -707,7 +710,7 @@ def overlay_chain(ov: dict, idx: int, j: int, base: str, W: int, H: int) -> list
         ease = f"(1+2.4*pow({p}-1,3)+1.4*pow({p}-1,2))"
         dy = f"+({H}-({cy})+h/2+10)*(1-{ease})"
     return [chain + f"[img{j}]",
-            f"{base}[img{j}]overlay=x='{cx}-w/2':y='{cy}-h/2{dy}':enable='between(t,{s0},{s1})':eval=frame[ov{j}]"]
+            f"{base}[img{j}]overlay=x='{cx}-w/2':y='{cy}-h/2{dy}':enable='between(t,{s0},{s1})':eval=frame:eof_action=pass[ov{j}]"]
 
 
 def light_leak(fx: dict, k: int, cv: str, W: int, H: int, fps: int, total: float, work: Path, inputs: list, g: list) -> str:

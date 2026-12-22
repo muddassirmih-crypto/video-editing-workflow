@@ -59,3 +59,5 @@ Voice script v1:
 اور اوپر سے ونیلا فلیور! دانہ ڈالتے ہی بکرے لپک کے کھاتے ہیں۔
 یقین نہیں آتا؟ سلمان گوٹ فارم کے بکرے خود دیکھ لو!
 پاور وی مکس۔ اپنے بکروں کو بھی دو، بھائی!
+- Owner sent the voice-over (Raw voice.wav, AI voice of script v1); tightened to 22.6 s. Storyboard sent, waiting for OK.
+  `build_edit.py draft` = small fast storyboard; without `draft` = 4K edit.json for the final.

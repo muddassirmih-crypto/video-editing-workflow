@@ -1,0 +1,445 @@
+{
+ "project": "power-vimix-2",
+ "style": "bold-clean",
+ "title": "Power V-Mix x Salman Goat Farm",
+ "summary": "Goats leave their feed? Mix this in. Customer footage from Salman Goat Farm, owner voice-over, Noori Nastaleeq text, clean 5 kg bag.",
+ "reference_notes": "From the inspiration: yellow+red hook, product + 5 kilo badge, ingredient chips on the word, farm name, blue sunburst end card.",
+ "shots": [
+  {
+   "src": "clip2.mov",
+   "in": 9.2,
+   "out": 11.5,
+   "speed": 1.0,
+   "volume": 0.22,
+   "description": "Hook: the whole herd on the feed",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip3.mov",
+   "in": 17.3,
+   "out": 19.43,
+   "speed": 0.9,
+   "volume": 0.22,
+   "description": "Hook: white goat head-down in the trough",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip1.mov",
+   "in": 0.35,
+   "out": 1.65,
+   "speed": 1.0,
+   "volume": 0.22,
+   "description": "The real Power Vimix bag, feed being mixed",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip1.mov",
+   "in": 4.9,
+   "out": 7.033,
+   "speed": 1.0,
+   "volume": 0.22,
+   "description": "Bag close, goat already eating",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip1.mov",
+   "in": 1.45,
+   "out": 4.55,
+   "speed": 0.9587628865979378,
+   "volume": 0.22,
+   "description": "Mixing the powder in by hand (ingredients tick in)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip2.mov",
+   "in": 3.75,
+   "out": 5.75,
+   "speed": 0.8333333333333338,
+   "volume": 0.22,
+   "description": "Goats crowd in while it is mixed",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip3.mov",
+   "in": 8.3,
+   "out": 9.667,
+   "speed": 1.0,
+   "volume": 0.22,
+   "description": "Goats at the trough (vanilla)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip2.mov",
+   "in": 6.9,
+   "out": 9.067,
+   "speed": 1.0,
+   "volume": 0.22,
+   "description": "They pounce on the feed",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip3.mov",
+   "in": 11.95,
+   "out": 12.95,
+   "speed": 0.48387096774193555,
+   "volume": 0.22,
+   "description": "Salman Goat Farm board",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip3.mov",
+   "in": 15.3,
+   "out": 16.267,
+   "speed": 1.0,
+   "volume": 0.22,
+   "description": "The herd from the other side",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "clip2.mov",
+   "in": 11.2,
+   "out": 12.6,
+   "speed": 0.44210526315789506,
+   "volume": 0.22,
+   "description": "(end card covers this)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  }
+ ],
+ "output": {
+  "width": 2160,
+  "height": 3840,
+  "fps": 30,
+  "fit": "crop"
+ },
+ "captions": false,
+ "overlays": [
+  {
+   "file": "urdu-h3a.png",
+   "start": 0,
+   "end": 4.667,
+   "x": 0.5,
+   "y": 0.143,
+   "width": 0.58,
+   "animation": "none"
+  },
+  {
+   "file": "urdu-h3b.png",
+   "start": 0,
+   "end": 4.667,
+   "x": 0.5,
+   "y": 0.232,
+   "width": 0.8,
+   "animation": "none"
+  },
+  {
+   "file": "g-name.png",
+   "start": 5.439,
+   "end": 8.1,
+   "x": 0.5,
+   "y": 0.17,
+   "width": 0.66,
+   "animation": "pop"
+  },
+  {
+   "file": "power-vimix-bag-cutout.png",
+   "start": 5.85,
+   "end": 8.1,
+   "x": 0.72,
+   "y": 0.41,
+   "width": 0.34,
+   "animation": "rise"
+  },
+  {
+   "file": "g-kg.png",
+   "start": 6.925,
+   "end": 8.1,
+   "x": 0.2,
+   "y": 0.33,
+   "width": 0.22,
+   "animation": "pop"
+  },
+  {
+   "file": "g-vit.png",
+   "start": 8.264,
+   "end": 13.733,
+   "x": 0.665,
+   "y": 0.5,
+   "width": 0.4,
+   "animation": "pop"
+  },
+  {
+   "file": "g-min.png",
+   "start": 9.151,
+   "end": 13.733,
+   "x": 0.275,
+   "y": 0.5,
+   "width": 0.4,
+   "animation": "pop"
+  },
+  {
+   "file": "g-yeast.png",
+   "start": 9.806,
+   "end": 13.733,
+   "x": 0.665,
+   "y": 0.565,
+   "width": 0.4,
+   "animation": "pop"
+  },
+  {
+   "file": "g-bio.png",
+   "start": 10.479,
+   "end": 13.733,
+   "x": 0.275,
+   "y": 0.565,
+   "width": 0.4,
+   "animation": "pop"
+  },
+  {
+   "file": "g-tox.png",
+   "start": 11.273,
+   "end": 13.733,
+   "x": 0.47,
+   "y": 0.63,
+   "width": 0.79,
+   "animation": "pop"
+  },
+  {
+   "file": "g-all.png",
+   "start": 12.483,
+   "end": 13.733,
+   "x": 0.5,
+   "y": 0.17,
+   "width": 0.72,
+   "animation": "pop"
+  },
+  {
+   "file": "g-van.png",
+   "start": 14.0,
+   "end": 15.1,
+   "x": 0.5,
+   "y": 0.17,
+   "width": 0.68,
+   "animation": "pop"
+  },
+  {
+   "file": "g-feed1.png",
+   "start": 15.164,
+   "end": 17.267,
+   "x": 0.5,
+   "y": 0.155,
+   "width": 0.5,
+   "animation": "pop"
+  },
+  {
+   "file": "g-feed2.png",
+   "start": 16.277,
+   "end": 17.267,
+   "x": 0.5,
+   "y": 0.235,
+   "width": 0.82,
+   "animation": "pop"
+  },
+  {
+   "file": "g-farm.png",
+   "start": 18.215,
+   "end": 20.3,
+   "x": 0.47,
+   "y": 0.66,
+   "width": 0.72,
+   "animation": "pop"
+  },
+  {
+   "file": "g-endbg.png",
+   "start": 20.3,
+   "end": 23.467,
+   "x": 0.5,
+   "y": 0.5,
+   "width": 1.0,
+   "animation": "none"
+  },
+  {
+   "file": "g-name.png",
+   "start": 20.3,
+   "end": 23.467,
+   "x": 0.5,
+   "y": 0.15,
+   "width": 0.7,
+   "animation": "pop"
+  },
+  {
+   "file": "power-vimix-bag-cutout.png",
+   "start": 20.4,
+   "end": 23.467,
+   "x": 0.5,
+   "y": 0.445,
+   "width": 0.46,
+   "animation": "rise"
+  },
+  {
+   "file": "g-kg.png",
+   "start": 20.8,
+   "end": 23.467,
+   "x": 0.19,
+   "y": 0.3,
+   "width": 0.22,
+   "animation": "pop"
+  },
+  {
+   "file": "g-cta.png",
+   "start": 21.413,
+   "end": 23.467,
+   "x": 0.5,
+   "y": 0.71,
+   "width": 0.74,
+   "animation": "pop"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "voice-tight.wav",
+   "at": 0,
+   "volume": 1.0
+  },
+  {
+   "sound": "impact",
+   "at": 0,
+   "volume": 0.38
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 2.2,
+   "volume": 0.22
+  },
+  {
+   "sound": "whoosh",
+   "at": 4.567,
+   "volume": 0.32
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 5.85,
+   "volume": 0.26
+  },
+  {
+   "sound": "ding",
+   "at": 6.925,
+   "volume": 0.24
+  },
+  {
+   "sound": "pop",
+   "at": 8.264,
+   "volume": 0.26
+  },
+  {
+   "sound": "pop",
+   "at": 9.151,
+   "volume": 0.26
+  },
+  {
+   "sound": "pop",
+   "at": 9.806,
+   "volume": 0.26
+  },
+  {
+   "sound": "pop",
+   "at": 10.479,
+   "volume": 0.26
+  },
+  {
+   "sound": "pop",
+   "at": 11.273,
+   "volume": 0.26
+  },
+  {
+   "sound": "impact",
+   "at": 12.483,
+   "volume": 0.26
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 13.653,
+   "volume": 0.24
+  },
+  {
+   "sound": "pop",
+   "at": 14.0,
+   "volume": 0.24
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 15.02,
+   "volume": 0.22
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 16.277,
+   "volume": 0.24
+  },
+  {
+   "sound": "whoosh",
+   "at": 17.167,
+   "volume": 0.28
+  },
+  {
+   "sound": "riser",
+   "at": 19.4,
+   "volume": 0.14
+  },
+  {
+   "sound": "boom",
+   "at": 20.3,
+   "volume": 0.36
+  },
+  {
+   "sound": "ching",
+   "at": 21.413,
+   "volume": 0.26
+  }
+ ],
+ "sfx_bank": "pro",
+ "loudness": -14,
+ "look": {
+  "cinematic": 0.5,
+  "contrast": 1.05,
+  "saturation": 1.18,
+  "brightness": 0.03,
+  "warmth": 0.03,
+  "denoise": 0.8,
+  "sharpen": 0.7,
+  "vignette": 0.35,
+  "grain": 1
+ }
+}

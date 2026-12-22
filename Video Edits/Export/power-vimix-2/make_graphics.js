@@ -24,7 +24,7 @@ const items={
  .title{color:#fff;line-height:1.45;-webkit-text-stroke:2px #fff;filter:drop-shadow(0 4px 3px rgba(0,0,0,.65)) drop-shadow(0 8px 20px rgba(0,0,0,.55))}
  .title b{color:#FFD400;-webkit-text-stroke:2px #FFD400;font-weight:400}
  .plate{line-height:1.3;padding:.12em .5em .08em;border-radius:.2em;box-shadow:0 8px 24px rgba(0,0,0,.35)}
- .chip{box-sizing:border-box;height:116px;background:#fff;color:#111;border-radius:22px;display:flex;align-items:center;justify-content:center;gap:22px;font-size:84px;line-height:1;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+ .chip{box-sizing:border-box;height:116px;background:#fff;color:#111;border-radius:22px;display:flex;align-items:center;justify-content:center;gap:22px;font-size:98px;line-height:1;box-shadow:0 8px 22px rgba(0,0,0,.3)}
  .chip span{padding-top:4px}
  .kg{width:230px;height:230px;border-radius:50%;background:#E3121B;border:9px solid #fff;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
  .kg i{font:400 118px/1 A}.kg span{font-size:58px;line-height:1.15}`;
