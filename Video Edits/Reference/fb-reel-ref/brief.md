@@ -21,4 +21,8 @@ Reference: https://www.facebook.com/reel/1471622298420704/ (16.3 s, 1080x1920, ~
 - 13-16 s green sunburst again, box, white pill, red closing plate
 
 ## Still needed from the owner
-Voice file, animal clips (none in the container), Ecomectin box photo, heading choice
+Voice file, animal clips (none in the container), Ecomectin box photo
+
+## Decided
+- Heading (owner chose B): جانور کمزور؟ اندر کیڑے تو نہیں!  (white on red plate, frame 1)
+- Box label: beef and NON-lactating dairy cattle, and sheep. Do not show milking cows.
