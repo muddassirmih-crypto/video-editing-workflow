@@ -30,3 +30,7 @@ Headings: 1 بکرے کو یہ کیا پلایا؟ / 2 وزن بڑھانا ہے�
 ونڈا وہی، فرق صرف ہیپٹا سیف کا۔
 
 Headings: 1 ونڈا وہی، وزن زیادہ! / 2 بکرے کو ایسا کیا دیں؟ / 3 بھوک، ہاضمہ، وزن!
+
+CHOSEN heading: yellow strip "قربانی والے جانوروں کے لیے" + red plate "بھوک، وزن اور ہاضمہ!" on the empty floor, left of the
+goat (never over its face). Frame 1 = drenching shot at 2.5 s. Still: Export/hepta-safe/heading-frame.jpg.
+Hepta clip has thin black borders: crop=568:1010:4:7. Grade: contrast 1.05, brightness -0.03, saturation 1.14, slight warm.
