@@ -7,15 +7,15 @@ P="hepta-safe"; RAW=Path("Video Edits/Raw")/P; EXP=Path("Video Edits/Export")/P
 FONT=(Path("fonts/Urdu Fonts/JameelNooriNastaleeq-400.ttf")).resolve()
 HOT="#9A2BAE"; INK="#2A1330"; LAV="#E9CDF1"
 CSS=f"""@font-face{{font-family:N;src:url("file://{FONT}")}}*{{box-sizing:border-box}}
-body{{margin:0;background:transparent;font-family:N;direction:rtl;white-space:nowrap}}
+body{{margin:0;background:transparent;font-family:N;direction:rtl;white-space:nowrap;word-spacing:.16em}}
 #g{{display:inline-block;padding:30px;text-align:center}}
-.cap{{display:inline-block;background:#fff;color:{INK};font-size:98px;line-height:1;padding:22px 34px 12px;border-radius:20px;box-shadow:0 8px 22px #0004;-webkit-text-stroke:1.4px currentColor}}
-.cap b,.chip b{{color:{HOT};font-weight:400}}
+.cap{{display:inline-block;background:#fff;color:{INK};font-size:94px;line-height:1;padding:34px 34px 26px;border-radius:20px;box-shadow:0 8px 22px #0004;-webkit-text-stroke:1.4px currentColor}}
+.cap b,.chip b{{color:{HOT};font-weight:400;margin:0 .07em}}
 .head1{{display:block;width:max-content;margin:0 auto;background:{LAV};color:#6A1A7A;font-size:62px;line-height:1.3;padding:2px 30px 14px;border-radius:14px;-webkit-text-stroke:.8px #6A1A7A}}
 .head2{{display:block;width:max-content;margin:10px auto 0;background:#fff;color:{HOT};font-size:148px;line-height:1;padding:30px 36px 14px;border-radius:22px;box-shadow:0 8px 26px #0004;-webkit-text-stroke:2.5px {HOT}}}
-.chip{{display:inline-flex;align-items:center;gap:22px;background:#fff;color:{INK};font-size:88px;line-height:1;padding:18px 28px 12px;border-radius:20px;box-shadow:0 8px 22px #0004;-webkit-text-stroke:1.2px currentColor}}
+.chip{{display:inline-flex;align-items:center;gap:22px;background:#fff;color:{INK};font-size:86px;line-height:1;padding:30px 28px 24px;border-radius:20px;box-shadow:0 8px 22px #0004;-webkit-text-stroke:1.2px currentColor}}
 .chip svg{{width:58px;height:58px;flex:none;margin-top:-6px}}
-.name{{display:inline-block;background:#fff;color:{HOT};font-size:170px;line-height:1;padding:34px 46px 16px;border-radius:24px;box-shadow:0 8px 26px #0004;-webkit-text-stroke:2.5px {HOT}}}
+.name{{display:inline-block;background:#fff;color:{HOT};font-size:170px;line-height:1;padding:30px 46px 50px;border-radius:24px;box-shadow:0 8px 26px #0004;-webkit-text-stroke:2.5px {HOT}}}
 """
 TICK=f'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="{HOT}"/><path d="M6.5 12.5l3.6 3.6 7.4-7.6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 cap=lambda t:f'<div class=cap>{t}</div>'
@@ -26,11 +26,11 @@ G=[("head","<div class=head1>قربانی والے جانوروں کے لیے</d
  ("c1",cap("ہاضمہ بھی <b>اچھا</b> ہو"),3.8,5.1,.70,"pop"),
  ("c2",cap("اور <b>وزن</b> بھی بڑھے؟"),5.1,6.5,.70,"pop"),
  ("c3",cap("تو یہ ہے"),6.6,7.5,.20,"pop"),
- ("name","<div class=name>ہیپٹا سیف</div>",7.55,8.75,.20,"pop"),
+ ("name","<div class=name>ہیپٹا سیف</div>",7.55,8.75,.19,"pop"),
  ("c4",cap("ہمارے <b>کامران قیوم</b> بھائی کے"),8.9,10.36,.70,"pop"),
  ("c5",cap("بکرے کو <b>ہیپٹا سیف</b>"),10.36,11.4,.70,"pop"),
  ("c6",cap("پلایا جا رہا ہے"),11.4,12.1,.70,"pop"),
- ("k1",chip("<b>بھوک</b> بہتر ہوگی"),12.2,15.4,.625,"pop"),
+ ("k1",chip("<b>بھوک</b> بہتر ہوگی"),12.2,15.4,.612,"pop"),
  ("k2",chip("جانور کا <b>ہاضمہ</b> اچھا ہوگا"),13.66,15.4,.705,"pop"),
  ("c7",cap("اور جو آپ <b>ونڈا</b> دے رہے ہیں"),15.48,17.3,.70,"pop"),
  ("c8",cap("اُسی سے جانور کا"),17.33,18.56,.70,"pop"),
@@ -58,11 +58,11 @@ H="hepta-safe.mp4"; B="bakre.mov"
 def shot(src,i,d,sp=1,**k):
     return dict(src=src,**{"in":i},speed=sp,mute=True,description=d,zoom=k.pop("zoom",1.025),motion=k.pop("motion",{"type":"none"}),**k)
 zi=lambda a:{"type":"zoom_in","amount":a}
-shots=[shot(H,1.80,"Hook: bakre ko syringe se pilaya ja raha hai (slow motion) + heading",.5),
+shots=[shot(H,1.90,"Hook: bakre ko syringe se pilaya ja raha hai (slow motion) + heading",.44),
  shot(B,.3,"Bachon ka jhund: hazma, wazan",motion=zi(.05)),
  shot(B,4.0,"Dhundla background, Hepta Sef ka can saamne aata hai"),
  shot(H,.05,"Katori mein Hepta Sef, syringe bhari ja rahi hai",motion=zi(.06)),
- shot(H,1.85,"Bakre ke munh ka close-up, pilaya ja raha hai",.68,zoom=1.35,focus_x=.85,focus_y=.12),
+ shot(H,1.90,"Bakre ke munh ka close-up, pilaya ja raha hai",.68,zoom=1.35,focus_x=.85,focus_y=.12),
  shot(B,3.4,"Bachay: do faide tick ke saath",motion=zi(.05)),
  shot(H,6.05,"Bakra side se, poora jism (slow motion)",.5),
  shot(B,9.2,"Bachon ka close-up: wanda wahi"),
