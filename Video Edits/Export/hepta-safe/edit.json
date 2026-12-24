@@ -1,0 +1,408 @@
+{
+ "project": "hepta-safe",
+ "style": "bold-clean",
+ "title": "Hepta Sef",
+ "summary": "Hepta Sef TikTok, 24 s: bakre ko pilane wala hook, can reveal, bhook/hazma ke tick, slow-motion bakra, end card. Owner ki AI voice.",
+ "reference_notes": "Owner's Power Vimix TikTok: question hook + heading on frame 1, product reveal, tick chips, ray end card. Changed: Noori Nastaleeq only, white/lavender plates with bright purple.",
+ "shots": [
+  {
+   "src": "hepta-safe.mp4",
+   "in": 1.8,
+   "speed": 0.5,
+   "mute": true,
+   "description": "Hook: bakre ko syringe se pilaya ja raha hai (slow motion) + heading",
+   "zoom": 1.025,
+   "motion": {
+    "type": "none"
+   },
+   "out": 3.6,
+   "frame_at": 0.2
+  },
+  {
+   "src": "bakre.mov",
+   "in": 0.3,
+   "speed": 1,
+   "mute": true,
+   "description": "Bachon ka jhund: hazma, wazan",
+   "zoom": 1.025,
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "out": 3.2,
+   "frame_at": 0.3
+  },
+  {
+   "src": "bakre.mov",
+   "in": 4.0,
+   "speed": 1,
+   "mute": true,
+   "description": "Dhundla background, Hepta Sef ka can saamne aata hai",
+   "zoom": 1.025,
+   "motion": {
+    "type": "none"
+   },
+   "out": 6.3,
+   "frame_at": 0.8
+  },
+  {
+   "src": "hepta-safe.mp4",
+   "in": 0.05,
+   "speed": 1,
+   "mute": true,
+   "description": "Katori mein Hepta Sef, syringe bhari ja rahi hai",
+   "zoom": 1.025,
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   },
+   "out": 1.58,
+   "frame_at": 0.4
+  },
+  {
+   "src": "hepta-safe.mp4",
+   "in": 1.85,
+   "speed": 0.68,
+   "mute": true,
+   "description": "Bakre ke munh ka close-up, pilaya ja raha hai",
+   "zoom": 1.35,
+   "motion": {
+    "type": "none"
+   },
+   "focus_x": 0.85,
+   "focus_y": 0.12,
+   "out": 3.054,
+   "frame_at": 0.3
+  },
+  {
+   "src": "bakre.mov",
+   "in": 3.4,
+   "speed": 1,
+   "mute": true,
+   "description": "Bachay: do faide tick ke saath",
+   "zoom": 1.025,
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "out": 6.72,
+   "frame_at": 0.85
+  },
+  {
+   "src": "hepta-safe.mp4",
+   "in": 6.05,
+   "speed": 0.5,
+   "mute": true,
+   "description": "Bakra side se, poora jism (slow motion)",
+   "zoom": 1.025,
+   "motion": {
+    "type": "none"
+   },
+   "out": 8.45,
+   "frame_at": 0.9
+  },
+  {
+   "src": "bakre.mov",
+   "in": 9.2,
+   "speed": 1,
+   "mute": true,
+   "description": "Bachon ka close-up: wanda wahi",
+   "zoom": 1.025,
+   "motion": {
+    "type": "none"
+   },
+   "out": 10.4,
+   "frame_at": 0.6
+  },
+  {
+   "src": "bakre.mov",
+   "in": 6.0,
+   "speed": 0.7,
+   "mute": true,
+   "description": "End card: roshan background, can, aakhri line",
+   "zoom": 1.025,
+   "motion": {
+    "type": "none"
+   },
+   "out": 7.806,
+   "frame_at": 0.7
+  }
+ ],
+ "captions": false,
+ "overlays": [
+  {
+   "file": "t-rays.png",
+   "start": 21.42,
+   "end": 24,
+   "x": 0.5,
+   "y": 0.5,
+   "width": 1.0,
+   "animation": "fade"
+  },
+  {
+   "file": "can.png",
+   "start": 6.75,
+   "end": 8.75,
+   "x": 0.5,
+   "y": 0.5,
+   "width": 0.46,
+   "animation": "rise"
+  },
+  {
+   "file": "can.png",
+   "start": 21.45,
+   "end": 24,
+   "x": 0.5,
+   "y": 0.41,
+   "width": 0.46,
+   "animation": "rise"
+  },
+  {
+   "file": "t-head.png",
+   "start": 0,
+   "end": 3.6,
+   "x": 0.46,
+   "y": 0.662,
+   "width": 0.8046,
+   "animation": "none"
+  },
+  {
+   "file": "t-c1.png",
+   "start": 3.8,
+   "end": 5.1,
+   "x": 0.46,
+   "y": 0.7,
+   "width": 0.4574,
+   "animation": "pop"
+  },
+  {
+   "file": "t-c2.png",
+   "start": 5.1,
+   "end": 6.5,
+   "x": 0.46,
+   "y": 0.7,
+   "width": 0.5417,
+   "animation": "pop"
+  },
+  {
+   "file": "t-c3.png",
+   "start": 6.6,
+   "end": 7.5,
+   "x": 0.5,
+   "y": 0.2,
+   "width": 0.2824,
+   "animation": "pop"
+  },
+  {
+   "file": "t-name.png",
+   "start": 7.55,
+   "end": 8.75,
+   "x": 0.5,
+   "y": 0.2,
+   "width": 0.5444,
+   "animation": "pop"
+  },
+  {
+   "file": "t-c4.png",
+   "start": 8.9,
+   "end": 10.36,
+   "x": 0.46,
+   "y": 0.7,
+   "width": 0.7278,
+   "animation": "pop"
+  },
+  {
+   "file": "t-c5.png",
+   "start": 10.36,
+   "end": 11.4,
+   "x": 0.46,
+   "y": 0.7,
+   "width": 0.5481,
+   "animation": "pop"
+  },
+  {
+   "file": "t-c6.png",
+   "start": 11.4,
+   "end": 12.1,
+   "x": 0.46,
+   "y": 0.7,
+   "width": 0.3787,
+   "animation": "pop"
+  },
+  {
+   "file": "t-k1.png",
+   "start": 12.2,
+   "end": 15.4,
+   "x": 0.46,
+   "y": 0.625,
+   "width": 0.4815,
+   "animation": "pop"
+  },
+  {
+   "file": "t-k2.png",
+   "start": 13.66,
+   "end": 15.4,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.5796,
+   "animation": "pop"
+  },
+  {
+   "file": "t-c7.png",
+   "start": 15.48,
+   "end": 17.3,
+   "x": 0.46,
+   "y": 0.7,
+   "width": 0.7333,
+   "animation": "pop"
+  },
+  {
+   "file": "t-c8.png",
+   "start": 17.33,
+   "end": 18.56,
+   "x": 0.46,
+   "y": 0.7,
+   "width": 0.4352,
+   "animation": "pop"
+  },
+  {
+   "file": "t-c9.png",
+   "start": 18.58,
+   "end": 20.2,
+   "x": 0.46,
+   "y": 0.7,
+   "width": 0.5704,
+   "animation": "pop"
+  },
+  {
+   "file": "t-c10.png",
+   "start": 20.3,
+   "end": 21.42,
+   "x": 0.46,
+   "y": 0.7,
+   "width": 0.2935,
+   "animation": "pop"
+  },
+  {
+   "file": "t-end.png",
+   "start": 21.5,
+   "end": 24,
+   "x": 0.5,
+   "y": 0.7,
+   "width": 0.6306,
+   "animation": "pop"
+  }
+ ],
+ "backdrop": [
+  {
+   "start": 6.5,
+   "end": 8.8,
+   "blur": 20,
+   "dim": 0.12
+  }
+ ],
+ "effects": [
+  {
+   "type": "blur_whip",
+   "at": 6.44,
+   "dur": 0.12
+  },
+  {
+   "type": "blur_whip",
+   "at": 15.36,
+   "dur": 0.12
+  }
+ ],
+ "sfx": [
+  {
+   "file": "voice.wav",
+   "at": 0,
+   "volume": 1.0
+  },
+  {
+   "sound": "impact",
+   "at": 0,
+   "volume": 0.3
+  },
+  {
+   "sound": "whoosh",
+   "at": 3.5,
+   "volume": 0.25
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 6.4,
+   "volume": 0.25
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 6.75,
+   "volume": 0.22
+  },
+  {
+   "sound": "ding",
+   "at": 7.55,
+   "volume": 0.2
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 8.72,
+   "volume": 0.2
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 12.0,
+   "volume": 0.18
+  },
+  {
+   "sound": "pop",
+   "at": 12.2,
+   "volume": 0.22
+  },
+  {
+   "sound": "pop",
+   "at": 13.66,
+   "volume": 0.22
+  },
+  {
+   "sound": "whoosh",
+   "at": 15.3,
+   "volume": 0.2
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 18.55,
+   "volume": 0.2
+  },
+  {
+   "sound": "riser",
+   "at": 20.45,
+   "volume": 0.14
+  },
+  {
+   "sound": "whoosh",
+   "at": 21.35,
+   "volume": 0.28
+  },
+  {
+   "sound": "ding",
+   "at": 22.15,
+   "volume": 0.2
+  }
+ ],
+ "sfx_bank": "pro",
+ "look": {
+  "cinematic": 0.35,
+  "brightness": -0.02,
+  "contrast": 1.03,
+  "saturation": 1.12,
+  "warmth": 0.02,
+  "denoise": 0.8,
+  "sharpen": 0.6,
+  "vignette": 0.3,
+  "grain": 2
+ },
+ "fade": {
+  "out": 0.25
+ }
+}

@@ -36,3 +36,6 @@ plate with bright purple #9A2BAE "بھوک، وزن اور ہاضمہ" (owner: n
 ALL Urdu in Jameel Noori Nastaleeq. Top at y 1130/1920, below the goat's face. Frame 1 = drenching shot at 2.5 s.
 Still: Export/hepta-safe/heading-frame.jpg.
 Hepta clip has thin black borders: crop=568:1010:4:7. Grade: contrast 1.05, brightness -0.03, saturation 1.14, slight warm.
+
+Voice received (Raw/voice.wav, 23.06 s, AI). It skips "ہیپٹا سیف ہاضمہ ٹھیک کر دے گا" and goes straight to "بھوک بہتر ہوگی، جانور کا ہاضمہ اچھا ہوگا".
+Heading approved. Storyboard sent 2026-12-24, waiting for OK, then `build.py` (4K; `--hd` = fast 1080 check) + `render.py`.
