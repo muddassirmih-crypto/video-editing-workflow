@@ -13,7 +13,12 @@ little different from the last (vary hook design, badge layout, transitions, acc
 treatment) while staying inside the owner's style.
 
 **TikTok formula (owner, 2026-11-19, styles/urdu-hook):** 2 videos a day, animals in frame instead of motion
-graphics, big Urdu heading WHITE on a RED plate on frame 1. Before EVERY video give the owner 3 heading options first.
+graphics, big Urdu heading in Noori Nastaleeq on a plate in the PRODUCT's colour on frame 1. Before EVERY video give the owner 3 heading options first.
+
+**URDU FONT + COLOURS (owner, 2026-12-24, overrides every older note; he is tired of repeating it):** ALL Urdu text
+(heading, strips, captions, chips, end card) is **Jameel Noori Nastaleeq** (`noori` presets). NEVER Lalezar / `bold*`.
+Do NOT default to red plate + yellow strip: take plate, strip and text colours from THIS video's product pack and
+footage, with strong contrast, and change them from video to video (Hepta Sef = purple #7A2088 + white).
 
 **Urdu hooks (TikTok):** big Urdu-script pain/benefit hook on frame 1 with `tools/urdu_text.py` (Gulzar Nastaliq,
 Lalezar, Aref Ruqaa…), see `guides/urdu-typography.md`; it is what made the owner's biggest TikTok hits.

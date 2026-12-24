@@ -1,5 +1,8 @@
 # Style: urdu-hook (owner's TikTok formula, locked 2026-11-19)
 
+> **UPDATED by owner 2026-12-24 (wins over everything below):** only Jameel Noori Nastaleeq for all Urdu text, no Lalezar;
+> no default red/yellow, plate and strip colours come from the product pack and footage and change every video.
+
 Owner: "is type ki video hamare field mein badi chalti hai… red ke oopar white bada kamyab hai."
 Plan: 2 videos a day (not 20), well made, with ANIMALS in the frame instead of motion graphics.
 
