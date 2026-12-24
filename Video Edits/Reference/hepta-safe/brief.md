@@ -31,7 +31,8 @@ Headings: 1 بکرے کو یہ کیا پلایا؟ / 2 وزن بڑھانا ہے�
 
 Headings: 1 ونڈا وہی، وزن زیادہ! / 2 بکرے کو ایسا کیا دیں؟ / 3 بھوک، ہاضمہ، وزن!
 
-CHOSEN heading: white strip with purple text "قربانی والے جانوروں کے لیے" + purple #7A2088 plate, white "بھوک، وزن اور ہاضمہ".
-ALL Urdu in Jameel Noori Nastaleeq; no red, no yellow plates. On the empty floor left of the goat (never over its face).
-Frame 1 = drenching shot at 2.5 s. Still: Export/hepta-safe/heading-frame.jpg.
+CHOSEN heading: lavender #E9CDF1 strip, purple #6A1A7A text "قربانی والے جانوروں کے لیے"; under it ONE single-line white
+plate with bright purple #9A2BAE "بھوک، وزن اور ہاضمہ" (owner: never break it into two lines, no dark plates).
+ALL Urdu in Jameel Noori Nastaleeq. Top at y 1130/1920, below the goat's face. Frame 1 = drenching shot at 2.5 s.
+Still: Export/hepta-safe/heading-frame.jpg.
 Hepta clip has thin black borders: crop=568:1010:4:7. Grade: contrast 1.05, brightness -0.03, saturation 1.14, slight warm.

@@ -18,7 +18,8 @@ graphics, big Urdu heading in Noori Nastaleeq on a plate in the PRODUCT's colour
 **URDU FONT + COLOURS (owner, 2026-12-24, overrides every older note; he is tired of repeating it):** ALL Urdu text
 (heading, strips, captions, chips, end card) is **Jameel Noori Nastaleeq** (`noori` presets). NEVER Lalezar / `bold*`.
 Do NOT default to red plate + yellow strip: take plate, strip and text colours from THIS video's product pack and
-footage, with strong contrast, and change them from video to video (Hepta Sef = purple #7A2088 + white).
+footage, with strong contrast, and change them from video to video (Hepta Sef = white
+plate + bright purple #9A2BAE text). No dark, heavy plates (he found dark purple odd). Keep a short heading on ONE line in one strip.
 
 **Urdu hooks (TikTok):** big Urdu-script pain/benefit hook on frame 1 with `tools/urdu_text.py` (Gulzar Nastaliq,
 Lalezar, Aref Ruqaa…), see `guides/urdu-typography.md`; it is what made the owner's biggest TikTok hits.
