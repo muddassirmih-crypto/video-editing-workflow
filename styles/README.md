@@ -22,3 +22,6 @@ or `"style": "<name>"` to pick a specific one.
 
 Create one with `python tools/save_style.py <name> --project <p> --reference <video> [--default]`,
 then fill in `style.json` and `style.md` from what you saw in the reference.
+
+**ecomectin-motion** (2026-12-24, owner: "tabahi edit"): HTML motion-graphics reel in `Video Edits/Export/fb-reel-ref/motion/`
+(index.html timeline, clips.sh, shoot.js frames, mix.py sound). Copy that folder for the next medicine/product reel.

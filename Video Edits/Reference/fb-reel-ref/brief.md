@@ -20,9 +20,12 @@ Reference: https://www.facebook.com/reel/1471622298420704/ (16.3 s, 1080x1920, ~
 - 8-13 s darkened cows, numbered white list pills (1-2-3) in sync with voice, tilted red stamp
 - 13-16 s green sunburst again, box, white pill, red closing plate
 
-## Still needed from the owner
-Voice file, animal clips (none in the container), Ecomectin box photo
+
 
 ## Decided
 - Heading (owner chose B): جانور کمزور؟ اندر کیڑے تو نہیں!  (white on red plate, frame 1)
 - Box label: beef and NON-lactating dairy cattle, and sheep. Do not show milking cows.
+- All on-screen Urdu in Jameel Noori. Box cutout taken from the reference video at the owner's request.
+- Owner LOVED the motion graphics (magnifier with worms, strike-through list, gold studio + green podium): reuse the ideas.
+- Opening animal: owner's own clip (running red Brahman). He rejected ordinary-looking cows: open with an impressive, well-fed animal.
+- Owner approved ("bna dain bs"): final 4K rendered with motion/clips.sh -> shoot.js -> mix.py.
