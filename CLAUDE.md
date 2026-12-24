@@ -18,6 +18,8 @@ graphics, big Urdu heading WHITE on a RED plate on frame 1. Before EVERY video g
 **Urdu hooks (TikTok):** big Urdu-script pain/benefit hook on frame 1 with `tools/urdu_text.py` (Gulzar Nastaliq,
 Lalezar, Aref Ruqaa…), see `guides/urdu-typography.md`; it is what made the owner's biggest TikTok hits.
 
+**Urdu font (owner, 2026-12-24):** Jameel Noori ONLY for on-screen Urdu text; no other Urdu fonts unless asked.
+
 **Typography skill (MANDATORY):** read `guides/typography-design.md` before putting any text or graphic on a
 video, and run its critique checklist on a full-res frame before showing the owner.
 
