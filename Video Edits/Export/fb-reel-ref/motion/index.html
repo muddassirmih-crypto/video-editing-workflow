@@ -7,7 +7,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#111;font-family:Noor
 .clip{background-size:cover;background-position:center}
 .plate{background:#D0121B;color:#fff;border-radius:18px;padding:26px 44px 0;white-space:nowrap;line-height:1.5;box-shadow:0 14px 34px #0006;direction:rtl}
 .c{left:0;right:0;margin:auto;width:max-content}
-.shade{inset:0;background:linear-gradient(#0009,#0002 40%,#0000 60%,#0007)}
+.shade{inset:0;background:linear-gradient(#0007,#0001 38%,#0000 70%,#0005)}
 /* new product stage: warm wheat studio + podium instead of green rays */
 .stage{inset:0;background:radial-gradient(circle at 50% 46%,#FFF8E4 0,#F8DFA3 38%,#E0A63F 78%,#B97A1C 100%)}
 .ring{left:50%;top:880px;border:3px solid #ffffffa0;border-radius:50%;}
@@ -21,19 +21,19 @@ body{width:1080px;height:1920px;overflow:hidden;background:#111;font-family:Noor
 .card i{position:absolute;right:-8px;top:56%;height:9px;background:#D0121B;border-radius:5px}
 .ico{width:98px;height:98px;border-radius:22px;background:#0E6B3A;flex:none}
 .win{border-radius:40px;border:8px solid #FFF8E8;overflow:hidden;box-shadow:0 18px 40px #0006}
-.lens{width:430px;height:430px;border-radius:50%;border:20px solid #FFF8E8;overflow:hidden;box-shadow:0 18px 44px #000a;background:radial-gradient(#ef9a8c,#a83a36)}
+.lens{transform-origin:50% 50%;width:430px;height:430px;border-radius:50%;border:20px solid #FFF8E8;overflow:hidden;box-shadow:0 18px 44px #000a;background:radial-gradient(#ef9a8c,#a83a36)}
 .tag{background:#0B4A28;color:#fff;font-size:66px;border-radius:18px;padding:12px 36px 0;line-height:1.5}
 </style><body>
 <div class="sc" id="s1"><div class="clip" id="a1" style="inset:0"></div><div class="shade"></div>
  <div class="plate c" id="h1" style="top:226px;font-size:112px;background:#111;color:#FFD84A">جانور کمزور؟</div>
  <div class="plate c" id="h2" style="top:404px;font-size:158px">اندر کیڑے تو نہیں!</div>
- <img class="box" id="b1" style="width:270px;left:655px;top:985px"></div>
+ <img class="box" id="b1" style="width:215px;left:712px;top:1105px"></div>
 <div class="sc" id="s2"><div class="clip" id="a2" style="inset:0"></div><div class="shade"></div>
  <div class="c" id="q1" style="top:215px;font-size:124px;line-height:1.5;color:#fff;text-shadow:0 4px 18px #000c">ہو سکتا ہے</div>
  <div class="plate c" id="q2" style="top:415px;font-size:156px">اندر کیڑے ہوں!</div>
  <svg id="hand" width="200" height="200" style="overflow:visible"><line x1="0" y1="0" x2="170" y2="170" stroke="#0B4A28" stroke-width="58" stroke-linecap="round"/><line x1="0" y1="0" x2="50" y2="50" stroke="#E0A63F" stroke-width="58" /></svg>
  <div class="lens" id="lens"><svg id="worms" viewBox="0 0 400 400" width="100%" height="100%"></svg></div>
- <img class="box" id="b2" style="width:210px;left:74px;top:1100px"></div>
+ <img class="box" id="b2" style="width:215px;left:712px;top:1085px"></div>
 <div class="sc" id="s3"><div class="stage"></div><div class="ring r"></div><div class="ring r"></div><div class="ring r"></div><div class="floor"></div><div class="pod"></div>
  <div class="name c" id="n3" style="top:205px">ایکومیکٹن</div>
  <img class="box" id="b3" style="width:500px;left:290px;top:530px">
@@ -70,10 +70,10 @@ window.seek=async t=>{pend=[];
  for(const k in S)$(k).style.display=t>=S[k][0]&&t<S[k][1]?'block':'none';
  if(t<3.2){setClip('a1',0,t);let p=1+.035*Math.exp(-t*5);$('h1').style.transform='none';$('h2').style.transform=`scale(${p})`;$('b1').style.transform=`scale(${1+.015*t})`;$('b1').style.rotate='-5deg'}
  else if(t<5.42){let u=t-3.2;setClip('a2',3.2,t);pop('q1',t,3.2,.25);pop('q2',t,4.02);
-  let x=330+90*Math.sin(u*1.7),y=770+50*Math.cos(u*2.1),s=.5+.5*back(u/.35);$('lens').style.cssText=`left:${x}px;top:${y}px;transform:scale(${s})`;
+  let x=10+30*Math.sin(u*1.7),y=1065+22*Math.cos(u*2.1),s=.4+.4*back(u/.35);$('lens').style.cssText=`left:${x}px;top:${y}px;transform:scale(${s})`;
   $('hand').style.cssText=`overflow:visible;left:${x+355}px;top:${y+355}px;transform:scale(${s});transform-origin:-140px -140px`;
   for(let j=0;j<4;j++){let d='';for(let i=0;i<=30;i++){let X=60+i*9.3,Y=75+j*82+26*Math.sin(i*.33+t*9+j*2);d+=(i?'L':'M')+X.toFixed(1)+' '+Y.toFixed(1)}$('wm'+j).setAttribute('d',d);$('wh'+j).setAttribute('d',d)}
-  slide('b2',t,3.3,-300);}
+  slide('b2',t,3.3,420);}
  else if(t<9.2){let u=t-5.42;rings('s3',t);pop('n3',t,5.42,.3);let k=back(u/.5);$('b3').style.transform=`translateY(${900*(1-k)+7*Math.sin(u*2)}px) rotate(${3*(1-k)}deg) scale(${1+.012*u})`;pop('p3',t,6.7);pop('i3',t,7.5)}
  else if(t<15.2){setClip('a4',9.2,t);slide('k1',t,9.2,700);slide('k2',t,10.22,700);slide('k3',t,11.55,700);slide('b4',t,9.3,-520);
   [1,2,3].forEach((j)=>{let w=out((t-14.3-j*.09)/.18);document.querySelector('#k'+j+' i').style.width=w*106+'%';});
