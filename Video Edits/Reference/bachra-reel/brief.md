@@ -3,3 +3,10 @@
 - Voice: use only up to "pareshan kyun ho raha hai" (0-9.52 s); leave out the "ja raha hai ... ki taraf" line.
 - bag.mov: colour grade like the reference -> styles/golden-grade.
 - bachra-reel: owner picks a script, generates the voice, then we edit with good motion graphics.
+
+## Decided (2026-12-25)
+- Hook 1, ONE line, bag colours: blue #23409A band, yellow #FFD21F stripes, white Lalezar text, "بنتا نہیں؟" yellow (Export/bachra-reel/hook-preview.jpg). Frame it so the calf's ears are not covered.
+- Product: Power Vimix. Voice comes from the owner. Script:
+  بچھڑا کھاتا ہے، مگر بنتا نہیں؟ / بھائی، خالی چارے سے کام نہیں چلتا۔ / وٹامنز چاہییں، تاکہ جانور طاقتور بنے۔ / منرلز بھی چاہییں۔ /
+  ڈی سی پی چاہیے، تاکہ ہڈیاں مضبوط ہوں۔ / ییسٹ چاہیے، تاکہ ہاضمہ اچھا رہے۔ / اور ٹاکسن بائنڈر چاہیے، تاکہ چارے کے زہریلے اثر سے بچت رہے۔ /
+  یہ سب ایک ہی بیگ میں، پاور وی مکس! / گائے ہو، بچھڑا ہو یا بکرا، سب کے لیے۔ / پانچ کلو کا بیگ۔ / تو بھائی، ہے نا کمال چیز؟ / آپ کی کیا رائے ہے؟
