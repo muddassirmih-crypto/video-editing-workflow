@@ -1,0 +1,27 @@
+<!doctype html><html lang="ur"><meta charset="utf-8"><style>
+@font-face{font-family:Noori;src:url("../../../../fonts/Urdu Fonts/JameelNooriNastaleeq-400.ttf")}
+/* Ivermectin SG look (owner's favourite) in the Power Vimix bag colours: blue, yellow, red */
+*{box-sizing:border-box;margin:0}html,body{background:transparent}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Noori;-webkit-text-stroke:.022em currentColor;direction:rtl}
+#bag{position:absolute;left:62px;width:225px;filter:drop-shadow(0 22px 22px #0008)}
+#cap{position:absolute;left:65px;width:864px;top:1325px;display:flex;justify-content:center}
+#cap>div{background:#fff;color:#1b1b1b;border-radius:24px;border-bottom:12px solid #23409A;padding:40px 40px 0;font-size:100px;line-height:1.5;white-space:nowrap;box-shadow:0 14px 34px #0007}
+#cap .on{color:#23409A}#cap .hot{color:#D3261B}
+</style><body><img id="bag" src="../../../Raw/bachra-reel/bag-cutout.png"><div id="cap"></div><script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),back=x=>{x=cl(x);return 1+2.4*(x-1)**3+1.4*(x-1)**2};
+const CAP=[[3.26,4.06,['بھائی!',3.4,1]],[4.06,5.88,['خالی',4.1],['چارے',4.76],['سے',5.04],['کام',5.16,1],['نہیں',5.4,1],['چلتا',5.52,1]],
+[5.88,7.24,['وٹامنز',5.95,1],['چاہییں',6.9]],[7.24,8.96,['تاکہ',7.28],['جانور',7.64],['طاقتور',8.06,1],['بنے',8.68]],[8.96,10.32,['منرلز',9.05,1],['بھی',9.88],['چاہییں',10.04]],
+[10.32,11.54,['ڈی',10.4,1],['سی',10.8,1],['پی',11,1],['چاہیے',11.22]],[11.54,13.2,['تاکہ',11.56],['ہڈیاں',11.98,1],['مضبوط',12.56,1],['ہوں',12.94]],
+[13.2,14.22,['ییسٹ',13.25,1],['چاہیے',13.86]],[14.22,15.72,['تاکہ',14.24],['ہاضمہ',14.56,1],['اچھا',15.12],['رہے',15.4]],
+[15.72,17.96,['اور',15.8],['ٹاکسن',16.22,1],['بائنڈر',16.9,1],['چاہیے',17.54]],[17.96,18.96,['تاکہ',18],['چارے',18.46],['کے',18.84]],
+[18.96,20.58,['زہریلے',18.98,1],['اثر',19.56,1],['سے',19.82],['بچت',19.98],['رہے',20.28]],[20.58,22.28,['یہ',20.65],['سب',21.1],['ایک',21.4,1],['ہی',21.78,1],['بیگ',21.9,1],['میں',22.08]],
+[22.28,24.12,['پاور',22.35,1],['وی',23,1],['مکس',23.68,1]],[24.12,25.16,['گائے',24.2,1],['ہو',25]],[25.16,26,['بچھڑا',25.18,1],['ہو',25.86]],[26,26.66,['یا',26.02],['بکرا',26.34,1]],
+[26.66,27.64,['سب',26.7,1],['کے',27.26],['لیے',27.34]],[27.64,29.16,['پانچ',27.7,1],['کلو',28.42,1],['کا',28.76],['بیگ',28.84]],
+[29.16,31.12,['تو',29.2],['بھائی،',29.64],['ہے',29.88],['نا',30.32],['کمال',30.54,1],['چیز؟',30.82,1]],[31.12,33,['آپ',31.3],['کی',31.66],['کیا',31.94,1],['رائے',32.18,1],['ہے؟',32.4,1]]];
+window.seek=async t=>{ // returns a key: equal keys = identical frame
+ let b=$('bag'),on=t<20.52||(t>=24.62&&t<27.64),t0=t<18.96?0:t<24?18.96:24.62,k=t0?cl((t-t0)/.4):1,key='';
+ b.style.display=on?'block':'none';if(on){b.style.top=(t<3.26?1090:945)+'px';let g=t>=3.26&&t<3.6?145*(1-back((t-3.26)/.34)):0;let R=(t>=18.96&&t<20.58)||(t>=24.12&&t<26.06);/* cow's face is on the left: bag goes right */b.style.left=(R?725:62)+'px';b.style.transform=`translate(${(R?450:-340)*(1-back(k))}px,${g}px) rotate(${R?5:-5}deg)`;key=b.style.transform+b.style.top+b.style.left}
+ let c=CAP.find(c=>t>=c[0]&&t<c[1]);$('cap').innerHTML='';
+ if(c){let q=cl((t-c[0])/.22),d=document.createElement('div');d.innerHTML=c.slice(2).map(w=>`<span class="${t>=w[1]?(w[2]?'hot':'on'):''}">${w[0]}</span>`).join(' ');d.style.transform=`scale(${.8+.2*back(q)})`;d.style.opacity=cl((t-c[0])/.08+.3);$('cap').append(d);if(d.offsetWidth>864)d.style.fontSize=100*864/d.offsetWidth+'px';key+=d.outerHTML}
+ return key};
+</script></html>

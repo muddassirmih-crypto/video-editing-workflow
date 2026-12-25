@@ -11,3 +11,4 @@
   ڈی سی پی چاہیے، تاکہ ہڈیاں مضبوط ہوں۔ / ییسٹ چاہیے، تاکہ ہاضمہ اچھا رہے۔ / اور ٹاکسن بائنڈر چاہیے، تاکہ چارے کے زہریلے اثر سے بچت رہے۔ /
   یہ سب ایک ہی بیگ میں، پاور وی مکس! / گائے ہو، بچھڑا ہو یا بکرا، سب کے لیے۔ / پانچ کلو کا بیگ۔ / تو بھائی، ہے نا کمال چیز؟ / آپ کی کیا رائے ہے؟
 - 2026-12-25 owner notes: font Jameel Noori Nastaleeq; captions low, never over the bag; POWER VIMIX box (brand-box.png) with the captions; no Khyber Traders bag (use bag-cutout.png); export 1080x1920.
+- Final look the owner asked for: like the Ivermectin SG reel (branch claude/dreamy-johnson-ued1dr): product at the side + white caption plates with spoken words changing colour, a little lower. See Export/bachra-reel/motion/.
