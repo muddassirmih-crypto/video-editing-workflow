@@ -1,0 +1,1 @@
+[0:v]zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:desat=0,zscale=t=bt709,format=gbrp10le,lut3d=golden.cube:interp=tetrahedral,unsharp=5:5:0.35:5:5:0,format=gbrp10le[g];[1:v]format=gbrp10le[m];[g][m]blend=all_mode=multiply:shortest=1,format=gbrp10le,zscale=m=bt709:r=tv,format=yuv420p10le[v]
