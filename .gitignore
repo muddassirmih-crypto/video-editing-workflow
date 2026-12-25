@@ -25,3 +25,4 @@ __pycache__/
 
 # Emoji images are downloaded on demand
 assets/emoji/
+Video Edits/Export/*/motion/clips/
