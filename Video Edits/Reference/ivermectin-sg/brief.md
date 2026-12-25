@@ -9,4 +9,4 @@
 ## Decided
 - Heading A approved. Voice received (22.1 s); the owner REMOVED the parasite line and the 21-day line: follow the audio exactly.
 - Captions + headings in Jameel Noori, colours from the box (red #B1101C, white, green #0A7A34).
-- Build: motion/boxclean.py -> clips.sh -> mix.py -> shoot.js (video, scale 2 = 4K). Preview sent; final 4K after the owner's OK.
+- Build: motion/boxclean.py -> clips.sh -> mix.py -> shoot.js (video, scale 2 = 4K). Owner approved; final 4K delivered (55 MB).
