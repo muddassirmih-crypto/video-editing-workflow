@@ -3,6 +3,12 @@
  "style": "bold-clean",
  "summary": "Power Vimix 33 s: calf eats but doesn't grow -> five ingredients build up as tiles -> real bag -> question.",
  "reference_notes": "Hook band in bag colours, Jameel Noori captions at the bottom, nothing over the bag.",
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "fit": "crop"
+ },
  "shots": [
   {
    "src": "bachray.mov",
@@ -311,11 +317,29 @@
    "animation": "rise"
   },
   {
+   "file": "Video Edits/Raw/bachra-reel/brand-box.png",
+   "start": 3.45,
+   "end": 20.5,
+   "x": 0.46,
+   "y": 0.652,
+   "width": 0.58,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/brand-box.png",
+   "start": 24.2,
+   "end": 27.6,
+   "x": 0.46,
+   "y": 0.652,
+   "width": 0.58,
+   "animation": "pop"
+  },
+  {
    "file": "Video Edits/Raw/bachra-reel/urdu-c00.png",
    "start": 3.26,
    "end": 4.06,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.259,
    "animation": "pop"
   },
@@ -324,7 +348,7 @@
    "start": 4.06,
    "end": 5.88,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.8,
    "animation": "pop"
   },
@@ -333,7 +357,7 @@
    "start": 5.88,
    "end": 7.24,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.509,
    "animation": "pop"
   },
@@ -342,7 +366,7 @@
    "start": 7.24,
    "end": 8.96,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.754,
    "animation": "pop"
   },
@@ -351,7 +375,7 @@
    "start": 8.96,
    "end": 10.32,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.626,
    "animation": "pop"
   },
@@ -360,7 +384,7 @@
    "start": 10.32,
    "end": 11.54,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.583,
    "animation": "pop"
   },
@@ -369,7 +393,7 @@
    "start": 11.54,
    "end": 13.2,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.8,
    "animation": "pop"
   },
@@ -378,7 +402,7 @@
    "start": 13.2,
    "end": 14.22,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.501,
    "animation": "pop"
   },
@@ -387,7 +411,7 @@
    "start": 14.22,
    "end": 15.72,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.723,
    "animation": "pop"
   },
@@ -396,7 +420,7 @@
    "start": 15.72,
    "end": 17.96,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.8,
    "animation": "pop"
   },
@@ -405,7 +429,7 @@
    "start": 17.96,
    "end": 18.96,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.604,
    "animation": "pop"
   },
@@ -414,7 +438,7 @@
    "start": 18.96,
    "end": 20.58,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.8,
    "animation": "pop"
   },
@@ -423,7 +447,7 @@
    "start": 20.58,
    "end": 22.28,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.8,
    "animation": "pop"
   },
@@ -432,7 +456,7 @@
    "start": 22.28,
    "end": 24.12,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.468,
    "animation": "pop"
   },
@@ -441,7 +465,7 @@
    "start": 24.12,
    "end": 25.16,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.354,
    "animation": "pop"
   },
@@ -450,7 +474,7 @@
    "start": 25.16,
    "end": 26.0,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.326,
    "animation": "pop"
   },
@@ -459,7 +483,7 @@
    "start": 26.0,
    "end": 26.66,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.253,
    "animation": "pop"
   },
@@ -468,7 +492,7 @@
    "start": 26.66,
    "end": 27.64,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.515,
    "animation": "pop"
   },
@@ -477,7 +501,7 @@
    "start": 27.64,
    "end": 29.16,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.503,
    "animation": "pop"
   },
@@ -486,7 +510,7 @@
    "start": 29.16,
    "end": 31.12,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.8,
    "animation": "pop"
   },
@@ -495,7 +519,7 @@
    "start": 31.12,
    "end": 33.0,
    "x": 0.46,
-   "y": 0.705,
+   "y": 0.752,
    "width": 0.782,
    "animation": "pop"
   }
@@ -572,6 +596,16 @@
    "volume": 0.3
   },
   {
+   "sound": "pro_pop/bloop",
+   "at": 3.45,
+   "volume": 0.25
+  },
+  {
+   "sound": "pro_pop/bloop",
+   "at": 24.2,
+   "volume": 0.25
+  },
+  {
    "sound": "pro_whoosh_big/swell",
    "at": 20.3,
    "volume": 0.28
@@ -645,13 +679,13 @@
   {
    "start": 29.16,
    "end": 33.0,
-   "blur": 12,
+   "blur": 24,
    "dim": 0.1
   }
  ],
  "quality": {
   "crf": 17,
-  "preset": "medium"
+  "preset": "slow"
  },
  "fade": {
   "out": 0.25
