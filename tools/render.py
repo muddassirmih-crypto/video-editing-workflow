@@ -543,8 +543,10 @@ def build_graph(edit: dict, work: Path, preview: bool) -> tuple[list[str], str, 
         img = overlay_image(edit, ov)
         if img.suffix.lower() == ".gif":  # animated: loop it for the whole video
             inputs += ["-stream_loop", "-1", "-t", f"{total:.3f}", "-i", str(img)]
-        else:
-            inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{total:.3f}", "-i", str(img)]
+        else:  # decode the still only while it is on screen (many overlays x whole video is very slow)
+            f0 = max(0, int(float(ov.get("start", 0)) * fps) - 1) / fps
+            f1 = min(total, float(ov.get("end", total)) + 0.1)
+            inputs += ["-itsoffset", f"{f0:.5f}", "-loop", "1", "-framerate", str(fps), "-t", f"{max(0.1, f1 - f0):.3f}", "-i", str(img)]
         g += overlay_chain(ov, idx, j, cv, W, H)
         cv = f"[ov{j}]"
     capc = edit.get("captions") or {}

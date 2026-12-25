@@ -1,0 +1,659 @@
+{
+ "project": "bachra-reel",
+ "style": "bold-clean",
+ "summary": "Power Vimix 33 s: calf eats but doesn't grow -> five ingredients build up as tiles -> real bag -> question.",
+ "reference_notes": "Hook band in bag colours, Jameel Noori captions at the bottom, nothing over the bag.",
+ "shots": [
+  {
+   "src": "bachray.mov",
+   "in": 9.13,
+   "out": 11.57,
+   "speed": 0.7485,
+   "mute": true,
+   "description": "Hook: calf looks straight at the camera",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "bachray.mov",
+   "in": 0.1,
+   "out": 2.72,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Calves in the grass",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "bachray.mov",
+   "in": 2.93,
+   "out": 6.01,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Calf running: strength",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "bachray.mov",
+   "in": 6.4,
+   "out": 7.76,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Spotted calf close",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "bachray.mov",
+   "in": 11.63,
+   "out": 13.07,
+   "speed": 0.8675,
+   "mute": true,
+   "description": "Standing legs: bones",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "bachray.mov",
+   "in": 13.13,
+   "out": 14.35,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Calf getting up",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "bachray-flip.mp4",
+   "in": 9.15,
+   "out": 11.55,
+   "speed": 0.9524,
+   "mute": true,
+   "description": "Calf face, closer",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "zoom": 1.22,
+   "focus_y": 0.35
+  },
+  {
+   "src": "bachray-flip.mp4",
+   "in": 0.3,
+   "out": 2.54,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Calves, closer crop",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "zoom": 1.25,
+   "focus_y": 0.35
+  },
+  {
+   "src": "animals2.mp4",
+   "in": 0,
+   "out": 2.0,
+   "speed": 0.7634,
+   "mute": true,
+   "description": "Cow in tall green fodder (new clip)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "zoom": 1.35,
+   "focus_x": 0.3,
+   "focus_y": 0.5
+  },
+  {
+   "src": "bag-graded.mp4",
+   "in": 0.3,
+   "out": 2.0,
+   "speed": 1.0,
+   "mute": true,
+   "description": "The bag in full",
+   "motion": {
+    "type": "none",
+    "amount": 0
+   },
+   "zoom": 1.06,
+   "focus_y": 1.0
+  },
+  {
+   "src": "bag-graded.mp4",
+   "in": 2.0,
+   "out": 3.84,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Punch in on POWER VIMIX",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.03
+   },
+   "zoom": 1.2,
+   "focus_x": 0.45,
+   "focus_y": 0.9
+  },
+  {
+   "src": "animals2.mp4",
+   "in": 0.5,
+   "out": 1.54,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Cow close (new clip)",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "zoom": 1.9,
+   "focus_x": 0.45,
+   "focus_y": 0.55
+  },
+  {
+   "src": "bachray-flip.mp4",
+   "in": 6.9,
+   "out": 7.74,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Calf",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "goat.mp4",
+   "in": 0,
+   "out": 1.64,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Goat kid",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   }
+  },
+  {
+   "src": "bag-graded.mp4",
+   "in": 3.84,
+   "out": 5.36,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Bag again: 5 KG",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.03
+   },
+   "zoom": 1.12,
+   "focus_x": 0.4,
+   "focus_y": 1.0
+  },
+  {
+   "src": "bachray-flip.mp4",
+   "in": 13.12,
+   "out": 15.0,
+   "speed": 0.9592,
+   "mute": true,
+   "description": "Resting calf",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   }
+  },
+  {
+   "src": "bachray-flip.mp4",
+   "in": 7.2,
+   "out": 9.06,
+   "speed": 0.9894,
+   "mute": true,
+   "description": "Calf portrait, question to viewers",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   }
+  }
+ ],
+ "captions": false,
+ "overlays": [
+  {
+   "file": "Video Edits/Raw/bachra-reel/shade.png",
+   "start": 0,
+   "end": 20.58,
+   "x": 0.5,
+   "y": 0.5,
+   "width": 1.0,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/shade.png",
+   "start": 24.12,
+   "end": 27.64,
+   "x": 0.5,
+   "y": 0.5,
+   "width": 1.0,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/hook-band.png",
+   "start": 0,
+   "end": 3.26,
+   "x": 0.5,
+   "y": 0.185,
+   "width": 1.0,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/feat-vitamins.png",
+   "start": 5.95,
+   "end": 20.58,
+   "x": 0.79,
+   "y": 0.17,
+   "width": 0.15,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/feat-minerals.png",
+   "start": 9.05,
+   "end": 20.58,
+   "x": 0.625,
+   "y": 0.17,
+   "width": 0.15,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/feat-dcp.png",
+   "start": 10.45,
+   "end": 20.58,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.15,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/feat-yeast.png",
+   "start": 13.3,
+   "end": 20.58,
+   "x": 0.295,
+   "y": 0.17,
+   "width": 0.15,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/feat-binder.png",
+   "start": 16.3,
+   "end": 20.58,
+   "x": 0.13,
+   "y": 0.17,
+   "width": 0.15,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/bag-cutout.png",
+   "start": 29.25,
+   "end": 33.0,
+   "x": 0.48,
+   "y": 0.38,
+   "width": 0.56,
+   "animation": "rise"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c00.png",
+   "start": 3.26,
+   "end": 4.06,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.259,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c01.png",
+   "start": 4.06,
+   "end": 5.88,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.8,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c02.png",
+   "start": 5.88,
+   "end": 7.24,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.509,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c03.png",
+   "start": 7.24,
+   "end": 8.96,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.754,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c04.png",
+   "start": 8.96,
+   "end": 10.32,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.626,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c05.png",
+   "start": 10.32,
+   "end": 11.54,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.583,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c06.png",
+   "start": 11.54,
+   "end": 13.2,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.8,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c07.png",
+   "start": 13.2,
+   "end": 14.22,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.501,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c08.png",
+   "start": 14.22,
+   "end": 15.72,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.723,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c09.png",
+   "start": 15.72,
+   "end": 17.96,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.8,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c10.png",
+   "start": 17.96,
+   "end": 18.96,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.604,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c11.png",
+   "start": 18.96,
+   "end": 20.58,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.8,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c12.png",
+   "start": 20.58,
+   "end": 22.28,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.8,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c13.png",
+   "start": 22.28,
+   "end": 24.12,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.468,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c14.png",
+   "start": 24.12,
+   "end": 25.16,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.354,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c15.png",
+   "start": 25.16,
+   "end": 26.0,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.326,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c16.png",
+   "start": 26.0,
+   "end": 26.66,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.253,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c17.png",
+   "start": 26.66,
+   "end": 27.64,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.515,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c18.png",
+   "start": 27.64,
+   "end": 29.16,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.503,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c19.png",
+   "start": 29.16,
+   "end": 31.12,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.8,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/bachra-reel/urdu-c20.png",
+   "start": 31.12,
+   "end": 33.0,
+   "x": 0.46,
+   "y": 0.705,
+   "width": 0.782,
+   "animation": "pop"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "voice.wav",
+   "at": 0,
+   "volume": 1.0
+  },
+  {
+   "sound": "impact/punch",
+   "at": 0,
+   "volume": 0.28
+  },
+  {
+   "sound": "swish",
+   "at": 3.21,
+   "volume": 0.16
+  },
+  {
+   "sound": "swish",
+   "at": 5.83,
+   "volume": 0.16
+  },
+  {
+   "sound": "swish",
+   "at": 8.91,
+   "volume": 0.16
+  },
+  {
+   "sound": "swish",
+   "at": 10.27,
+   "volume": 0.16
+  },
+  {
+   "sound": "swish",
+   "at": 13.149999999999999,
+   "volume": 0.16
+  },
+  {
+   "sound": "swish",
+   "at": 15.67,
+   "volume": 0.16
+  },
+  {
+   "sound": "swish",
+   "at": 17.91,
+   "volume": 0.16
+  },
+  {
+   "sound": "pro_pop/bloop",
+   "at": 5.95,
+   "volume": 0.3
+  },
+  {
+   "sound": "pro_pop/bloop",
+   "at": 9.05,
+   "volume": 0.3
+  },
+  {
+   "sound": "pro_pop/bloop",
+   "at": 10.45,
+   "volume": 0.3
+  },
+  {
+   "sound": "pro_pop/bloop",
+   "at": 13.3,
+   "volume": 0.3
+  },
+  {
+   "sound": "pro_pop/bloop",
+   "at": 16.3,
+   "volume": 0.3
+  },
+  {
+   "sound": "pro_whoosh_big/swell",
+   "at": 20.3,
+   "volume": 0.28
+  },
+  {
+   "sound": "whoosh_fast/crisp",
+   "at": 22.2,
+   "volume": 0.25
+  },
+  {
+   "sound": "pro_notify/ding_2045",
+   "at": 22.95,
+   "volume": 0.22
+  },
+  {
+   "sound": "swish",
+   "at": 24.07,
+   "volume": 0.18
+  },
+  {
+   "sound": "swish",
+   "at": 25.11,
+   "volume": 0.18
+  },
+  {
+   "sound": "swish",
+   "at": 25.95,
+   "volume": 0.18
+  },
+  {
+   "sound": "whoosh_fast/crisp",
+   "at": 27.6,
+   "volume": 0.2
+  },
+  {
+   "sound": "pro_whoosh_big/swell",
+   "at": 29.1,
+   "volume": 0.25
+  },
+  {
+   "sound": "ding",
+   "at": 30.35,
+   "volume": 0.18
+  }
+ ],
+ "effects": [
+  {
+   "type": "light_leak",
+   "at": 0,
+   "dur": 0.7,
+   "color": "#FFC93C"
+  },
+  {
+   "type": "blur_whip",
+   "at": 20.52,
+   "dur": 0.12
+  }
+ ],
+ "look": {
+  "cinematic": 0,
+  "contrast": 1.03,
+  "saturation": 1.04,
+  "brightness": 0,
+  "warmth": 0.02,
+  "sharpen": 0.5,
+  "vignette": 0,
+  "grain": 0,
+  "denoise": 0
+ },
+ "backdrop": [
+  {
+   "start": 29.16,
+   "end": 33.0,
+   "blur": 12,
+   "dim": 0.1
+  }
+ ],
+ "quality": {
+  "crf": 17,
+  "preset": "medium"
+ },
+ "fade": {
+  "out": 0.25
+ }
+}
