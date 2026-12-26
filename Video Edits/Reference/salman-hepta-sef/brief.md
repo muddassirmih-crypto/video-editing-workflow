@@ -16,4 +16,4 @@ Voice-over: owner generates it from the script below and sends the audio.
 ونڈا ہضم ہوگا تو جانور کے جسم پہ لگے گا۔
 اور جسم پہ لگے گا تو وزن بڑھے گا۔
 لیکن یاد رہے، سپلیمنٹ چیزوں کو بہتر کرتا ہے، کوئی جادو کی چھڑی نہیں۔
-اچھی خوراک کے ساتھ دیں، تب ہی فائدہ نظر آئے گا۔ (optional last line)
+اچھی خوراک کے ساتھ دیں، تب ہی فائدہ نظر آئے گا۔ (not in the final voice-over)

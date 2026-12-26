@@ -1,0 +1,542 @@
+{
+ "project": "salman-hepta-sef",
+ "style": "bold-clean",
+ "title": "Salman Goat Farm x Hepta Sef",
+ "summary": "What are these goats drinking so eagerly? Hepta Sef at Salman Goat Farm: benefits, wanda to weight, honest ending.",
+ "reference_notes": "urdu-hook formula (white on red, frame 1). Benefits heading in Aslam at the top, benefits in Jameel Noori below as spoken. Palette from the label: purple + yellow.",
+ "output": {
+  "width": 2160,
+  "height": 3840,
+  "fps": 30,
+  "fit": "crop"
+ },
+ "shots": [
+  {
+   "src": "can-drenching.mov",
+   "in": 28.9,
+   "out": 30.9,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Hook: black goat with its nose in the can",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 15.0,
+   "out": 16.5,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Drenching gun into the goat's mouth",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "farm-goats.mov",
+   "in": 10.25,
+   "out": 11.55,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Salman Goat Farm sign",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 23.0,
+   "out": 23.9,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Goats jump on the table around the can",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 12.6,
+   "out": 14.1,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Filling the drenching gun from the can",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 16.5,
+   "out": 17.86,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Goats queue up and drink",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 24.6,
+   "out": 26.9,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Benefit 1 liver: goats sniffing the open can",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "farm-goats.mov",
+   "in": 0.0,
+   "out": 1.5,
+   "speed": 0.9259,
+   "mute": true,
+   "description": "Benefit 2 digestion: goats eating wanda",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 10.0,
+   "out": 12.0,
+   "speed": 0.9901,
+   "mute": true,
+   "description": "Benefit 3 good bacteria: product close",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "farm-goats.mov",
+   "in": 8.6,
+   "out": 9.9,
+   "speed": 0.9286,
+   "mute": true,
+   "description": "Benefit 4 build: whole herd at the trough",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 31.9,
+   "out": 33.0,
+   "speed": 0.7857,
+   "mute": true,
+   "description": "Benefit 4 build: kids walking",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 18.0,
+   "out": 19.6,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Straight talk: drenching continues",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "farm-goats.mov",
+   "in": 1.5,
+   "out": 3.9,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Digestion -> wanda digested: goats eating",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "farm-goats.mov",
+   "in": 5.3,
+   "out": 6.3,
+   "speed": 0.7143,
+   "mute": true,
+   "description": "Goats deep in the trough",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 6.0,
+   "out": 7.4,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Goats reaching for the can",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 33.0,
+   "out": 34.2,
+   "speed": 0.8571,
+   "mute": true,
+   "description": "Healthy young goats",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 7.4,
+   "out": 8.8,
+   "speed": 1.0145,
+   "mute": true,
+   "description": "Goats at the can",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 19.5,
+   "out": 20.8,
+   "speed": 0.942,
+   "mute": true,
+   "description": "Goats stretch up for more",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 1.5,
+   "out": 3.8,
+   "speed": 1.0,
+   "mute": true,
+   "description": "Can being opened",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.04
+   }
+  },
+  {
+   "src": "can-drenching.mov",
+   "in": 3.8,
+   "out": 5.0,
+   "speed": 0.5357,
+   "mute": true,
+   "description": "Ending: blurred footage, can and brand name",
+   "motion": {
+    "type": "zoom_out",
+    "amount": 0.04
+   }
+  }
+ ],
+ "captions": false,
+ "overlays": [
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-heading.png",
+   "start": 0,
+   "end": 3.45,
+   "x": 0.46,
+   "y": 0.235,
+   "width": 0.674,
+   "animation": "none"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-fawaid.png",
+   "start": 8.6,
+   "end": 17.25,
+   "x": 0.46,
+   "y": 0.165,
+   "width": 0.74,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-b1.png",
+   "start": 9.3,
+   "end": 10.84,
+   "x": 0.46,
+   "y": 0.262,
+   "width": 0.726,
+   "animation": "slide_up"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-b2.png",
+   "start": 10.86,
+   "end": 12.46,
+   "x": 0.46,
+   "y": 0.262,
+   "width": 0.639,
+   "animation": "slide_up"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-b3.png",
+   "start": 12.48,
+   "end": 14.48,
+   "x": 0.46,
+   "y": 0.262,
+   "width": 0.8,
+   "animation": "slide_up"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-b4.png",
+   "start": 14.5,
+   "end": 17.25,
+   "x": 0.46,
+   "y": 0.262,
+   "width": 0.8,
+   "animation": "slide_up"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s1.png",
+   "start": 3.55,
+   "end": 5.66,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.8,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s2a.png",
+   "start": 5.68,
+   "end": 7.18,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.8,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s2b.png",
+   "start": 7.22,
+   "end": 8.54,
+   "x": 0.33,
+   "y": 0.72,
+   "width": 0.46,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s3.png",
+   "start": 17.4,
+   "end": 18.88,
+   "x": 0.33,
+   "y": 0.72,
+   "width": 0.54,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s4a.png",
+   "start": 18.9,
+   "end": 19.98,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.635,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s4b.png",
+   "start": 20.0,
+   "end": 21.28,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.603,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s5a.png",
+   "start": 21.3,
+   "end": 22.36,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.559,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s5b.png",
+   "start": 22.38,
+   "end": 24.08,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.8,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s6a.png",
+   "start": 24.1,
+   "end": 25.48,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.547,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s6b.png",
+   "start": 25.5,
+   "end": 26.86,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.557,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s7a.png",
+   "start": 26.95,
+   "end": 28.24,
+   "x": 0.33,
+   "y": 0.72,
+   "width": 0.477,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s7b.png",
+   "start": 28.26,
+   "end": 30.54,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.8,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-s8.png",
+   "start": 30.56,
+   "end": 32.8,
+   "x": 0.46,
+   "y": 0.715,
+   "width": 0.8,
+   "animation": "fade"
+  },
+  {
+   "file": "Video Edits/Raw/salman-hepta-sef/urdu-brand.png",
+   "start": 30.6,
+   "end": 32.8,
+   "x": 0.46,
+   "y": 0.17,
+   "width": 0.711,
+   "animation": "pop"
+  },
+  {
+   "file": "Video Edits/Raw/three-products/hepta-sef-cutout.png",
+   "start": 30.6,
+   "end": 32.8,
+   "x": 0.46,
+   "y": 0.45,
+   "width": 0.36,
+   "animation": "rise"
+  }
+ ],
+ "backdrop": [
+  {
+   "start": 30.56,
+   "end": 32.8,
+   "blur": 18,
+   "dim": 0.4
+  }
+ ],
+ "sfx": [
+  {
+   "file": "voiceover.wav",
+   "at": 0,
+   "volume": 1.0
+  },
+  {
+   "sound": "impact",
+   "at": 0,
+   "volume": 0.3
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 3.45,
+   "volume": 0.2
+  },
+  {
+   "sound": "pop",
+   "at": 5.0,
+   "volume": 0.15
+  },
+  {
+   "sound": "whoosh",
+   "at": 8.45,
+   "volume": 0.25
+  },
+  {
+   "sound": "ding",
+   "at": 9.3,
+   "volume": 0.22
+  },
+  {
+   "sound": "pop",
+   "at": 10.86,
+   "volume": 0.25
+  },
+  {
+   "sound": "pop",
+   "at": 12.48,
+   "volume": 0.25
+  },
+  {
+   "sound": "pop",
+   "at": 14.5,
+   "volume": 0.25
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 17.25,
+   "volume": 0.18
+  },
+  {
+   "sound": "ching",
+   "at": 25.7,
+   "volume": 0.22
+  },
+  {
+   "sound": "whoosh",
+   "at": 26.8,
+   "volume": 0.18
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 30.45,
+   "volume": 0.25
+  },
+  {
+   "sound": "ding",
+   "at": 30.8,
+   "volume": 0.18
+  }
+ ],
+ "sfx_bank": "pro",
+ "look": {
+  "cinematic": 0.6,
+  "contrast": 1.05,
+  "saturation": 1.15,
+  "warmth": 0.03,
+  "denoise": 0.6,
+  "sharpen": 0.6,
+  "vignette": 0.4,
+  "grain": 2,
+  "brightness": 0.02
+ },
+ "fade": {
+  "out": 0.3
+ }
+}
