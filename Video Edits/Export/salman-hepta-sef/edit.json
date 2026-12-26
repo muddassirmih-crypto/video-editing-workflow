@@ -13,9 +13,9 @@
  "shots": [
   {
    "src": "can-drenching.mov",
-   "in": 28.9,
+   "in": 29.3,
    "out": 30.9,
-   "speed": 1.0,
+   "speed": 0.8,
    "mute": true,
    "description": "Hook: black goat with its nose in the can",
    "motion": {
