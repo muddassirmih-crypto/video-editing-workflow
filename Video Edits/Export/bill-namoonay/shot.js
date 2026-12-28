@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const [,,S,D]=process.argv;const b=await chromium.launch();const p=await b.newPage({viewport:{width:540,height:400},deviceScaleFactor:2});
+for(const k of [1,2,3]){await p.goto(`file://${S}/b${k}.html`);await p.evaluate(()=>document.fonts.ready);console.log(k,await p.evaluate(()=>[document.documentElement.scrollWidth,document.body.offsetHeight]));await p.locator('body').screenshot({path:`${D}/bill-namoona-${k}.png`})}await b.close()})()
