@@ -1,0 +1,36 @@
+// Local check with a stand-in for the page's database: node billing-app/test.js <out dir>
+const {chromium,devices}=require('playwright'),fs=require('fs'),path=require('path');
+const mock=()=>{const M={'products/a':{name:'Heavy Gold',size:'20 kg bag',rate:5000},'products/b':{name:'Buttery Milk',size:'20 kg bag',rate:10000},'products/c':{name:'Hepta Sef',size:'5 litre can',rate:0}},L=[];window.__M=M;let n=0;
+const snap=(p)=>({id:p.split('/').pop(),exists:p in M,data:()=>M[p],metadata:{fromCache:false}});
+const ping=()=>L.forEach(f=>f());
+const doc=p=>({id:p.split('/').pop(),path:p,get:async()=>snap(p),set:async d=>{M[p]=JSON.parse(JSON.stringify(d));ping()},update:async d=>{Object.assign(M[p],d);ping()},delete:async()=>{delete M[p];ping()},acquire:async()=>({acquired:true})});
+const col=c=>{const q={doc:i=>doc(c+'/'+(i||'id'+(++n))),orderBy:()=>q,limit:()=>q,onSnapshot:f=>{const g=()=>{let d=Object.keys(M).filter(k=>k.startsWith(c+'/')).map(snap);if(c==='bills')d.sort((a,b)=>b.data().at-a.data().at);f({docs:d,metadata:{fromCache:false}})};L.push(g);setTimeout(g,50)}};return q};
+window.claude={use:async k=>k==='db'?{doc,collection:col}:k==='downloads'?{save:async o=>{window.__saved=o.filename+' '+o.data.size}}:null}};
+(async()=>{const out=process.argv[2],b=await chromium.launch(),cx=await b.newContext({...devices['iPhone 13']}),p=await cx.newPage(),er=[];p.on('pageerror',e=>er.push(e.message));
+await p.addInitScript(mock);await p.goto('file://'+path.join(__dirname,'index.html'));await p.waitForTimeout(900);
+const ok=(n,c)=>console.log(c?'ok  ':'FAIL',n);
+const bill=async(name,area,phone,items,del)=>{await p.fill('#d-name',name);await p.fill('#d-phone',phone);await p.fill('#d-area',area);for(const i of items){await p.click('[data-a=pick]');await p.click(`#dlg [data-v=${i}]`)}await p.fill('#d-delivery',del)};
+await bill('Ali bhai','Liaquatabad, Karachi','0300 5550123',['a','a','b','c'],'500');await p.click('#save');await p.waitForTimeout(100);
+ok('blocks missing rate',await p.evaluate(()=>!Object.keys(__M).some(k=>k.startsWith('bills/'))));
+await p.fill('#r-2','2000');await p.screenshot({path:out+'/s1.png',fullPage:false});
+ok('total',(await p.textContent('#total'))==='Rs 22,500');
+await p.click('#save');await p.waitForSelector('#send:not([disabled])');await p.waitForTimeout(400);await p.screenshot({path:out+'/s2.png'});
+fs.writeFileSync(out+'/inv1.png',Buffer.from((await p.getAttribute('#shot','src')).split(',')[1],'base64'));
+await p.click('#send');ok('share '+await p.evaluate(()=>window.__saved),await p.evaluate(()=>!!window.__saved));
+await p.click('[data-a=edit]');await p.fill('#d-delivery','');await p.click('#save');await p.waitForSelector('#send:not([disabled])');
+ok('edit keeps number',await p.evaluate(()=>{const x=Object.keys(__M).filter(k=>k.startsWith('bills/'));return x.length===1&&__M[x[0]].no===1&&__M[x[0]].total===22000}));
+await p.click('[data-a=close]');
+await p.click('nav [data-v=rates]');await p.fill('#p-a','6500');await p.press('#p-a','Tab');await p.waitForTimeout(400);ok('rate saved',await p.evaluate(()=>__M['products/a'].rate===6500));await p.screenshot({path:out+'/s3.png'});
+ok('old bill unchanged',await p.evaluate(()=>__M[Object.keys(__M).find(k=>k.startsWith('bills/'))].total===22000));
+await p.click('nav [data-v=stores]');await p.click('[data-id=vet-care]');await p.fill('#s-phone','0300 5550199');await p.fill('#s-next','101');await p.click('[data-a=put]');await p.waitForTimeout(200);await p.screenshot({path:out+'/s5.png'});
+await p.click('nav [data-v=bill]');await p.click('[data-a=store][data-v=vet-care]');await p.fill('#d-name','ali');await p.waitForTimeout(100);await p.click('[data-a=cust]');ok('customer fill',(await p.inputValue('#d-area')).startsWith('Liaq'));
+await p.fill('#d-name','<b>Haji Muhammad Abdul Rehman Qureshi sahab');await p.fill('#d-area','Gulistan-e-Johar Block 15 near Perfume Chowk, Karachi');await p.click('[data-a=pick]');await p.click('#dlg [data-v=a]');await p.click('#save');await p.waitForSelector('#send:not([disabled])');await p.waitForTimeout(300);
+fs.writeFileSync(out+'/inv2.png',Buffer.from((await p.getAttribute('#shot','src')).split(',')[1],'base64'));
+ok('number 101',await p.evaluate(()=>Object.values(__M).some(b=>b.no===101&&b.store==='vet-care'&&b.total===6500)));
+ok('2 customers',await p.evaluate(()=>Object.keys(__M).filter(k=>k.startsWith('customers/')).length===2));
+await p.click('[data-a=close]');await p.click('nav [data-v=old]');await p.fill('#q','ali');await p.waitForTimeout(100);ok('search',await p.locator('#view [data-a=open]').count()===1&&(await p.inputValue('#q'))==='ali');await p.fill('#q','');await p.screenshot({path:out+'/s4.png'});
+await p.click('#view [data-a=open]');await p.click('[data-a=del]');await p.click('[data-a=del]');await p.waitForTimeout(200);ok('delete',await p.evaluate(()=>Object.keys(__M).filter(k=>k.startsWith('bills/')).length===1));
+await p.click('nav [data-v=people]');await p.waitForTimeout(100);await p.screenshot({path:out+'/s6.png'});
+ok('no side scroll',await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&main.scrollWidth<=main.clientWidth));
+await p.evaluate(()=>document.documentElement.dataset.theme='dark');await p.click('nav [data-v=bill]');await p.screenshot({path:out+'/s7.png'});
+console.log('errors',er);await b.close()})()
