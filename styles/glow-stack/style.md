@@ -7,3 +7,7 @@ From an Instagram creator reel (https://www.instagram.com/reel/Df41vnyvl0t/): ta
 - Chest height (y ~0.6), 3–6 words per caption, Roman Urdu. Mark the first hero word with *word* in
   captions.txt (else the last 2 words are the hero row). Accent can take the product colour.
 Preview: preview.jpg. Use `"style": "glow-stack"`.
+
+**Urdu version (owner 2026-12-30: "captions Urdu mein aane chahiye"):** `"template": "glow-stack-urdu"`: same two tiers, right to
+left, Jameel Noori Nastaleeq, words in captions.json in Urdu script. Use this for the owner's TikTok videos instead of Roman.
+Example: Video Edits/Export/haris-bhai (build.py).

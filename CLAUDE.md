@@ -51,6 +51,8 @@ edited video inside rounded window(s) with label pills (from his IG reference).
 
 **NEXT VIDEO CAPTIONS (owner 2026-11-19):** use `"style": "glow-stack"` (small white caps line + big glowing
 yellow Bebas hero words, words clearing from blur), styles/glow-stack/style.md.
+**CAPTION LANGUAGE (owner 2026-12-30, replaces the Roman Urdu default below):** captions in URDU SCRIPT, Noori Nastaleeq:
+`"template": "glow-stack-urdu"`.
 
 **"PLAIN VIDEO" (owner 2026-11-18):** when the owner says plain video, make it captions-only in the
 `"style": "plain-captions"` (styles/plain-captions/style.md: white caps + red script word typing in,

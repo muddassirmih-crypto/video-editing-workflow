@@ -23,10 +23,11 @@ from pathlib import Path
 from common import FONTS, REPO, die, load_json, need, resolve, run
 
 HERE = Path(__file__).resolve().parent / "htmlcaps"
-TEMPLATES = ["box-pop", "editorial", "minimal", "outline-3d", "press", "glass", "swiss", "explainer", "script-mix", "pill", "clean", "glow-stack"]
+TEMPLATES = ["box-pop", "editorial", "minimal", "outline-3d", "press", "glass", "swiss", "explainer", "script-mix", "pill", "clean", "glow-stack", "glow-stack-urdu"]
 STACKED = {"editorial", "press"}  # templates that put the big word on its own row
 ENTRANCE = [0.0, 0.62, 1.12, 1.0]  # eased progress per frame (overshoot, settle)
-ENTRANCE_BY_TPL = {"script-mix": [i / 9 for i in range(10)], "glow-stack": [i / 6 for i in range(7)]}  # letters type in over ~0.3 s
+ENTRANCE_BY_TPL = {"script-mix": [i / 9 for i in range(10)], "glow-stack": [i / 6 for i in range(7)],
+                   "glow-stack-urdu": [i / 6 for i in range(7)]}  # letters type in over ~0.3 s
 FONT_FILES = [  # (css family, file stem, weight, style)
     ("Montserrat Black", "Montserrat-900", 400, "normal"),
     ("Poppins SemiBold", "Poppins-600", 400, "normal"),
@@ -41,6 +42,7 @@ FONT_FILES = [  # (css family, file stem, weight, style)
     ("Yellowtail", "Yellowtail-400", 400, "normal"),
     ("Poppins", "Poppins-700", 700, "normal"),
     ("Poppins", "Poppins-800", 800, "normal"),
+    ("Jameel Noori Nastaleeq", "JameelNooriNastaleeq-400", 400, "normal"),
 ]
 
 
@@ -94,7 +96,7 @@ def build(edit: dict, cap: dict, lines: list, plan: list, out_dir: Path, fps: in
     tpl = st.get("template", "editorial")
     if tpl not in TEMPLATES:
         die(f"caption template must be one of {TEMPLATES}")
-    layout = st.get("layout", "column" if tpl == "swiss" else "tier" if tpl == "glow-stack" else "stack" if tpl in STACKED else "flow")
+    layout = st.get("layout", "column" if tpl == "swiss" else "tier" if tpl.startswith("glow-stack") else "stack" if tpl in STACKED else "flow")
     accent = st.get("accent", st.get("highlight_color", "#FFD400"))
     lower = st.get("lowercase", tpl in ("editorial", "minimal", "glass", "swiss"))
     upper_kw = {k.lower() for k in (cap.get("keywords") or {})}

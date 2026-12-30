@@ -114,3 +114,15 @@
 .t-glow-stack .w.future { visibility: visible; opacity: .28; filter: blur(5px); }
 .t-glow-stack .w.active { transform: none; opacity: clamp(.28, var(--p, 1), 1); filter: blur(calc((1 - min(var(--p, 1), 1)) * 6px)); }
 .t-glow-stack .w.hero.active { filter: blur(calc((1 - min(var(--p, 1), 1)) * 6px)) drop-shadow(0 0 3px rgba(0,0,0,.95)) drop-shadow(0 3px 9px rgba(0,0,0,.8)); }
+
+/* GLOW STACK URDU: same two tiers, right to left, Jameel Noori Nastaleeq (owner: the only Urdu font) */
+.t-glow-stack-urdu { direction: rtl; font-family: "Jameel Noori Nastaleeq", serif; font-size: 78px; line-height: 1.45; letter-spacing: 0; word-spacing: .16em;
+  color: #fff; text-shadow: 0 0 6px rgba(0,0,0,.85), 0 3px 12px rgba(0,0,0,.75); }
+.t-glow-stack-urdu .row { column-gap: .24em; flex-wrap: nowrap; }
+.t-glow-stack-urdu .row + .row { margin-top: -.12em; }
+.t-glow-stack-urdu .w.hero { font-size: 1.75em; line-height: 1.45; color: var(--accent);
+  text-shadow: 0 0 20px color-mix(in srgb, var(--accent) 55%, transparent);
+  filter: drop-shadow(0 0 2px #000) drop-shadow(0 0 4px rgba(0,0,0,.9)) drop-shadow(0 3px 9px rgba(0,0,0,.8)); }
+.t-glow-stack-urdu .w.future, .t-glow-stack-urdu .w.hero.future { visibility: visible; opacity: .28; filter: blur(5px); }
+.t-glow-stack-urdu .w.active { transform: none; opacity: clamp(.28, var(--p, 1), 1); filter: blur(calc((1 - min(var(--p, 1), 1)) * 6px)); }
+.t-glow-stack-urdu .w.hero.active { filter: blur(calc((1 - min(var(--p, 1), 1)) * 6px)) drop-shadow(0 0 2px #000) drop-shadow(0 0 4px rgba(0,0,0,.9)) drop-shadow(0 3px 9px rgba(0,0,0,.8)); }

@@ -3,7 +3,7 @@
  "style": "glow-stack",
  "title": "Abuzar bhai ka dil dekho",
  "summary": "Abuzar bhai bade dil se janwar paalte hain: Buttery Milk (wazan), Heavy Gold (haddiyan), Mega-Tox Plus (chaare ke zehreele asraat).",
- "reference_notes": "urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in frame. Rebuild captions/edit with build.py.",
+ "reference_notes": "urdu-hook heading (white on red) + glow-stack-urdu captions (Noori) + animals in frame. Rebuild captions/edit with build.py.",
  "shots": [
   {
    "src": "Pinterest-1143562530425205307.mp4",
@@ -188,7 +188,8 @@
  ],
  "captions": {
   "style": {
-   "y": 0.705
+   "template": "glow-stack-urdu",
+   "y": 0.69
   }
  },
  "overlays": [

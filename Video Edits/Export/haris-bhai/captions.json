@@ -3,199 +3,199 @@
  "lines": [
   {
    "start": 0.0,
-   "end": 2.06,
-   "text": "janwar par itna kharcha?",
+   "end": 2.08,
+   "text": "جانور پر اتنا خرچہ؟",
    "words": [
     {
      "start": 0.0,
      "end": 0.7,
-     "text": "janwar"
+     "text": "جانور"
     },
     {
      "start": 0.7,
      "end": 1.02,
-     "text": "par"
+     "text": "پر"
     },
     {
      "start": 1.02,
      "end": 1.48,
-     "text": "itna"
+     "text": "اتنا"
     },
     {
      "start": 1.48,
      "end": 2.06,
-     "text": "kharcha?",
+     "text": "خرچہ؟",
      "big": true
     }
    ]
   },
   {
    "start": 2.08,
-   "end": 4.03,
-   "text": "Abuzar bhai ka dil dekho!",
+   "end": 3.97,
+   "text": "ابوذر بھائی کا دل دیکھو!",
    "words": [
     {
      "start": 2.08,
      "end": 2.68,
-     "text": "Abuzar"
+     "text": "ابوذر"
     },
     {
      "start": 2.68,
      "end": 3.0,
-     "text": "bhai"
+     "text": "بھائی"
     },
     {
      "start": 3.0,
      "end": 3.08,
-     "text": "ka"
+     "text": "کا"
     },
     {
      "start": 3.08,
      "end": 3.3,
-     "text": "dil",
+     "text": "دل",
      "big": true
     },
     {
      "start": 3.3,
      "end": 3.8,
-     "text": "dekho!"
+     "text": "دیکھو!"
     }
    ]
   },
   {
-   "start": 4.03,
+   "start": 3.97,
    "end": 4.91,
-   "text": "teen cheezein",
+   "text": "تین چیزیں",
    "words": [
     {
-     "start": 4.03,
+     "start": 3.97,
      "end": 4.45,
-     "text": "teen"
+     "text": "تین"
     },
     {
      "start": 4.45,
      "end": 4.91,
-     "text": "cheezein",
+     "text": "چیزیں",
      "big": true
     }
    ]
   },
   {
    "start": 4.91,
-   "end": 6.35,
-   "text": "teeno top level ki",
+   "end": 6.29,
+   "text": "تینوں ٹاپ لیول کی",
    "words": [
     {
      "start": 4.91,
      "end": 5.51,
-     "text": "teeno"
+     "text": "تینوں"
     },
     {
      "start": 5.51,
      "end": 5.79,
-     "text": "top",
+     "text": "ٹاپ",
      "big": true
     },
     {
      "start": 5.79,
      "end": 5.99,
-     "text": "level"
+     "text": "لیول"
     },
     {
      "start": 5.99,
-     "end": 6.35,
-     "text": "ki"
+     "end": 6.29,
+     "text": "کی"
     }
    ]
   },
   {
-   "start": 6.35,
-   "end": 7.81,
-   "text": "pehli Buttery Milk",
+   "start": 6.29,
+   "end": 7.79,
+   "text": "پہلی بٹری مِلک",
    "words": [
     {
-     "start": 6.35,
+     "start": 6.29,
      "end": 6.95,
-     "text": "pehli"
+     "text": "پہلی"
     },
     {
      "start": 6.95,
      "end": 7.41,
-     "text": "Buttery",
+     "text": "بٹری",
      "big": true
     },
     {
      "start": 7.41,
-     "end": 7.81,
-     "text": "Milk"
+     "end": 7.79,
+     "text": "مِلک"
     }
    ]
   },
   {
-   "start": 7.81,
-   "end": 8.97,
-   "text": "wazan barhane ke liye",
+   "start": 7.79,
+   "end": 8.81,
+   "text": "وزن بڑھانے کے لیے",
    "words": [
     {
-     "start": 7.81,
+     "start": 7.79,
      "end": 8.09,
-     "text": "wazan",
+     "text": "وزن",
      "big": true
     },
     {
      "start": 8.09,
      "end": 8.45,
-     "text": "barhane"
+     "text": "بڑھانے"
     },
     {
      "start": 8.45,
      "end": 8.57,
-     "text": "ke"
+     "text": "کے"
     },
     {
      "start": 8.57,
-     "end": 8.97,
-     "text": "liye"
+     "end": 8.81,
+     "text": "لیے"
     }
    ]
   },
   {
-   "start": 8.97,
-   "end": 10.55,
-   "text": "doosri Heavy Gold",
+   "start": 8.81,
+   "end": 10.43,
+   "text": "دوسری ہیوی گولڈ",
    "words": [
     {
-     "start": 8.97,
+     "start": 8.81,
      "end": 9.63,
-     "text": "doosri"
+     "text": "دوسری"
     },
     {
      "start": 9.63,
      "end": 10.09,
-     "text": "Heavy",
+     "text": "ہیوی",
      "big": true
     },
     {
      "start": 10.09,
-     "end": 10.55,
-     "text": "Gold"
+     "end": 10.43,
+     "text": "گولڈ"
     }
    ]
   },
   {
-   "start": 10.55,
+   "start": 10.43,
    "end": 11.55,
-   "text": "haddiyan mazboot",
+   "text": "ہڈیاں مضبوط",
    "words": [
     {
-     "start": 10.55,
+     "start": 10.43,
      "end": 11.01,
-     "text": "haddiyan"
+     "text": "ہڈیاں"
     },
     {
      "start": 11.01,
      "end": 11.55,
-     "text": "mazboot",
+     "text": "مضبوط",
      "big": true
     }
    ]
@@ -203,345 +203,345 @@
   {
    "start": 11.55,
    "end": 12.79,
-   "text": "janwar jaandar",
+   "text": "جانور جاندار",
    "words": [
     {
      "start": 11.55,
      "end": 12.11,
-     "text": "janwar"
+     "text": "جانور"
     },
     {
      "start": 12.11,
      "end": 12.79,
-     "text": "jaandar",
+     "text": "جاندار",
      "big": true
     }
    ]
   },
   {
    "start": 12.79,
-   "end": 14.69,
-   "text": "teesri Mega-Tox Plus",
+   "end": 14.67,
+   "text": "تیسری میگا ٹاکس پلس",
    "words": [
     {
      "start": 12.79,
      "end": 13.53,
-     "text": "teesri"
+     "text": "تیسری"
     },
     {
      "start": 13.53,
      "end": 14.37,
-     "text": "Mega-Tox",
+     "text": "میگا ٹاکس",
      "big": true
     },
     {
      "start": 14.37,
-     "end": 14.69,
-     "text": "Plus"
+     "end": 14.67,
+     "text": "پلس"
     }
    ]
   },
   {
-   "start": 14.69,
+   "start": 14.67,
    "end": 15.97,
-   "text": "chaare mein jo zehreele asraat",
+   "text": "چارے میں جو زہریلے اثرات",
    "words": [
     {
-     "start": 14.69,
+     "start": 14.67,
      "end": 15.05,
-     "text": "chaare"
+     "text": "چارے"
     },
     {
      "start": 15.05,
      "end": 15.13,
-     "text": "mein"
+     "text": "میں"
     },
     {
      "start": 15.13,
      "end": 15.27,
-     "text": "jo"
+     "text": "جو"
     },
     {
      "start": 15.27,
      "end": 15.65,
-     "text": "zehreele",
+     "text": "زہریلے",
      "big": true
     },
     {
      "start": 15.65,
      "end": 15.97,
-     "text": "asraat"
+     "text": "اثرات"
     }
    ]
   },
   {
    "start": 15.97,
-   "end": 17.57,
-   "text": "hote hain na un ko kam karta hai",
+   "end": 17.51,
+   "text": "ہوتے ہیں نا اُن کو کم کرتا ہے",
    "words": [
     {
      "start": 15.97,
      "end": 16.21,
-     "text": "hote"
+     "text": "ہوتے"
     },
     {
      "start": 16.21,
      "end": 16.45,
-     "text": "hain na"
+     "text": "ہیں نا"
     },
     {
      "start": 16.51,
      "end": 16.69,
-     "text": "un"
+     "text": "اُن"
     },
     {
      "start": 16.69,
      "end": 16.83,
-     "text": "ko"
+     "text": "کو"
     },
     {
      "start": 16.83,
      "end": 17.05,
-     "text": "kam",
+     "text": "کم",
      "big": true
     },
     {
      "start": 17.05,
      "end": 17.31,
-     "text": "karta"
+     "text": "کرتا"
     },
     {
      "start": 17.31,
-     "end": 17.57,
-     "text": "hai"
+     "end": 17.51,
+     "text": "ہے"
     }
    ]
   },
   {
-   "start": 17.57,
-   "end": 19.51,
-   "text": "ab teeno mil ke chalengi na bhai",
+   "start": 17.51,
+   "end": 19.47,
+   "text": "اب تینوں مل کے چلیں گی نا بھائی",
    "words": [
     {
-     "start": 17.57,
+     "start": 17.51,
      "end": 17.81,
-     "text": "ab"
+     "text": "اب"
     },
     {
      "start": 17.81,
      "end": 18.29,
-     "text": "teeno"
+     "text": "تینوں"
     },
     {
      "start": 18.29,
      "end": 18.69,
-     "text": "mil ke"
+     "text": "مل کے"
     },
     {
      "start": 18.69,
      "end": 19.09,
-     "text": "chalengi",
+     "text": "چلیں گی",
      "big": true
     },
     {
      "start": 19.09,
      "end": 19.21,
-     "text": "na"
+     "text": "نا"
     },
     {
      "start": 19.21,
-     "end": 19.51,
-     "text": "bhai"
+     "end": 19.47,
+     "text": "بھائی"
     }
    ]
   },
   {
-   "start": 19.51,
-   "end": 21.49,
-   "text": "to janwar tezi se parwan charhega",
+   "start": 19.47,
+   "end": 21.47,
+   "text": "تو جانور تیزی سے پروان چڑھے گا",
    "words": [
     {
-     "start": 19.51,
+     "start": 19.47,
      "end": 19.65,
-     "text": "to"
+     "text": "تو"
     },
     {
      "start": 19.65,
      "end": 20.11,
-     "text": "janwar"
+     "text": "جانور"
     },
     {
      "start": 20.11,
      "end": 20.57,
-     "text": "tezi"
+     "text": "تیزی"
     },
     {
      "start": 20.57,
      "end": 20.67,
-     "text": "se"
+     "text": "سے"
     },
     {
      "start": 20.67,
      "end": 20.99,
-     "text": "parwan",
+     "text": "پروان",
      "big": true
     },
     {
      "start": 20.99,
-     "end": 21.49,
-     "text": "charhega"
+     "end": 21.47,
+     "text": "چڑھے گا"
     }
    ]
   },
   {
-   "start": 21.49,
+   "start": 21.47,
    "end": 22.39,
-   "text": "wazan bhi",
+   "text": "وزن بھی",
    "words": [
     {
-     "start": 21.49,
+     "start": 21.47,
      "end": 21.93,
-     "text": "wazan",
+     "text": "وزن",
      "big": true
     },
     {
      "start": 21.93,
      "end": 22.39,
-     "text": "bhi"
+     "text": "بھی"
     }
    ]
   },
   {
    "start": 22.39,
-   "end": 23.33,
-   "text": "golai bhi",
+   "end": 23.29,
+   "text": "گولائی بھی",
    "words": [
     {
      "start": 22.39,
      "end": 22.93,
-     "text": "golai",
+     "text": "گولائی",
      "big": true
     },
     {
      "start": 22.93,
-     "end": 23.33,
-     "text": "bhi"
+     "end": 23.29,
+     "text": "بھی"
     }
    ]
   },
   {
-   "start": 23.33,
-   "end": 24.73,
-   "text": "aur chamak alag",
+   "start": 23.29,
+   "end": 24.69,
+   "text": "اور چمک الگ",
    "words": [
     {
-     "start": 23.33,
+     "start": 23.29,
      "end": 23.63,
-     "text": "aur"
+     "text": "اور"
     },
     {
      "start": 23.63,
      "end": 24.15,
-     "text": "chamak",
+     "text": "چمک",
      "big": true
     },
     {
      "start": 24.15,
-     "end": 24.73,
-     "text": "alag"
+     "end": 24.69,
+     "text": "الگ"
     }
    ]
   },
   {
-   "start": 24.745,
-   "end": 27.155,
-   "text": "bade dil se paalte hain Abuzar bhai",
+   "start": 24.69,
+   "end": 26.995,
+   "text": "بڑے دل سے پالتے ہیں ابوذر بھائی",
    "words": [
     {
-     "start": 24.745,
+     "start": 24.69,
      "end": 25.145,
-     "text": "bade"
+     "text": "بڑے"
     },
     {
      "start": 25.145,
      "end": 25.245,
-     "text": "dil"
+     "text": "دل"
     },
     {
      "start": 25.245,
      "end": 25.405,
-     "text": "se"
+     "text": "سے"
     },
     {
      "start": 25.405,
      "end": 25.995,
-     "text": "paalte hain"
+     "text": "پالتے ہیں"
     },
     {
      "start": 26.065,
      "end": 26.505,
-     "text": "Abuzar",
+     "text": "ابوذر",
      "big": true
     },
     {
      "start": 26.505,
      "end": 26.825,
-     "text": "bhai"
+     "text": "بھائی"
     }
    ]
   },
   {
-   "start": 27.155,
+   "start": 26.995,
    "end": 28.075,
-   "text": "aap ki kya raaye hai?",
+   "text": "آپ کی کیا رائے ہے؟",
    "words": [
     {
-     "start": 27.155,
+     "start": 26.995,
      "end": 27.355,
-     "text": "aap"
+     "text": "آپ"
     },
     {
      "start": 27.355,
      "end": 27.515,
-     "text": "ki"
+     "text": "کی"
     },
     {
      "start": 27.515,
      "end": 27.675,
-     "text": "kya",
+     "text": "کیا",
      "big": true
     },
     {
      "start": 27.675,
      "end": 27.855,
-     "text": "raaye"
+     "text": "رائے"
     },
     {
      "start": 27.855,
      "end": 28.075,
-     "text": "hai?"
+     "text": "ہے؟"
     }
    ]
   },
   {
    "start": 28.075,
    "end": 29.115,
-   "text": "comment mein batao",
+   "text": "کمنٹ میں بتاؤ",
    "words": [
     {
      "start": 28.075,
      "end": 28.355,
-     "text": "comment"
+     "text": "کمنٹ"
     },
     {
      "start": 28.355,
      "end": 28.435,
-     "text": "mein"
+     "text": "میں"
     },
     {
      "start": 28.435,
      "end": 28.715,
-     "text": "batao",
+     "text": "بتاؤ",
      "big": true
     }
    ]

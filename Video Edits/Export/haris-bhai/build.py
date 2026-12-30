@@ -65,6 +65,15 @@ def put(first,t0,times):   # exact word times inside the generated lines
 put("Abuzar",T(2.08),[(0,.6),(.6,.92),(.92,1.0),(1.0,1.22),(1.22,1.72)])
 put("bade",T(24.735),[(0,.4),(.4,.5),(.5,.66),(.66,1.25),(1.32,1.76),(1.76,2.08)])
 for a,b in zip(L,L[1:]): a["end"]=min(a["end"],b["start"]) if a["end"]>b["start"] else a["end"]
+# Urdu captions (owner: captions in Urdu, Noori font). Same word count per line; "_" joins one spoken unit.
+UR="""جانور پر اتنا خرچہ؟|ابوذر بھائی کا دل دیکھو!|تین چیزیں|تینوں ٹاپ لیول کی|پہلی بٹری مِلک|وزن بڑھانے کے لیے|دوسری ہیوی گولڈ
+ہڈیاں مضبوط|جانور جاندار|تیسری میگا_ٹاکس پلس|چارے میں جو زہریلے اثرات|ہوتے ہیں_نا اُن کو کم کرتا ہے|اب تینوں مل_کے چلیں_گی نا بھائی
+تو جانور تیزی سے پروان چڑھے_گا|وزن بھی|گولائی بھی|اور چمک الگ|بڑے دل سے پالتے_ہیں ابوذر بھائی|آپ کی کیا رائے ہے؟|کمنٹ میں بتاؤ""".replace("\n","|").split("|")
+assert len(UR)==len(L),(len(UR),len(L))
+for l,u in zip(L,UR):
+    u=u.split(); assert len(u)==len(l["words"]),(l["text"],u)
+    for x,t in zip(l["words"],u): x["text"]=t.replace("_"," ")
+    l["text"]=" ".join(x["text"] for x in l["words"])
 json.dump({"note":"Edit freely; seconds on the final video.","lines":L},open(E+"captions.json","w"),ensure_ascii=False,indent=1)
 P1="Pinterest-1143562530425205307.mp4";P2="Pinterest-1143562530425205269.mp4";HG="IMG_0492.mp4";BM="IMG_0495.mov"
 S=[(0,2.08,P1,.1,"Hook: tagre safed bail saamne + laal Urdu heading",.08,1),
@@ -83,6 +92,12 @@ S=[(0,2.08,P1,.1,"Hook: tagre safed bail saamne + laal Urdu heading",.08,1),
 (24.68,26.48,P1,5.3,"Khurli par maal, 'bade dil se paalte hain'",.05,1),
 (26.48,28.9,P2,8.5,"End card: teeno products + aap ki kya raaye hai?",.04,1)]
 S=[(T(a),T(b),*r) for a,b,*r in S]
+for c in [x[0] for x in S[1:]]:   # caption changes exactly on the picture cut when they are close
+    for a,b in zip(L,L[1:]):
+        if abs(b["start"]-c)<.2:
+            a["end"]=c; b["start"]=c; b["words"][0]["start"]=c
+            for x in a["words"]: x["end"]=min(x["end"],c)
+json.dump({"note":"Edit freely; seconds on the final video.","lines":L},open(E+"captions.json","w"),ensure_ascii=False,indent=1)
 shots=[{"src":s,"in":i0,"out":round(i0+(b-a)*sp,3),"speed":sp,"mute":True,"description":d,
         "motion":{"type":"zoom_in","amount":z}} for a,b,s,i0,d,z,sp in S]
 bag={"b":"Video Edits/Raw/butter-milk/butter-milk-bag-cutout.png","h":"Video Edits/Raw/heavy-gold/heavy-gold-bag-cutout.png","t":"Video Edits/Raw/mega-tox/mega-tox-bag-cutout.png"}
@@ -98,8 +113,8 @@ ov=[o(U+"hook.png",0,3.96,.47,.245,.8,"none"),
 def f(s,a,v): return {"sound":s,"at":a,"volume":v}
 edit={"project":"haris-bhai","style":"glow-stack","title":"Abuzar bhai ka dil dekho",
 "summary":"Abuzar bhai bade dil se janwar paalte hain: Buttery Milk (wazan), Heavy Gold (haddiyan), Mega-Tox Plus (chaare ke zehreele asraat).",
-"reference_notes":"urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in frame. Rebuild captions/edit with build.py.",
-"shots":shots,"captions":{"style":{"y":.705}},"overlays":ov,
+"reference_notes":"urdu-hook heading (white on red) + glow-stack-urdu captions (Noori) + animals in frame. Rebuild captions/edit with build.py.",
+"shots":shots,"captions":{"style":{"template":"glow-stack-urdu","y":.69}},"overlays":ov,
 "backdrop":[{"start":3.96,"end":6.28,"blur":20,"dim":.35},{"start":26.48,"end":28.9,"blur":18,"dim":.3}],
 "effects":[{"type":"light_leak","at":0,"dur":.7,"color":"#FFC93C"},{"type":"blur_whip","at":3.9,"dur":.12},{"type":"blur_whip","at":17.44,"dur":.12},{"type":"blur_whip","at":26.42,"dur":.12}],
 "look":{"cinematic":.6,"contrast":1.05,"saturation":1.15,"warmth":.02,"sharpen":.7,"vignette":.4,"grain":2},

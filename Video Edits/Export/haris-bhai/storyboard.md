@@ -6,7 +6,7 @@ Abuzar bhai bade dil se janwar paalte hain: Buttery Milk (wazan), Heavy Gold (ha
 
 ## Style taken from the reference
 
-urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in frame. Rebuild captions/edit with build.py.
+urdu-hook heading (white on red) + glow-stack-urdu captions (Noori) + animals in frame. Rebuild captions/edit with build.py.
 
 ![overview](storyboard/overview.jpg)
 
@@ -18,7 +18,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:00.1–0:02.2 (muted)
 - **What happens:** Hook: tagre safed bail saamne + laal Urdu heading
-- **Captions:** janwar par itna kharcha?
+- **Captions:** جانور پر اتنا خرچہ؟
 - **Then:** hard cut
 
 ### 2. 0:02.1 – 0:04.0 (1.9s)
@@ -27,7 +27,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:11.6–0:13.5 (muted)
 - **What happens:** Chitkabra bail, 'dil dekho'
-- **Captions:** Abuzar bhai ka dil dekho!
+- **Captions:** ابوذر بھائی کا دل دیکھو! / تین چیزیں
 - **Then:** hard cut
 
 ### 3. 0:04.0 – 0:06.3 (2.3s)
@@ -36,7 +36,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `IMG_0492.mp4` 0:03.2–0:05.5 (muted)
 - **What happens:** Teeno products ek ek kar ke (blur background)
-- **Captions:** teen cheezein / teeno top level ki
+- **Captions:** تینوں ٹاپ لیول کی
 - **Then:** hard cut
 
 ### 4. 0:06.3 – 0:07.8 (1.5s)
@@ -45,7 +45,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `IMG_0495.mov` 0:11.2–0:12.7 (muted)
 - **What happens:** Buttery Milk ka bag
-- **Captions:** pehli Buttery Milk
+- **Captions:** پہلی بٹری مِلک
 - **Then:** hard cut
 
 ### 5. 0:07.8 – 0:08.8 (1.0s)
@@ -54,7 +54,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205269.mp4` 0:00.3–0:01.3 (muted)
 - **What happens:** Bachra doodh peeta hua + Buttery Milk
-- **Captions:** wazan barhane ke liye
+- **Captions:** وزن بڑھانے کے لیے
 - **Then:** hard cut
 
 ### 6. 0:08.8 – 0:10.4 (1.6s)
@@ -63,7 +63,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `IMG_0492.mp4` 0:00.2–0:01.8 (muted)
 - **What happens:** Heavy Gold ka bag
-- **Captions:** doosri Heavy Gold
+- **Captions:** دوسری ہیوی گولڈ
 - **Then:** hard cut
 
 ### 7. 0:10.4 – 0:12.8 (2.4s)
@@ -72,7 +72,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:19.3–0:21.7 (muted)
 - **What happens:** Mazboot taangon wala bail + Heavy Gold
-- **Captions:** haddiyan mazboot / janwar jaandar
+- **Captions:** ہڈیاں مضبوط / جانور جاندار
 - **Then:** hard cut
 
 ### 8. 0:12.8 – 0:14.7 (1.9s)
@@ -81,7 +81,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `IMG_0492.mp4` 0:06.4–0:08.3 (muted)
 - **What happens:** Mega-Tox Plus ka bag
-- **Captions:** teesri Mega-Tox Plus
+- **Captions:** تیسری میگا ٹاکس پلس
 - **Then:** hard cut
 
 ### 9. 0:14.7 – 0:17.5 (2.8s)
@@ -90,7 +90,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:02.4–0:05.2 (muted)
 - **What happens:** Khurli par chara khaate janwar + Mega-Tox
-- **Captions:** chaare mein jo zehreele asraat / hote hain na un ko kam karta hai
+- **Captions:** چارے میں جو زہریلے اثرات / ہوتے ہیں نا اُن کو کم کرتا ہے
 - **Then:** hard cut
 
 ### 10. 0:17.5 – 0:19.5 (2.0s)
@@ -99,7 +99,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `IMG_0492.mp4` 0:11.5–0:13.5 (muted)
 - **What happens:** Mega-Tox se Heavy Gold tak pan, teeno saath
-- **Captions:** ab teeno mil ke chalengi na bhai
+- **Captions:** اب تینوں مل کے چلیں گی نا بھائی
 - **Then:** hard cut
 
 ### 11. 0:19.5 – 0:21.5 (2.0s)
@@ -108,7 +108,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205269.mp4` 0:04.5–0:06.5 (muted)
 - **What happens:** Gaye aur bachra, 'parwan charhega'
-- **Captions:** to janwar tezi se parwan charhega
+- **Captions:** تو جانور تیزی سے پروان چڑھے گا
 - **Then:** hard cut
 
 ### 12. 0:21.5 – 0:23.3 (1.8s)
@@ -117,7 +117,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:14.9–0:16.7 (muted)
 - **What happens:** Golai: kaala bail
-- **Captions:** wazan bhi / golai bhi
+- **Captions:** وزن بھی / گولائی بھی
 - **Then:** hard cut
 
 ### 13. 0:23.3 – 0:24.7 (1.4s)
@@ -126,7 +126,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:17.0–0:17.9 (speed 0.65x, muted)
 - **What happens:** Chamak: kaali chamakdar khaal
-- **Captions:** aur chamak alag
+- **Captions:** اور چمک الگ
 - **Then:** hard cut
 
 ### 14. 0:24.7 – 0:27.0 (2.3s)
@@ -135,7 +135,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:05.3–0:07.6 (muted)
 - **What happens:** Khurli par maal, 'bade dil se paalte hain'
-- **Captions:** bade dil se paalte hain Abuzar bhai
+- **Captions:** بڑے دل سے پالتے ہیں ابوذر بھائی
 - **Then:** hard cut
 
 ### 15. 0:27.0 – 0:29.4 (2.4s)
@@ -144,7 +144,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205269.mp4` 0:08.5–0:10.9 (muted)
 - **What happens:** End card: teeno products + aap ki kya raaye hai?
-- **Captions:** aap ki kya raaye hai? / comment mein batao
+- **Captions:** آپ کی کیا رائے ہے؟ / کمنٹ میں بتاؤ
 
 ## Audio
 
