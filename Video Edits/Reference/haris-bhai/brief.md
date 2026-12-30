@@ -19,3 +19,5 @@ Aap ki kya raye hai? Comment mein batao.
 ## Animal clips
 - https://pin.it/3vLE9dwHS (13 s, white cow with calf drinking milk): Buttery Milk line (calf milk replacer).
 - https://pin.it/16vNGbc2g: black bull walking = hook; cattle at trough = Mega-Tox line (chara); shiny black bulls = wazan/golai/chamak.
+- Owner OK with using the Pinterest clips (copyright risk accepted). Use short pieces of BOTH clips, never a full one.
+- Each product must be on screen exactly while it is spoken about: Buttery Milk = wazan, Heavy Gold, Mega-Tox = toxin binder.
