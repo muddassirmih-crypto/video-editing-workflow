@@ -15,3 +15,7 @@ Ab teeno mil ke chalengi na bhai, janwar tezi se parwan chadhega.
 Wazan bhi, golai bhi, aur chamak alag.
 Bade dil se palte hain Haris bhai.
 Aap ki kya raye hai? Comment mein batao.
+
+## Animal clips
+- https://pin.it/3vLE9dwHS (13 s, white cow with calf drinking milk): Buttery Milk line (calf milk replacer).
+- https://pin.it/16vNGbc2g: black bull walking = hook; cattle at trough = Mega-Tox line (chara); shiny black bulls = wazan/golai/chamak.
