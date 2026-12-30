@@ -1,8 +1,8 @@
 {
  "project": "haris-bhai",
  "style": "glow-stack",
- "title": "Haris bhai ka dil dekho",
- "summary": "Haris bhai bade dil se janwar paalte hain: Buttery Milk (wazan), Heavy Gold (haddiyan), Mega-Tox Plus (chaare ke zehreele asraat).",
+ "title": "Abuzar bhai ka dil dekho",
+ "summary": "Abuzar bhai bade dil se janwar paalte hain: Buttery Milk (wazan), Heavy Gold (haddiyan), Mega-Tox Plus (chaare ke zehreele asraat).",
  "reference_notes": "urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in frame. Rebuild captions/edit with build.py.",
  "shots": [
   {
@@ -20,7 +20,7 @@
   {
    "src": "Pinterest-1143562530425205307.mp4",
    "in": 11.6,
-   "out": 13.48,
+   "out": 13.49,
    "speed": 1,
    "mute": true,
    "description": "Chitkabra bail, 'dil dekho'",
@@ -164,7 +164,7 @@
   {
    "src": "Pinterest-1143562530425205307.mp4",
    "in": 5.3,
-   "out": 7.1,
+   "out": 7.605,
    "speed": 1,
    "mute": true,
    "description": "Khurli par maal, 'bade dil se paalte hain'",
@@ -195,7 +195,7 @@
   {
    "file": "Video Edits/Raw/haris-bhai/urdu-hook.png",
    "start": 0,
-   "end": 3.96,
+   "end": 3.97,
    "x": 0.47,
    "y": 0.245,
    "width": 0.8,
@@ -203,8 +203,8 @@
   },
   {
    "file": "Video Edits/Raw/butter-milk/butter-milk-bag-cutout.png",
-   "start": 4.1,
-   "end": 6.28,
+   "start": 4.11,
+   "end": 6.29,
    "x": 0.2,
    "y": 0.42,
    "width": 0.26,
@@ -212,8 +212,8 @@
   },
   {
    "file": "Video Edits/Raw/heavy-gold/heavy-gold-bag-cutout.png",
-   "start": 4.55,
-   "end": 6.28,
+   "start": 4.56,
+   "end": 6.29,
    "x": 0.465,
    "y": 0.42,
    "width": 0.26,
@@ -221,8 +221,8 @@
   },
   {
    "file": "Video Edits/Raw/mega-tox/mega-tox-bag-cutout.png",
-   "start": 5.0,
-   "end": 6.28,
+   "start": 5.01,
+   "end": 6.29,
    "x": 0.725,
    "y": 0.42,
    "width": 0.225,
@@ -230,8 +230,8 @@
   },
   {
    "file": "Video Edits/Raw/butter-milk/butter-milk-bag-cutout.png",
-   "start": 7.8,
-   "end": 8.8,
+   "start": 7.81,
+   "end": 8.81,
    "x": 0.22,
    "y": 0.25,
    "width": 0.27,
@@ -239,8 +239,8 @@
   },
   {
    "file": "Video Edits/Raw/heavy-gold/heavy-gold-bag-cutout.png",
-   "start": 10.46,
-   "end": 12.78,
+   "start": 10.47,
+   "end": 12.79,
    "x": 0.22,
    "y": 0.25,
    "width": 0.27,
@@ -248,8 +248,8 @@
   },
   {
    "file": "Video Edits/Raw/mega-tox/mega-tox-bag-cutout.png",
-   "start": 14.7,
-   "end": 17.5,
+   "start": 14.71,
+   "end": 17.51,
    "x": 0.2,
    "y": 0.25,
    "width": 0.24,
@@ -257,8 +257,8 @@
   },
   {
    "file": "Video Edits/Raw/haris-bhai/urdu-raye.png",
-   "start": 26.5,
-   "end": 28.9,
+   "start": 27.015,
+   "end": 29.415,
    "x": 0.465,
    "y": 0.2,
    "width": 0.66,
@@ -266,8 +266,8 @@
   },
   {
    "file": "Video Edits/Raw/butter-milk/butter-milk-bag-cutout.png",
-   "start": 26.55,
-   "end": 28.9,
+   "start": 27.065,
+   "end": 29.415,
    "x": 0.2,
    "y": 0.42,
    "width": 0.26,
@@ -275,8 +275,8 @@
   },
   {
    "file": "Video Edits/Raw/heavy-gold/heavy-gold-bag-cutout.png",
-   "start": 26.65,
-   "end": 28.9,
+   "start": 27.165,
+   "end": 29.415,
    "x": 0.465,
    "y": 0.42,
    "width": 0.26,
@@ -284,8 +284,8 @@
   },
   {
    "file": "Video Edits/Raw/mega-tox/mega-tox-bag-cutout.png",
-   "start": 26.75,
-   "end": 28.9,
+   "start": 27.265,
+   "end": 29.415,
    "x": 0.725,
    "y": 0.42,
    "width": 0.225,
@@ -294,14 +294,14 @@
  ],
  "backdrop": [
   {
-   "start": 3.96,
-   "end": 6.28,
+   "start": 3.97,
+   "end": 6.29,
    "blur": 20,
    "dim": 0.35
   },
   {
-   "start": 26.48,
-   "end": 28.9,
+   "start": 26.995,
+   "end": 29.415,
    "blur": 18,
    "dim": 0.3
   }
@@ -315,17 +315,17 @@
   },
   {
    "type": "blur_whip",
-   "at": 3.9,
+   "at": 3.91,
    "dur": 0.12
   },
   {
    "type": "blur_whip",
-   "at": 17.44,
+   "at": 17.45,
    "dur": 0.12
   },
   {
    "type": "blur_whip",
-   "at": 26.42,
+   "at": 26.935,
    "dur": 0.12
   }
  ],
@@ -340,7 +340,7 @@
  },
  "sfx": [
   {
-   "file": "voice-tight.wav",
+   "file": "voice-abuzar.wav",
    "at": 0,
    "volume": 1.0
   },
@@ -356,77 +356,77 @@
   },
   {
    "sound": "pro_whoosh_big/swell",
-   "at": 3.8,
+   "at": 3.81,
    "volume": 0.2
   },
   {
    "sound": "pro_pop/bloop",
-   "at": 4.12,
+   "at": 4.13,
    "volume": 0.2
   },
   {
    "sound": "pro_pop/bloop",
-   "at": 4.57,
+   "at": 4.58,
    "volume": 0.2
   },
   {
    "sound": "pro_pop/bloop",
-   "at": 5.02,
+   "at": 5.03,
    "volume": 0.2
   },
   {
    "sound": "whoosh_fast/crisp",
-   "at": 6.22,
+   "at": 6.23,
    "volume": 0.18
   },
   {
    "sound": "pro_pop/bloop",
-   "at": 7.82,
+   "at": 7.83,
    "volume": 0.16
   },
   {
    "sound": "whoosh_fast/crisp",
-   "at": 8.74,
+   "at": 8.75,
    "volume": 0.18
   },
   {
    "sound": "impact/punch",
-   "at": 10.98,
+   "at": 10.99,
    "volume": 0.16
   },
   {
    "sound": "whoosh_fast/crisp",
-   "at": 12.72,
+   "at": 12.73,
    "volume": 0.18
   },
   {
    "sound": "pro_pop/bloop",
-   "at": 14.72,
+   "at": 14.73,
    "volume": 0.16
   },
   {
    "sound": "whoosh_fast/crisp",
-   "at": 17.42,
+   "at": 17.43,
    "volume": 0.16
   },
   {
    "sound": "swoosh_up",
-   "at": 20.3,
+   "at": 20.31,
    "volume": 0.14
   },
   {
    "sound": "pro_notify/ding_2045",
-   "at": 23.6,
+   "at": 23.61,
    "volume": 0.14
   },
   {
    "sound": "pro_whoosh_big/swell",
-   "at": 26.3,
+   "at": 26.812,
    "volume": 0.2
   },
   {
    "sound": "pro_pop/bloop",
-   "at": 26.6,
+   "at": 27.115,
    "volume": 0.18
   }
  ],

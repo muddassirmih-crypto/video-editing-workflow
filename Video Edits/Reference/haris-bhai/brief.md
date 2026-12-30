@@ -23,3 +23,4 @@ Aap ki kya raye hai? Comment mein batao.
 - Each product must be on screen exactly while it is spoken about: Buttery Milk = wazan, Heavy Gold, Mega-Tox = toxin binder.
 - CORRECTION (owner): the goods are NOT going to Gulshan-e-Maymar. That line is cut from the voice; never mention it in video or captions/post.
 - Voice: AI-generated wav from owner, breaths/pauses cut by Export/haris-bhai/voice_cut.py.
+- NAME CHANGE (owner): customer is **Abuzar bhai** (ابوذر بھائی), not Haris. Change heading, captions and voice (2 places). Project folder keeps its old name.

@@ -7,7 +7,7 @@ w=[(x["start"],x["end"]) for x in w]
 w=w[:9]+[(a-D,b-D) for a,b in w[17:]]     # words 9-16 = the removed line
 # ('hote hain na': recogniser merged them) spread over its time
 lines="""janwar par itna *kharcha?
-Haris bhai ka *dil dekho!
+Abuzar bhai ka *dil dekho!
 teen *cheezein
 teeno *top level ki
 pehli *Buttery Milk
@@ -23,7 +23,7 @@ to janwar tezi se *parwan charhe+ga
 *wazan bhi
 *golai bhi
 aur *chamak alag
-bade dil se paalte *Haris bhai
+bade dil se paalte *Abuzar bhai
 aap ki *kya raaye hai?
 comment mein *batao""".split("\n")
 out=[];i=0
@@ -46,6 +46,26 @@ for n,ws in enumerate(out):
     L.append({"start":ws[0]["start"],"end":round(end,3),"text":" ".join(x["text"] for x in ws),"words":ws})
 json.dump({"note":"Edit freely; seconds on the final video.","lines":L},open(E+"captions.json","w"),ensure_ascii=False,indent=1)
 for l in L: print(l["start"],l["end"],l["text"])
+# --- Abuzar lines have a slightly different length: move every time after them ---
+W=json.load(open(E+"work/warp.json"))
+def T(t):
+    d=0
+    for a,e,n in W:
+        if t<=a: break
+        if t<e: return round(a+d+(t-a)*n/(e-a),3)
+        d+=n-(e-a)
+    return round(t+d,3)
+for l in L:
+    for x in [l]+l["words"]: x["start"],x["end"]=T(x["start"]),T(x["end"])
+def put(first,t0,times):   # exact word times inside the generated lines
+    l=next(l for l in L if l["words"][0]["text"]==first); ws=l["words"]; assert len(ws)==len(times),(len(ws),len(times))
+    for i,x in enumerate(ws):
+        x["start"]=round(t0+times[i][0],3); x["end"]=round(t0+times[i][1],3)
+    l["start"]=ws[0]["start"]
+put("Abuzar",T(2.08),[(0,.6),(.6,.92),(.92,1.0),(1.0,1.22),(1.22,1.72)])
+put("bade",T(24.735),[(0,.4),(.4,.5),(.5,.66),(.66,1.25),(1.32,1.76),(1.76,2.08)])
+for a,b in zip(L,L[1:]): a["end"]=min(a["end"],b["start"]) if a["end"]>b["start"] else a["end"]
+json.dump({"note":"Edit freely; seconds on the final video.","lines":L},open(E+"captions.json","w"),ensure_ascii=False,indent=1)
 P1="Pinterest-1143562530425205307.mp4";P2="Pinterest-1143562530425205269.mp4";HG="IMG_0492.mp4";BM="IMG_0495.mov"
 S=[(0,2.08,P1,.1,"Hook: tagre safed bail saamne + laal Urdu heading",.08,1),
 (2.08,3.96,P1,11.6,"Chitkabra bail, 'dil dekho'",.06,1),
@@ -62,6 +82,7 @@ S=[(0,2.08,P1,.1,"Hook: tagre safed bail saamne + laal Urdu heading",.08,1),
 (23.28,24.68,P1,17.0,"Chamak: kaali chamakdar khaal",.1,.65),
 (24.68,26.48,P1,5.3,"Khurli par maal, 'bade dil se paalte hain'",.05,1),
 (26.48,28.9,P2,8.5,"End card: teeno products + aap ki kya raaye hai?",.04,1)]
+S=[(T(a),T(b),*r) for a,b,*r in S]
 shots=[{"src":s,"in":i0,"out":round(i0+(b-a)*sp,3),"speed":sp,"mute":True,"description":d,
         "motion":{"type":"zoom_in","amount":z}} for a,b,s,i0,d,z,sp in S]
 bag={"b":"Video Edits/Raw/butter-milk/butter-milk-bag-cutout.png","h":"Video Edits/Raw/heavy-gold/heavy-gold-bag-cutout.png","t":"Video Edits/Raw/mega-tox/mega-tox-bag-cutout.png"}
@@ -75,17 +96,21 @@ ov=[o(U+"hook.png",0,3.96,.47,.245,.8,"none"),
  o(U+"raye.png",26.5,28.9,.465,.2,.66,"pop"),
  o(bag["b"],26.55,28.9,.2,.42,.26),o(bag["h"],26.65,28.9,.465,.42,.26),o(bag["t"],26.75,28.9,.725,.42,.225)]
 def f(s,a,v): return {"sound":s,"at":a,"volume":v}
-edit={"project":"haris-bhai","style":"glow-stack","title":"Haris bhai ka dil dekho",
-"summary":"Haris bhai bade dil se janwar paalte hain: Buttery Milk (wazan), Heavy Gold (haddiyan), Mega-Tox Plus (chaare ke zehreele asraat).",
+edit={"project":"haris-bhai","style":"glow-stack","title":"Abuzar bhai ka dil dekho",
+"summary":"Abuzar bhai bade dil se janwar paalte hain: Buttery Milk (wazan), Heavy Gold (haddiyan), Mega-Tox Plus (chaare ke zehreele asraat).",
 "reference_notes":"urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in frame. Rebuild captions/edit with build.py.",
 "shots":shots,"captions":{"style":{"y":.705}},"overlays":ov,
 "backdrop":[{"start":3.96,"end":6.28,"blur":20,"dim":.35},{"start":26.48,"end":28.9,"blur":18,"dim":.3}],
 "effects":[{"type":"light_leak","at":0,"dur":.7,"color":"#FFC93C"},{"type":"blur_whip","at":3.9,"dur":.12},{"type":"blur_whip","at":17.44,"dur":.12},{"type":"blur_whip","at":26.42,"dur":.12}],
 "look":{"cinematic":.6,"contrast":1.05,"saturation":1.15,"warmth":.02,"sharpen":.7,"vignette":.4,"grain":2},
-"sfx":[{"file":"voice-tight.wav","at":0,"volume":1.0},f("impact/punch",0,.28),f("whoosh_fast/crisp",2.02,.16),
+"sfx":[{"file":"voice-abuzar.wav","at":0,"volume":1.0},f("impact/punch",0,.28),f("whoosh_fast/crisp",2.02,.16),
  f("pro_whoosh_big/swell",3.8,.2),f("pro_pop/bloop",4.12,.2),f("pro_pop/bloop",4.57,.2),f("pro_pop/bloop",5.02,.2),
  f("whoosh_fast/crisp",6.22,.18),f("pro_pop/bloop",7.82,.16),f("whoosh_fast/crisp",8.74,.18),f("impact/punch",10.98,.16),
  f("whoosh_fast/crisp",12.72,.18),f("pro_pop/bloop",14.72,.16),f("whoosh_fast/crisp",17.42,.16),f("swoosh_up",20.3,.14),
  f("pro_notify/ding_2045",23.6,.14),f("pro_whoosh_big/swell",26.3,.2),f("pro_pop/bloop",26.6,.18)],
 "fade":{"out":.25}}
+for k in("overlays","backdrop"):
+    for x in edit[k]: x["start"],x["end"]=T(x["start"]),T(x["end"])
+for k in("effects","sfx"):
+    for x in edit[k]: x["at"]=T(x["at"])
 json.dump(edit,open(E+"edit.json","w"),ensure_ascii=False,indent=1)

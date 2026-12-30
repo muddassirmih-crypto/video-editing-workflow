@@ -1,8 +1,8 @@
-# Storyboard: Haris bhai ka dil dekho
+# Storyboard: Abuzar bhai ka dil dekho
 
-**Output:** 2160x3840, 30 fps, **0:28.9** long, 15 shots, framing: crop
+**Output:** 2160x3840, 30 fps, **0:29.4** long, 15 shots, framing: crop
 
-Haris bhai bade dil se janwar paalte hain: Buttery Milk (wazan), Heavy Gold (haddiyan), Mega-Tox Plus (chaare ke zehreele asraat).
+Abuzar bhai bade dil se janwar paalte hain: Buttery Milk (wazan), Heavy Gold (haddiyan), Mega-Tox Plus (chaare ke zehreele asraat).
 
 ## Style taken from the reference
 
@@ -18,7 +18,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:00.1–0:02.2 (muted)
 - **What happens:** Hook: tagre safed bail saamne + laal Urdu heading
-- **Captions:** janwar par itna kharcha? / Haris bhai ka dil dekho!
+- **Captions:** janwar par itna kharcha?
 - **Then:** hard cut
 
 ### 2. 0:02.1 – 0:04.0 (1.9s)
@@ -27,6 +27,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:11.6–0:13.5 (muted)
 - **What happens:** Chitkabra bail, 'dil dekho'
+- **Captions:** Abuzar bhai ka dil dekho!
 - **Then:** hard cut
 
 ### 3. 0:04.0 – 0:06.3 (2.3s)
@@ -71,7 +72,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `Pinterest-1143562530425205307.mp4` 0:19.3–0:21.7 (muted)
 - **What happens:** Mazboot taangon wala bail + Heavy Gold
-- **Captions:** haddiyan mazboot / janwar jaandar / teesri Mega-Tox Plus
+- **Captions:** haddiyan mazboot / janwar jaandar
 - **Then:** hard cut
 
 ### 8. 0:12.8 – 0:14.7 (1.9s)
@@ -80,6 +81,7 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 
 - **Clip:** `IMG_0492.mp4` 0:06.4–0:08.3 (muted)
 - **What happens:** Mega-Tox Plus ka bag
+- **Captions:** teesri Mega-Tox Plus
 - **Then:** hard cut
 
 ### 9. 0:14.7 – 0:17.5 (2.8s)
@@ -127,16 +129,16 @@ urdu-hook heading (white on red) + glow-stack Roman Urdu captions + animals in f
 - **Captions:** aur chamak alag
 - **Then:** hard cut
 
-### 14. 0:24.7 – 0:26.5 (1.8s)
+### 14. 0:24.7 – 0:27.0 (2.3s)
 
 <img src="storyboard/shot_14.jpg" height="320">
 
-- **Clip:** `Pinterest-1143562530425205307.mp4` 0:05.3–0:07.1 (muted)
+- **Clip:** `Pinterest-1143562530425205307.mp4` 0:05.3–0:07.6 (muted)
 - **What happens:** Khurli par maal, 'bade dil se paalte hain'
-- **Captions:** bade dil se paalte hain Haris bhai
+- **Captions:** bade dil se paalte hain Abuzar bhai
 - **Then:** hard cut
 
-### 15. 0:26.5 – 0:28.9 (2.4s)
+### 15. 0:27.0 – 0:29.4 (2.4s)
 
 <img src="storyboard/shot_15.jpg" height="320">
 
