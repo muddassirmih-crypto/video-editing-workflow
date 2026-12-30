@@ -15,8 +15,8 @@ treatment) while staying inside the owner's style.
 **TikTok formula (owner, 2026-11-19, styles/urdu-hook):** 2 videos a day, animals in frame instead of motion
 graphics, big Urdu heading WHITE on a RED plate on frame 1. Before EVERY video give the owner 3 heading options first.
 
-**Urdu hooks (TikTok):** big Urdu-script pain/benefit hook on frame 1 with `tools/urdu_text.py` (Gulzar Nastaliq,
-Lalezar, Aref Ruqaa…), see `guides/urdu-typography.md`; it is what made the owner's biggest TikTok hits.
+**Urdu hooks (TikTok):** big Urdu-script pain/benefit hook on frame 1 with `tools/urdu_text.py` in **Noori Nastaleeq ONLY** (`noori` preset; owner
+2026-12-30: no other Urdu font), see `guides/urdu-typography.md`; it is what made the owner's biggest TikTok hits.
 
 **Typography skill (MANDATORY):** read `guides/typography-design.md` before putting any text or graphic on a
 video, and run its critique checklist on a full-res frame before showing the owner.

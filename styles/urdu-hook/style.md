@@ -1,5 +1,8 @@
 # Style: urdu-hook (owner's TikTok formula, locked 2026-11-19)
 
+**URDU FONT (owner 2026-12-30): ONLY Noori Nastaleeq (`noori` preset) for all Urdu text. No Gulzar, Lalezar, Aslam,
+Ruqaa etc.: "baaki sab ajeeb lag rahe hain". This overrides the font names below.**
+
 Owner: "is type ki video hamare field mein badi chalti hai… red ke oopar white bada kamyab hai."
 Plan: 2 videos a day (not 20), well made, with ANIMALS in the frame instead of motion graphics.
 

@@ -878,6 +878,9 @@ def resolve_music(edit: dict, music: dict) -> Path:
 
 
 def render_to(edit: dict, dest: Path, preview: bool, work: Path) -> None:
+    if preview and edit["output"]["width"] > 1080:  # previews/storyboards at 1080 wide: about 4x faster than 4K
+        o = edit["output"]
+        edit = dict(edit, output=dict(o, width=1080, height=int(round(o["height"] * 1080 / o["width"] / 2) * 2)))
     work.mkdir(parents=True, exist_ok=True)
     inputs, graph, vout, aout = build_graph(edit, work, preview)
     (work / "graph.txt").write_text(graph, encoding="utf-8")

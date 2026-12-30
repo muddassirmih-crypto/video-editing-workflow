@@ -1,0 +1,550 @@
+{
+ "note": "Edit freely; seconds on the final video.",
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.06,
+   "text": "janwar par itna kharcha?",
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.7,
+     "text": "janwar"
+    },
+    {
+     "start": 0.7,
+     "end": 1.02,
+     "text": "par"
+    },
+    {
+     "start": 1.02,
+     "end": 1.48,
+     "text": "itna"
+    },
+    {
+     "start": 1.48,
+     "end": 2.06,
+     "text": "kharcha?",
+     "big": true
+    }
+   ]
+  },
+  {
+   "start": 2.06,
+   "end": 4.02,
+   "text": "Haris bhai ka dil dekho!",
+   "words": [
+    {
+     "start": 2.06,
+     "end": 2.78,
+     "text": "Haris"
+    },
+    {
+     "start": 2.78,
+     "end": 3.0,
+     "text": "bhai"
+    },
+    {
+     "start": 3.0,
+     "end": 3.22,
+     "text": "ka"
+    },
+    {
+     "start": 3.22,
+     "end": 3.48,
+     "text": "dil",
+     "big": true
+    },
+    {
+     "start": 3.48,
+     "end": 4.1,
+     "text": "dekho!"
+    }
+   ]
+  },
+  {
+   "start": 4.02,
+   "end": 4.9,
+   "text": "teen cheezein",
+   "words": [
+    {
+     "start": 4.02,
+     "end": 4.44,
+     "text": "teen"
+    },
+    {
+     "start": 4.44,
+     "end": 4.9,
+     "text": "cheezein",
+     "big": true
+    }
+   ]
+  },
+  {
+   "start": 4.9,
+   "end": 6.34,
+   "text": "teeno top level ki",
+   "words": [
+    {
+     "start": 4.9,
+     "end": 5.5,
+     "text": "teeno"
+    },
+    {
+     "start": 5.5,
+     "end": 5.78,
+     "text": "top",
+     "big": true
+    },
+    {
+     "start": 5.78,
+     "end": 5.98,
+     "text": "level"
+    },
+    {
+     "start": 5.98,
+     "end": 6.34,
+     "text": "ki"
+    }
+   ]
+  },
+  {
+   "start": 6.34,
+   "end": 7.8,
+   "text": "pehli Buttery Milk",
+   "words": [
+    {
+     "start": 6.34,
+     "end": 6.94,
+     "text": "pehli"
+    },
+    {
+     "start": 6.94,
+     "end": 7.4,
+     "text": "Buttery",
+     "big": true
+    },
+    {
+     "start": 7.4,
+     "end": 7.8,
+     "text": "Milk"
+    }
+   ]
+  },
+  {
+   "start": 7.8,
+   "end": 8.96,
+   "text": "wazan barhane ke liye",
+   "words": [
+    {
+     "start": 7.8,
+     "end": 8.08,
+     "text": "wazan",
+     "big": true
+    },
+    {
+     "start": 8.08,
+     "end": 8.44,
+     "text": "barhane"
+    },
+    {
+     "start": 8.44,
+     "end": 8.56,
+     "text": "ke"
+    },
+    {
+     "start": 8.56,
+     "end": 8.96,
+     "text": "liye"
+    }
+   ]
+  },
+  {
+   "start": 8.96,
+   "end": 10.54,
+   "text": "doosri Heavy Gold",
+   "words": [
+    {
+     "start": 8.96,
+     "end": 9.62,
+     "text": "doosri"
+    },
+    {
+     "start": 9.62,
+     "end": 10.08,
+     "text": "Heavy",
+     "big": true
+    },
+    {
+     "start": 10.08,
+     "end": 10.54,
+     "text": "Gold"
+    }
+   ]
+  },
+  {
+   "start": 10.54,
+   "end": 11.54,
+   "text": "haddiyan mazboot",
+   "words": [
+    {
+     "start": 10.54,
+     "end": 11.0,
+     "text": "haddiyan"
+    },
+    {
+     "start": 11.0,
+     "end": 11.54,
+     "text": "mazboot",
+     "big": true
+    }
+   ]
+  },
+  {
+   "start": 11.54,
+   "end": 12.78,
+   "text": "janwar jaandar",
+   "words": [
+    {
+     "start": 11.54,
+     "end": 12.1,
+     "text": "janwar"
+    },
+    {
+     "start": 12.1,
+     "end": 12.78,
+     "text": "jaandar",
+     "big": true
+    }
+   ]
+  },
+  {
+   "start": 12.78,
+   "end": 14.68,
+   "text": "teesri Mega-Tox Plus",
+   "words": [
+    {
+     "start": 12.78,
+     "end": 13.52,
+     "text": "teesri"
+    },
+    {
+     "start": 13.52,
+     "end": 14.36,
+     "text": "Mega-Tox",
+     "big": true
+    },
+    {
+     "start": 14.36,
+     "end": 14.68,
+     "text": "Plus"
+    }
+   ]
+  },
+  {
+   "start": 14.68,
+   "end": 15.96,
+   "text": "chaare mein jo zehreele asraat",
+   "words": [
+    {
+     "start": 14.68,
+     "end": 15.04,
+     "text": "chaare"
+    },
+    {
+     "start": 15.04,
+     "end": 15.12,
+     "text": "mein"
+    },
+    {
+     "start": 15.12,
+     "end": 15.26,
+     "text": "jo"
+    },
+    {
+     "start": 15.26,
+     "end": 15.64,
+     "text": "zehreele",
+     "big": true
+    },
+    {
+     "start": 15.64,
+     "end": 15.96,
+     "text": "asraat"
+    }
+   ]
+  },
+  {
+   "start": 15.96,
+   "end": 17.56,
+   "text": "hote hain na un ko kam karta hai",
+   "words": [
+    {
+     "start": 15.96,
+     "end": 16.2,
+     "text": "hote"
+    },
+    {
+     "start": 16.2,
+     "end": 16.44,
+     "text": "hain na"
+    },
+    {
+     "start": 16.5,
+     "end": 16.68,
+     "text": "un"
+    },
+    {
+     "start": 16.68,
+     "end": 16.82,
+     "text": "ko"
+    },
+    {
+     "start": 16.82,
+     "end": 17.04,
+     "text": "kam",
+     "big": true
+    },
+    {
+     "start": 17.04,
+     "end": 17.3,
+     "text": "karta"
+    },
+    {
+     "start": 17.3,
+     "end": 17.56,
+     "text": "hai"
+    }
+   ]
+  },
+  {
+   "start": 17.56,
+   "end": 19.5,
+   "text": "ab teeno mil ke chalengi na bhai",
+   "words": [
+    {
+     "start": 17.56,
+     "end": 17.8,
+     "text": "ab"
+    },
+    {
+     "start": 17.8,
+     "end": 18.28,
+     "text": "teeno"
+    },
+    {
+     "start": 18.28,
+     "end": 18.68,
+     "text": "mil ke"
+    },
+    {
+     "start": 18.68,
+     "end": 19.08,
+     "text": "chalengi",
+     "big": true
+    },
+    {
+     "start": 19.08,
+     "end": 19.2,
+     "text": "na"
+    },
+    {
+     "start": 19.2,
+     "end": 19.5,
+     "text": "bhai"
+    }
+   ]
+  },
+  {
+   "start": 19.5,
+   "end": 21.48,
+   "text": "to janwar tezi se parwan charhega",
+   "words": [
+    {
+     "start": 19.5,
+     "end": 19.64,
+     "text": "to"
+    },
+    {
+     "start": 19.64,
+     "end": 20.1,
+     "text": "janwar"
+    },
+    {
+     "start": 20.1,
+     "end": 20.56,
+     "text": "tezi"
+    },
+    {
+     "start": 20.56,
+     "end": 20.66,
+     "text": "se"
+    },
+    {
+     "start": 20.66,
+     "end": 20.98,
+     "text": "parwan",
+     "big": true
+    },
+    {
+     "start": 20.98,
+     "end": 21.48,
+     "text": "charhega"
+    }
+   ]
+  },
+  {
+   "start": 21.48,
+   "end": 22.38,
+   "text": "wazan bhi",
+   "words": [
+    {
+     "start": 21.48,
+     "end": 21.92,
+     "text": "wazan",
+     "big": true
+    },
+    {
+     "start": 21.92,
+     "end": 22.38,
+     "text": "bhi"
+    }
+   ]
+  },
+  {
+   "start": 22.38,
+   "end": 23.32,
+   "text": "golai bhi",
+   "words": [
+    {
+     "start": 22.38,
+     "end": 22.92,
+     "text": "golai",
+     "big": true
+    },
+    {
+     "start": 22.92,
+     "end": 23.32,
+     "text": "bhi"
+    }
+   ]
+  },
+  {
+   "start": 23.32,
+   "end": 24.72,
+   "text": "aur chamak alag",
+   "words": [
+    {
+     "start": 23.32,
+     "end": 23.62,
+     "text": "aur"
+    },
+    {
+     "start": 23.62,
+     "end": 24.14,
+     "text": "chamak",
+     "big": true
+    },
+    {
+     "start": 24.14,
+     "end": 24.72,
+     "text": "alag"
+    }
+   ]
+  },
+  {
+   "start": 24.72,
+   "end": 26.64,
+   "text": "bade dil se paalte hain Haris bhai",
+   "words": [
+    {
+     "start": 24.72,
+     "end": 25.2,
+     "text": "bade"
+    },
+    {
+     "start": 25.2,
+     "end": 25.36,
+     "text": "dil"
+    },
+    {
+     "start": 25.36,
+     "end": 25.52,
+     "text": "se"
+    },
+    {
+     "start": 25.52,
+     "end": 25.9,
+     "text": "paalte hain"
+    },
+    {
+     "start": 25.9,
+     "end": 26.14,
+     "text": "Haris",
+     "big": true
+    },
+    {
+     "start": 26.14,
+     "end": 26.64,
+     "text": "bhai"
+    }
+   ]
+  },
+  {
+   "start": 26.64,
+   "end": 27.56,
+   "text": "aap ki kya raaye hai?",
+   "words": [
+    {
+     "start": 26.64,
+     "end": 26.84,
+     "text": "aap"
+    },
+    {
+     "start": 26.84,
+     "end": 27.0,
+     "text": "ki"
+    },
+    {
+     "start": 27.0,
+     "end": 27.16,
+     "text": "kya",
+     "big": true
+    },
+    {
+     "start": 27.16,
+     "end": 27.34,
+     "text": "raaye"
+    },
+    {
+     "start": 27.34,
+     "end": 27.56,
+     "text": "hai?"
+    }
+   ]
+  },
+  {
+   "start": 27.56,
+   "end": 28.6,
+   "text": "comment mein batao",
+   "words": [
+    {
+     "start": 27.56,
+     "end": 27.84,
+     "text": "comment"
+    },
+    {
+     "start": 27.84,
+     "end": 27.92,
+     "text": "mein"
+    },
+    {
+     "start": 27.92,
+     "end": 28.2,
+     "text": "batao",
+     "big": true
+    }
+   ]
+  }
+ ]
+}
