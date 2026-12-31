@@ -52,6 +52,10 @@ edited video inside rounded window(s) with label pills (from his IG reference).
 **NEXT VIDEO CAPTIONS (owner 2026-11-19):** use `"style": "glow-stack"` (small white caps line + big glowing
 yellow Bebas hero words, words clearing from blur), styles/glow-stack/style.md.
 
+**Urdu captions (owner 2026-12-31, wazan-rate):** the whole line sits in ONE strip (one line, one font, Noori on navy), the
+spoken word only turns yellow. No words popping in one by one, no mixed fonts or separate boxes ("ajeeb"). Hook heading in
+the **Aslam** font. Example: `Export/wazan-rate/mograph.html`.
+
 **"PLAIN VIDEO" (owner 2026-11-18):** when the owner says plain video, make it captions-only in the
 `"style": "plain-captions"` (styles/plain-captions/style.md: white caps + red script word typing in,
 from the owner's viral CapCut reel), with good SFX, in ultra 4K.

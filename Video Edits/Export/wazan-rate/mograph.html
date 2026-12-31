@@ -4,10 +4,9 @@
 .ur{font-family:"Jameel Noori Nastaleeq";direction:rtl;white-space:nowrap}
 .lz{font-family:"Lalezar";direction:rtl;white-space:nowrap}
 .an{font-family:"Anton";white-space:nowrap}
-.cap{position:absolute;left:60px;width:920px;text-align:center;direction:rtl;white-space:nowrap;font-family:"Jameel Noori Nastaleeq";
- font-size:116px;line-height:1.35;-webkit-text-stroke:1.5px #fff;text-shadow:0 3px 4px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.75),0 0 40px rgba(0,0,0,.7)}
-.cap span{display:inline-block;margin:0 9px}
-.cap .k{-webkit-text-stroke:0;font-family:"Lalezar";background:#FFD400;color:#0E1F66;text-shadow:none;border-radius:20px;line-height:1;padding:17px 24px 9px;font-size:98px;margin:0 12px;box-shadow:0 12px 26px rgba(0,0,0,.35);vertical-align:middle}
+.cap{box-sizing:border-box;height:150px;padding:0 44px;border-radius:26px;background:rgba(14,31,102,.94);box-shadow:0 12px 26px rgba(0,0,0,.35);
+ display:flex;align-items:center;gap:20px;direction:rtl;white-space:nowrap;font-family:"Jameel Noori Nastaleeq";font-size:100px;line-height:150px}
+.cap span{display:block;margin-top:-12px;-webkit-text-stroke:.6px currentColor}
 </style><div id="s"></div>
 <script>
 const GOLD="#FFD400",NAVY="#0E1F66",RED="#D9101E",INK="#101521",WARM="#FFF9EC";
@@ -24,32 +23,34 @@ const SH="filter:drop-shadow(0 16px 26px rgba(0,0,0,.42));";
 // life of a graphic: pops in at a, leaves at b
 const life=(t,a,b,din=.34,dout=.18)=>({i:back(p(t,a,din)),o:1-inn(p(t,b-dout,dout)),on:t>=a&&t<b});
 
-/* ---- captions, word by word from the voice ---- */
-// [from,to,y,lines] ; word = [text,time,key?]
+/* ---- captions: one strip, one line, one font; the spoken word turns yellow ---- */
+// [from,to,[[word,time],...]]
 const CAPS=[
- [0,2.3,1205,[[["منڈی",0],["میں",.3],["سب",.46],["سے",.78],["پہلے",.84]],[["کون",1.06],["سا",1.2],["جانور",1.44,1],["بکتا",1.64],["ہے؟",1.9]]]],
- [2.42,3.42,1240,[[["جو",2.45],["بھرا ہوا",2.62,1],["ہو!",3.12]]]],
- [3.45,5.1,1235,[[["عید",3.5],["میں",3.8],["چند",3.92,1],["مہینے",4.2,1]],[["رہ",4.56],["گئے",4.7],["ہیں",4.8],["بھائی",4.88]]]],
- [5.1,6.28,1235,[[["ابھی",5.12],["سے",5.5],["تیاری",5.62,1],["کرو!",6.02]]]],
- [8.28,9.62,1235,[[["سی",8.35],["سولہ",8.7],["بائی پاس فیٹ",9.02,1]]]],
- [9.62,10.62,1235,[[["جانور",9.7],["میں",10.1],["طاقت!",10.2,1]]]],
- [11.32,12.56,1235,[[["جو",11.4],["کھائے،",11.7],["وہ",11.95]],[["جسم",12.02,1],["کو",12.22],["لگے!",12.34]]]],
- [13.5,14.6,1235,[[["مضبوط",13.6],["ڈھانچہ",14.1,1]]]],
- [14.6,15.86,1235,[[["تبھی",14.62],["تو",14.95],["چڑھے",15.03],["گا",15.22],["گوشت!",15.38,1]]]],
- [17.12,18.2,1235,[[["کھال",17.25],["چمکدار",17.5,1]]]],
- [18.2,19.28,1235,[[["جانور",18.24],["ہٹا کٹا!",18.62,2]]]],
- [19.6,20.88,1235,[[["بس",19.62],["چارہ دانہ",19.85,1],["پورا",20.38],["دو",20.62]]]],
- [20.88,22.32,1235,[[["اور",20.9],["ساتھ",21.02],["میں",21.36],["ہیوی گولڈ!",21.52,1]]]],
- [22.4,23.82,1235,[[["وزن",22.6,1],["ہے",22.98],["تو",23.1],["ریٹ",23.36,1],["ہے!",23.66]]]],
- [24.78,99,1235,[[["دودھ",24.86],["بھی،",25.1],["گوشت بھی!",25.36,1]]]],
+ [0,1.04,[["منڈی",0],["میں",.3],["سب",.46],["سے",.78],["پہلے",.84]]],
+ [1.04,2.34,[["کون",1.06],["سا",1.32],["جانور",1.44],["بکتا",1.64],["ہے؟",1.96]]],
+ [2.4,3.44,[["جو",2.5],["بھرا",2.72],["ہوا",2.92],["ہو!",3.12]]],
+ [3.46,4.54,[["عید",3.5],["میں",3.82],["چند",3.92],["مہینے",4.28]]],
+ [4.54,5.12,[["رہ",4.56],["گئے",4.7],["ہیں",4.82],["بھائی،",4.9]]],
+ [5.12,6.28,[["ابھی",5.14],["سے",5.56],["تیاری",5.64],["کرو!",6.04]]],
+ [6.32,7.44,[["ہیوی",6.4],["گولڈ",7.1]]],
+ [7.44,8.28,[["فائیو",7.5],["اِن",7.94],["ون",8.04]]],
+ [8.3,9.62,[["سی",8.35],["سولہ",8.8],["بائی",9.04],["پاس",9.24],["فیٹ",9.38]]],
+ [9.62,10.66,[["جانور",9.7],["میں",10.16],["طاقت",10.22]]],
+ [11.36,12.58,[["جو",11.42],["کھائے،",11.78],["وہ",11.98],["جسم",12.04],["کو",12.24],["لگے!",12.36]]],
+ [13.52,14.56,[["مضبوط",13.6],["ڈھانچہ،",14.16]]],
+ [14.56,15.84,[["تبھی",14.6],["تو",14.98],["چڑھے",15.04],["گا",15.26],["گوشت!",15.44]]],
+ [17.14,18.14,[["کھال",17.25],["چمکدار،",17.54]]],
+ [18.14,19.3,[["جانور",18.2],["ہٹا",18.64],["کٹا!",18.94]]],
+ [19.6,20.88,[["بس",19.66],["چارہ",19.92],["دانہ",20.22],["پورا",20.42],["دو،",20.66]]],
+ [20.88,22.34,[["اور",20.9],["ساتھ",21.04],["میں",21.42],["ہیوی",21.52],["گولڈ!",22.04]]],
+ [22.38,23.84,[["وزن",22.6],["ہے",23],["تو",23.12],["ریٹ",23.42],["ہے!",23.7]]],
+ [23.88,24.76,[["ہیوی",24.2],["گولڈ،",24.4]]],
+ [24.76,99,[["دودھ",24.86],["بھی،",25.1],["گوشت",25.4],["بھی!",25.7]]],
 ];
-function caps(t){let h="";
- for(const[a,b,y,ls]of CAPS){if(t<a||t>=b)continue;const o=1-p(t,b-.1,.1);
-  const bag=a===20.88||a===24.78,bw=out(p(t,a,.18));if(bag)h+=box(66,y-64,862,150,`background:${NAVY};border-radius:30px;opacity:${o};transform:scaleX(${bw});box-shadow:0 16px 30px rgba(0,0,0,.35)`);
-  h+=`<div class="cap" style="left:37px;top:${y-(ls.length-1)*84-70}px;opacity:${o}">`+ls.map(l=>`<div>`+l.map(([w,s,k])=>{
-   const q=p(t,s-.04,k===2?.2:.18),e=back(q),sc=k===2?lerp(2.2,1,out(q)):lerp(.72,1,e);
-   return`<span class="${k?"k":""}" style="opacity:${a===0&&t<.02&&!s?1:cl(q*2.5)};transform:translateY(${(1-out(q))*26}px) scale(${sc}) rotate(${k===2?-3:0}deg)">${w}</span>`}).join("")+`</div>`).join("")+`</div>`}
- return h}
+function caps(t){for(const[a,b,w]of CAPS){if(t<a||t>=b)continue;let k=0;w.forEach((x,i)=>{if(t>=x[1])k=i});
+ const q=a===0?1:out(p(t,a,.12));
+ return`<div class="a" style="left:37px;width:920px;top:1190px;display:flex;justify-content:center;opacity:${q}"><div class="cap">${w.map((x,i)=>`<span style="color:${i===k?GOLD:"#fff"}">${x[0]}</span>`).join("")}</div></div>`}
+ return""}
 
 /* ---- 1 hook: two plates, top one small ---- */
 function hook(t){if(t>=2.36)return"";const o=inn(p(t,2.12,.24)),k=1+.035*Math.exp(-t*7)*Math.cos(t*30);
@@ -57,7 +58,7 @@ function hook(t){if(t>=2.36)return"";const o=inn(p(t,2.12,.24)),k=1+.035*Math.ex
  return`<div class="a" style="left:0;top:0;width:1080px;height:1920px;transform:translateY(${-o*620}px)">`+
  box(223,238,548,122,`background:${GOLD};border-radius:22px 22px 0 0;display:flex;align-items:center;justify-content:center;${SH}`,`<span class="ur" style="color:${NAVY};font-size:66px;line-height:1.3;margin-top:-6px">قربانی والے جانوروں کا</span>`)+
  box(66,352,862,236,`background:${RED};border-radius:30px;overflow:hidden;transform:scale(${k});display:flex;align-items:center;justify-content:center;box-shadow:0 22px 44px rgba(0,0,0,.4)`,
-  `<div class="a" style="left:${sweep}px;top:-40px;width:120px;height:320px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.34),transparent);transform:skewX(-18deg)"></div><span class="lz" style="font-size:131px;line-height:1;padding-top:26px;position:relative">وزن ہے تو ریٹ ہے!</span>`)+`</div>`}
+  `<div class="a" style="left:${sweep}px;top:-40px;width:120px;height:320px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.34),transparent);transform:skewX(-18deg)"></div><span style="font-family:Aslam;direction:rtl;white-space:nowrap;font-size:113px;word-spacing:12px;line-height:1;position:relative;top:-14px">وزن ہے تو ریٹ ہے</span>`)+`</div>`}
 
 /* ---- 2 scan of the full animal ---- */
 function scan(t){const L=life(t,2.36,3.46);if(!L.on)return"";const g=lerp(1.35,1,out(p(t,2.36,.35)));
@@ -121,7 +122,7 @@ function yeast(t){const L=life(t,10.68,12.6);if(!L.on)return"";
  plate(t,10.78,12.6,"ییسٹ","YEAST",130,1180-60,11.36)}
 // name plate for an ingredient, bottom centre until the caption starts
 function plate(t,a,b,ur,en,x,y,till){if(t<a||t>=till)return"";const q=back(p(t,a,.28)),o=1-p(t,till-.1,.1);
- return`<div class="a" style="left:60px;width:920px;top:1150px;display:flex;justify-content:center;opacity:${o};transform:scale(${lerp(.6,1,q)})"><div style="display:flex;align-items:center;gap:26px;background:${NAVY};border-radius:26px;padding:16px 36px;box-shadow:0 16px 32px rgba(0,0,0,.4)"><span class="an" style="color:${GOLD};font-size:78px;line-height:1.35">${en}</span><span class="lz" style="font-size:92px;line-height:1;padding-top:14px">${ur}</span></div></div>`}
+ return`<div class="a" style="left:37px;width:920px;top:1183px;display:flex;justify-content:center;opacity:${o};transform:scale(${lerp(.6,1,q)})"><div style="display:flex;align-items:center;gap:26px;background:${NAVY};border-radius:26px;padding:16px 36px;box-shadow:0 16px 32px rgba(0,0,0,.4)"><span class="an" style="color:${GOLD};font-size:78px;line-height:1.35">${en}</span><span class="lz" style="font-size:92px;line-height:1;padding-top:14px">${ur}</span></div></div>`}
 
 /* ---- 7 DCP: Ca + P lock into a bone, then growth chevrons ---- */
 function dcp(t){if(t<12.62||t>=15.86)return"";const o=1-inn(p(t,14.52,.18)),hit=13.12;
@@ -143,12 +144,12 @@ function orbit(t){const L=life(t,15.86,17.14);if(!L.on)return"";const cols=["#7D
  ring(560,430,120,-8,7,1,1,15.88);ring(960,430,120,8,7,-1,0,16.45);it.sort((a,b)=>a[0]-b[0]);
  const line=(cy,tilt,s0)=>`<ellipse cx="520" cy="${cy}" rx="430" ry="120" transform="rotate(${tilt} 520 ${cy})" fill="none" stroke="${GOLD}" stroke-width="7" stroke-dasharray="1500" stroke-dashoffset="${1500*(1-out(p(t,s0,.4)))}" pathLength="1500" clip-path="none"/>`;
  return svg(`<g opacity="${L.o}" style="filter:drop-shadow(0 10px 14px rgba(0,0,0,.35))">${it.map(x=>x[1]).join("")}</g>`)+
- `<div class="a" style="inset:0;opacity:${L.o}">`+[["وٹامنز","VITAMINS",15.92,"#7B3FA0"],["منرلز","MINERALS",16.62,RED]].map(([u,e,s,c],i)=>`<div class="a" style="left:60px;width:920px;top:${1110+i*132}px;display:flex;justify-content:center;opacity:${cl(p(t,s,.08))};transform:translateX(${(1-out(p(t,s,.24)))*(i?500:-500)}px)"><div style="display:flex;align-items:center;justify-content:center;gap:24px;width:560px;background:${c};border-radius:24px;padding:8px 0;box-shadow:0 14px 28px rgba(0,0,0,.35)"><span class="an" style="font-size:66px;line-height:1.4">${e}</span><span class="lz" style="font-size:84px;line-height:1;padding-top:12px;color:${GOLD}">${u}</span></div></div>`).join("")+`</div>`}
+ `<div class="a" style="inset:0;opacity:${L.o}">`+[["وٹامنز","VITAMINS",15.92,"#7B3FA0"],["منرلز","MINERALS",16.62,RED]].map(([u,e,s,c],i)=>`<div class="a" style="left:60px;width:920px;top:${1076+i*132}px;display:flex;justify-content:center;opacity:${cl(p(t,s,.08))};transform:translateX(${(1-out(p(t,s,.24)))*(i?500:-500)}px)"><div style="display:flex;align-items:center;justify-content:center;gap:24px;width:560px;background:${c};border-radius:24px;padding:8px 0;box-shadow:0 14px 28px rgba(0,0,0,.35)"><span class="an" style="font-size:66px;line-height:1.4">${e}</span><span class="lz" style="font-size:84px;line-height:1;padding-top:12px;color:${GOLD}">${u}</span></div></div>`).join("")+`</div>`}
 
 /* ---- 9 coat shine, then burst ---- */
 function shine(t){if(t<17.14||t>=19.3)return"";const x=lerp(-700,1300,io(p(t,17.45,.75)));let h=box(x,-200,340,2400,`background:linear-gradient(90deg,transparent,rgba(255,246,205,.62),transparent);transform:rotate(18deg);opacity:${p(t,17.45,.1)*(1-p(t,18.1,.12))}`);
  let s="";[[150,560,64],[330,820,46],[90,880,40],[470,640,52],[250,430,38],[560,900,34]].forEach(([a,b,r],i)=>{const q=p(t,17.6+i*.09,.6),k=Math.sin(Math.PI*q)*r;if(k>.5)s+=`<path transform="translate(${a} ${b}) rotate(${q*70})" d="M0 ${-k}Q${k*.12} ${-k*.12} ${k} 0Q${k*.12} ${k*.12} 0 ${k}Q${-k*.12} ${k*.12} ${-k} 0Q${-k*.12} ${-k*.12} 0 ${-k}Z" fill="#FFF3B0"/>`});
- if(t>18.7){for(let i=0;i<22;i++){const q=p(t,18.72,.45),a=i*360/22,[x,y]=pt(455,1235,200+330*out(q),a),[u,v]=pt(455,1235,200+330*out(q)+130*(1-q),a);s+=`<path d="M${x} ${y}L${u} ${v}" stroke="${GOLD}" stroke-width="15" stroke-linecap="round" opacity="${1-q}"/>`}}
+ if(t>18.7){for(let i=0;i<22;i++){const q=p(t,18.72,.45),a=i*360/22,[x,y]=pt(497,1265,330+240*out(q),a),[u,v]=pt(497,1265,330+240*out(q)+130*(1-q),a);s+=`<path d="M${x} ${y}L${u} ${v}" stroke="${GOLD}" stroke-width="15" stroke-linecap="round" opacity="${1-q}"/>`}}
  return h+svg(`<g style="filter:drop-shadow(0 0 14px rgba(255,220,90,.9))">${s}</g>`)}
 
 /* ---- 10 feeding list, the bag is the last tick ---- */
