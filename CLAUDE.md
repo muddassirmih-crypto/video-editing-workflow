@@ -56,6 +56,9 @@ yellow Bebas hero words, words clearing from blur), styles/glow-stack/style.md.
 spoken word only turns yellow. No words popping in one by one, no mixed fonts or separate boxes ("ajeeb"). Hook heading in
 the **Aslam** font. Example: `Export/wazan-rate/mograph.html`.
 
+**Product tag (owner 2026-12-31):** when the picture shows animals, keep the product bag (cutout only, NO name text) right beside
+the caption strip so it is always clear which product the video is about.
+
 **"PLAIN VIDEO" (owner 2026-11-18):** when the owner says plain video, make it captions-only in the
 `"style": "plain-captions"` (styles/plain-captions/style.md: white caps + red script word typing in,
 from the owner's viral CapCut reel), with good SFX, in ultra 4K.
@@ -94,8 +97,7 @@ from the owner's viral CapCut reel), with good SFX, in ultra 4K.
 - For product reels the owner likes the **brand-cards** look (styles/brand-cards): framed
   footage + full-frame brand cards with the product cutout, stats and contact card.
 
-The owner writes in Urdu (sometimes English or Roman Urdu). Reply in the language
-they used. Keep replies short and non-technical; they are a video creator, not a
+The owner writes in Urdu, Hindi script, Roman Urdu or English. **Always reply in Roman Urdu** (owner 2026-12-31). Keep replies short and non-technical; they are a video creator, not a
 programmer. Never ask them to run commands.
 
 ## Folders

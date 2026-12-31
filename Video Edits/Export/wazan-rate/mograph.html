@@ -4,8 +4,8 @@
 .ur{font-family:"Jameel Noori Nastaleeq";direction:rtl;white-space:nowrap}
 .lz{font-family:"Lalezar";direction:rtl;white-space:nowrap}
 .an{font-family:"Anton";white-space:nowrap}
-.cap{box-sizing:border-box;height:150px;padding:0 44px;border-radius:26px;background:rgba(14,31,102,.94);box-shadow:0 12px 26px rgba(0,0,0,.35);
- display:flex;align-items:center;gap:20px;direction:rtl;white-space:nowrap;font-family:"Jameel Noori Nastaleeq";font-size:100px;line-height:150px}
+.cap{box-sizing:border-box;height:150px;padding:0 34px;border-radius:26px;background:rgba(14,31,102,.94);box-shadow:0 12px 26px rgba(0,0,0,.35);
+ display:flex;align-items:center;gap:17px;direction:rtl;white-space:nowrap;font-family:"Jameel Noori Nastaleeq";font-size:94px;line-height:150px}
 .cap span{display:block;margin-top:-12px;-webkit-text-stroke:.6px currentColor}
 </style><div id="s"></div>
 <script>
@@ -49,7 +49,7 @@ const CAPS=[
 ];
 function caps(t){for(const[a,b,w]of CAPS){if(t<a||t>=b)continue;let k=0;w.forEach((x,i)=>{if(t>=x[1])k=i});
  const q=a===0?1:out(p(t,a,.12));
- return`<div class="a" style="left:37px;width:920px;top:1190px;display:flex;justify-content:center;opacity:${q}"><div class="cap">${w.map((x,i)=>`<span style="color:${i===k?GOLD:"#fff"}">${x[0]}</span>`).join("")}</div></div>`}
+ return`<div class="a" style="${capX(t)};top:1190px;display:flex;justify-content:center;opacity:${q}"><div class="cap">${w.map((x,i)=>`<span style="color:${i===k?GOLD:"#fff"}">${x[0]}</span>`).join("")}</div></div>`}
  return""}
 
 /* ---- 1 hook: two plates, top one small ---- */
@@ -122,7 +122,7 @@ function yeast(t){const L=life(t,10.68,12.6);if(!L.on)return"";
  plate(t,10.78,12.6,"ییسٹ","YEAST",130,1180-60,11.36)}
 // name plate for an ingredient, bottom centre until the caption starts
 function plate(t,a,b,ur,en,x,y,till){if(t<a||t>=till)return"";const q=back(p(t,a,.28)),o=1-p(t,till-.1,.1);
- return`<div class="a" style="left:37px;width:920px;top:1183px;display:flex;justify-content:center;opacity:${o};transform:scale(${lerp(.6,1,q)})"><div style="display:flex;align-items:center;gap:26px;background:${NAVY};border-radius:26px;padding:16px 36px;box-shadow:0 16px 32px rgba(0,0,0,.4)"><span class="an" style="color:${GOLD};font-size:78px;line-height:1.35">${en}</span><span class="lz" style="font-size:92px;line-height:1;padding-top:14px">${ur}</span></div></div>`}
+ return`<div class="a" style="${capX(t)};top:1183px;display:flex;justify-content:center;opacity:${o};transform:scale(${lerp(.6,1,q)})"><div style="display:flex;align-items:center;gap:26px;background:${NAVY};border-radius:26px;padding:16px 36px;box-shadow:0 16px 32px rgba(0,0,0,.4)"><span class="an" style="color:${GOLD};font-size:78px;line-height:1.35">${en}</span><span class="lz" style="font-size:92px;line-height:1;padding-top:14px">${ur}</span></div></div>`}
 
 /* ---- 7 DCP: Ca + P lock into a bone, then growth chevrons ---- */
 function dcp(t){if(t<12.62||t>=15.86)return"";const o=1-inn(p(t,14.52,.18)),hit=13.12;
@@ -178,5 +178,10 @@ function end(t){if(t<23.86)return"";const q=out(p(t,23.86,.3));
  const title="HEAVY GOLD".split("").map((c,i)=>{const z=p(t,24.02+i*.035,.24);return`<span style="display:inline-block;min-width:${c===" "?38:0}px;opacity:${cl(z*3)};transform:translateY(${(1-back(z))*90}px);color:${i>5?GOLD:"#fff"}">${c}</span>`}).join("");
  const x=lerp(-300,1100,io(p(t,25.5,.6)));
  return box(66,232,862,236,`background:${NAVY};border-radius:34px;overflow:hidden;transform:scaleX(${lerp(.1,1,q)});box-shadow:0 22px 44px rgba(0,0,0,.35)`,`<div class="a an" style="left:0;top:0;width:862px;text-align:center;font-size:160px;line-height:236px;letter-spacing:2px">${title}</div><div class="a" style="left:${x}px;top:-40px;width:130px;height:320px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg)"></div>`)}
-window.draw=t=>{document.getElementById("s").innerHTML=hook(t)+scan(t)+cal(t)+five(t)+gauge(t)+yeast(t)+dcp(t)+orbit(t)+shine(t)+list(t)+rate(t)+end(t)+caps(t)};
+/* ---- the bag beside the caption on the animal shots, so it is always clear which product this is ---- */
+const TAG=[[-1,6.3],[8.3,15.8],[17.1,20.86],[22.36,23.86]], tagAt=t=>TAG.find(([a,b])=>t>=a&&t<b);
+const capX=t=>tagAt(t)?"left:222px;width:710px":"left:37px;width:920px";
+function tagBag(t){const w=tagAt(t);if(!w)return"";const q=w[0]<0?1:back(p(t,w[0],.3));
+ return`<img class="a" src="${ASSET("heavy-gold-bag-cutout.png")}" style="left:52px;top:1136px;width:172px;height:256px;transform:translateX(${(1-q)*-300}px) translateY(${Math.sin(t*2.2)*4}px);filter:drop-shadow(0 12px 16px rgba(0,0,0,.55))">`}
+window.draw=t=>{document.getElementById("s").innerHTML=hook(t)+scan(t)+cal(t)+five(t)+gauge(t)+yeast(t)+dcp(t)+orbit(t)+shine(t)+list(t)+rate(t)+end(t)+caps(t)+tagBag(t)};
 </script>
