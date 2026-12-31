@@ -19,6 +19,10 @@ fs.writeFileSync(out+'/inv1.png',Buffer.from((await p.getAttribute('#shot','src'
 await p.click('#send');ok('share '+await p.evaluate(()=>window.__saved),await p.evaluate(()=>!!window.__saved));
 await p.click('[data-a=edit]');await p.fill('#d-delivery','');await p.click('#save');await p.waitForSelector('#send:not([disabled])');
 ok('edit keeps number',await p.evaluate(()=>{const x=Object.keys(__M).filter(k=>k.startsWith('bills/'));return x.length===1&&__M[x[0]].no===1&&__M[x[0]].total===22000}));
+const paid=()=>p.evaluate(()=>__M[Object.keys(__M).find(k=>k.startsWith('bills/'))].paid);
+ok('unpaid by default',await paid()==='');await p.click('[data-a=mark]');await p.waitForSelector('#send:not([disabled])');ok('marked paid '+await paid(),!!await paid());await p.waitForTimeout(300);await p.screenshot({path:out+'/s8.png'});
+fs.writeFileSync(out+'/inv3.png',Buffer.from((await p.getAttribute('#shot','src')).split(',')[1],'base64'));
+await p.click('[data-a=edit]');await p.fill('#d-delivery','700');await p.screenshot({path:out+'/s9.png'});await p.click('#save');await p.waitForSelector('#send:not([disabled])');ok('edit keeps paid',!!await paid());await p.click('[data-a=mark]');await p.waitForTimeout(300);ok('unmark',await paid()==='');await p.click('[data-a=edit]');await p.fill('#d-delivery','');await p.click('[data-a=paid]');await p.click('#save');await p.waitForSelector('#send:not([disabled])');ok('paid from form',!!await paid());
 await p.click('[data-a=close]');
 await p.click('nav [data-v=rates]');await p.fill('#p-a','6500');await p.press('#p-a','Tab');await p.waitForTimeout(400);ok('rate saved',await p.evaluate(()=>__M['products/a'].rate===6500));await p.screenshot({path:out+'/s3.png'});
 ok('old bill unchanged',await p.evaluate(()=>__M[Object.keys(__M).find(k=>k.startsWith('bills/'))].total===22000));
