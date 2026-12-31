@@ -61,6 +61,10 @@ from the owner's viral CapCut reel), with good SFX, in ultra 4K.
   Never guess unclear words; mark them `_` with a note and ask.
 - Voice-over scripts (owner, 2026-12-31): ALWAYS in Urdu script inside one copy-paste block (he pastes it into
   Google AI Studio); everything else in the reply in Roman Urdu.
+- **Urdu text (owner, 2026-12-31, overrides older caption/heading notes):** captions at the bottom in URDU script,
+  Jameel Noori Nastaleeq ONLY, always on a strip (patti); heading, strip and text colours come from THIS product's
+  pack, high contrast (Heavy Gold bag = royal blue, sky blue, lime green, white, yellow sticker). Motion graphics like his
+  Ivermectin SG reel: HTML timeline, example `Video Edits/Export/heavy-gold-khurli/motion/`.
 - Keep replies short: the owner works on a phone with limited usage. Do the work, show the
   result, ask only what is needed. When they say "final de do", deliver the final.
 - No click/tick sound on every caption line (annoying). Use the soft `swish` on big words only.

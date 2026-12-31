@@ -1,9 +1,13 @@
 # Brief: heavy-gold-khurli
 
 TikTok 9:16, ~30 s, Heavy Gold. Style: urdu-hook. Voice: AI-generated Urdu audio sent by the owner.
-Waiting for: audio, Heavy Gold video, animal clips (open on a khurli-licking / wanda-eating clip).
+Files: bags.mov (464x832, no speech, noise only), pin.it/4fEsTydJw = herd grazing, pin.it/44RB0mQGw = white bull running.
+Owner: herd clip on the "khurli chaat kar" line; white bull on "bade naami giraami farmer"; Heavy Gold visible; strong
+motion graphics like Ivermectin SG; Hepta Sef (Kamran Qayyum) video = caption reference only, never use its footage/name.
+Heading colours: from the bag (white + royal blue plates), replaces white on red.
+WAITING FOR: voice audio (then real word times -> motion/words.json) and the owner's OK on storyboard/overview.jpg.
 
-**Frame 1 heading (owner chose no. 1), white on red:** کھرلی چاٹ کر صاف! / ونڈا چھوڑتا ہی نہیں
+**Frame 1 heading (owner chose no. 1):** کھرلی چاٹ کر صاف! / ونڈا چھوڑتا ہی نہیں
 
 ## Script (sent 2026-12-31; owner has not objected, he may trim the last line)
 جانور کھرلی چاٹ کر صاف کر دیتا ہے بھائی!
