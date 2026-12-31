@@ -1,40 +1,30 @@
-"""Writes timing.js for index.html (run from the repo root).
-No voice yet: word times are ESTIMATED. When voice.wav arrives, put its real word times in words.json
-as [[start,end], ...] (one per word below, same order) and run again: every cut and graphic follows."""
+"""Writes timing.js for index.html (run from the repo root). Real word start times from voice.m4a (Whisper medium +
+silence edges). word@start, *word* = highlighted, last number = end of the line. The recording is cut off after
+"cheez", so the voice stops at 28.1 s and the last line is on-screen text with an impact."""
 import json
 from pathlib import Path
-H=Path(__file__).parent
-LINES="""جانور کھرلی چاٹ کر
-صاف کر دیتا ہے بھائی!|
-ونڈا چھوڑتا ہی نہیں!|
-یہ ہم *نہیں*،
-*فارمر* خود آ کر بتاتے ہیں|
-ونڈا *کھینچ* کے اٹھائے گا،
-تو *طاقت* بھی آئے گی|
-ڈی سی پی اِس میں
-*جاپان* والا ڈالا ہوا ہے،
-*ہڈیاں* مضبوط کرے گا|
-بائی پاس فیٹ ہے، *ییسٹ* ہے،
-لیول کا *منرل* مکسچر ہے بھائی!|
-یہی وجہ ہے کہ
-*چار* بیگ جا رہے ہیں
-*ہیوی* *گولڈ* کے|
-ہمارے بہت *پرانے* کسٹمر ہیں،
-بڑے *نامی* *گرامی* فارمر ہیں|
-*پرانا* کسٹمر واپس آئے
-تو سمجھ جاؤ
-چیز لیول کی ہے!|""".split("\n")
-f=H/"words.json"; real=json.loads(f.read_text()) if f.exists() else None
-t=.15; caps=[]; k=0
-for L in LINES:
-    c=[]
-    for w in L.rstrip("|").split():
-        d=.13+.052*len(w.strip("*،!"))
-        if real: s,e=real[k]
-        else: s,e=t,t+d
-        k+=1; t=e; c.append([w.replace("*",""),round(s,2),int("*" in w)])
-    caps.append(dict(w=c,end=round(t,2)))
-    t+=.38 if L.endswith("|") else .06
-dur=round(t+1.0,2)
-(H/"timing.js").write_text(f"const L={json.dumps(caps,ensure_ascii=False)},DUR={dur},ESTIMATED={'false' if real else 'true'};\n")
-print("words",k,"duration",dur); [print(i,c['w'][0][1],c['end'],' '.join(w[0] for w in c['w'])) for i,c in enumerate(caps)]
+LINES="""جانور@0.05 کھرلی@0.8 چاٹ@1.43 کر@1.88 2.1
+صاف@2.1 کر@2.42 دیتا@2.62 ہے@2.84 بھائی!@2.96 3.5
+ونڈا@3.56 چھوڑتا@3.92 ہی@4.36 نہیں!@4.44 4.6
+یہ@5.01 ہم@5.36 *نہیں*،@5.56 5.8
+*فارمر*@6.09 خود@6.66 بتاتے@7.02 ہیں@7.46 7.6
+ونڈا@8.14 *کھینچ*@8.73 کے@9.11 اٹھائے@9.21 گا،@9.57 9.8
+تو@9.95 *طاقت*@10.08 بھی@10.37 آئے@10.51 گی@10.77 11.1
+ڈی@11.21 سی@11.45 پی@11.7 اِس@11.93 میں@12.01 12.2
+*جاپان*@12.21 والا@12.65 ڈالا@12.85 ہوا@13.1 ہے،@13.2 13.3
+*ہڈیاں*@13.59 مضبوط@14.14 کرے@14.48 گا@14.7 14.85
+بائی@15.16 پاس@15.55 فیٹ@15.76 ہے،@16.0 *ییسٹ*@16.45 ہے،@16.9 17.15
+لیول@17.32 کا@17.72 *منرل*@17.92 مکسچر@18.24 ہے@18.5 بھائی!@18.6 18.9
+اور@19.3 بھائی@19.6 19.95
+*چار*@20.0 بیگ@20.42 جا@20.66 رہے@20.9 ہیں@21.0 21.2
+*ہیوی*@21.25 *گولڈ*@21.64 کے@22.03 22.2
+ہمارے@22.53 بہت@22.88 *پرانے*@23.18 کسٹمر@23.54 ہیں،@23.8 23.92
+بڑے@24.15 *نامی*@24.6 *گرامی*@24.96 فارمر@25.25 ہیں@25.5 25.6
+جب@25.91 کسٹمر@26.24 *واپس*@26.7 آئے@27.12 27.4
+تو@27.4 سمجھ@27.56 جاؤ...@27.85 28.05
+چیز@28.55 لیول@28.55 کی@28.55 ہے!@28.55 28.6""".split("\n")
+caps=[]
+for l in LINES:
+    *ws,end=l.split()
+    caps.append(dict(w=[[w.split("@")[0].replace("*",""),float(w.split("@")[1]),int("*" in w)] for w in ws],end=float(end)))
+(Path(__file__).parent/"timing.js").write_text(f"const L={json.dumps(caps,ensure_ascii=False)},DUR=31.2;\n")

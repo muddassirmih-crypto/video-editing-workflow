@@ -26,7 +26,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#111;font-family:Noor
 <div class="sc" id="s1"><div class="clip" id="a1"></div><div class="shade"></div>
  <div class="plate w c" id="h1" style="top:236px;font-size:124px">کھرلی چاٹ کر صاف!</div>
  <div class="plate c" id="h2" style="top:456px;font-size:146px">ونڈا چھوڑتا <span class="y">ہی نہیں</span></div>
- <img class="box" id="b1" style="width:270px;left:655px;top:1040px"></div>
+ <img class="box" id="b1" style="width:290px;left:640px;top:760px"></div>
 <div class="sc" id="s2"><div class="clip" id="a2"></div><div class="shade"></div>
  <div id="bub" style="left:130px;top:240px;width:740px;height:330px"><svg class="abs" width="740" height="330" viewBox="0 0 740 330" style="filter:drop-shadow(0 14px 22px #0006)"><path d="M40 0H700q40 0 40 40V200q0 40-40 40H250L170 320V240H40Q0 240 0 200V40Q0 0 40 0z" fill="#fff"/><path d="M640 62h54v52q0 40-44 48l-8-18q22-6 24-28h-26zM568 62h54v52q0 40-44 48l-8-18q22-6 24-28h-26z" fill="#8ED01F"/></svg>
  <div class="abs" style="right:205px;top:42px;font-size:118px;line-height:1.5;color:var(--b);white-space:nowrap">فارمر کا فیڈبیک</div></div></div>
@@ -67,9 +67,9 @@ const C=window.CLIPS||{};let pend=[];
 const setClip=(id,t0,t,z=.02,s=1.01,o='50% 50%')=>{let c=C[id];if(!c)return;let n=Math.min(1+Math.floor((t-t0)*30+1e-4),c.n),u=`clips/${id}/${String(n).padStart(4,'0')}.jpg`,im=new Image();im.src=u;pend.push(im.decode());let p=.06*Math.exp(-(t-t0)*9)*(t0>0);$(id).style.backgroundImage=`url(${u})`;$(id).style.transformOrigin=o;$(id).style.transform=`scale(${s+z*(t-t0)+p})`};
 const rings=(s,t)=>document.querySelectorAll('#'+s+' .r').forEach((r,j)=>{let k=((t*.28+j/3)%1),q=420+k*1300;r.style.width=r.style.height=q+'px';r.style.marginLeft=r.style.marginTop=-q/2+'px';r.style.opacity=1-k});
 window.seek=async t=>{pend=[];let n=T.findLastIndex(x=>t>=x),s=ID[n],t0=T[n],u=t-t0;ID.forEach(i=>$(i).style.display=i==s?'block':'none');
- if(s=='s1'){setClip('a1',0,t,.02,1.3,'0% 62%');$('h1').style.transform=`scale(${1+.05*Math.exp(-t*6)})`;let k=t-w(2);$('h2').style.transform=`scale(${1+(k>0?.09*Math.exp(-k*6)*Math.cos(k*9):0)})`;$('b1').style.transform=`rotate(5deg) scale(${1+.02*t})`}
+ if(s=='s1'){setClip('a1',0,t,.02,1.08,'30% 100%');$('h1').style.transform=`scale(${1+.05*Math.exp(-t*6)})`;let k=t-w(2);$('h2').style.transform=`scale(${1+(k>0?.09*Math.exp(-k*6)*Math.cos(k*9):0)})`;$('b1').style.transform=`rotate(5deg) scale(${1+.02*t})`}
  if(s=='s2'){setClip('a2',t0,t);pop('bub',t,w(3,2)-.1);$('bub').style.transformOrigin='22% 100%'}
- if(s=='s3'){setClip('a3',t0,t,.02,1.12,'100% 60%');slide('mt',t,w(5,1),0,-420);let k=.12+.2*out((t-w(5,1)-.3)/.6)+.68*out((t-w(6,1))/.7);$('bar').style.width=k*100+'%';$('bar').style.marginLeft=0;$('bar').style.float='left'}
+ if(s=='s3'){setClip('a3',t0,t,.02,1.28,'25% 100%');slide('mt',t,w(5,1),0,-420);let k=.12+.2*out((t-w(5,1)-.3)/.6)+.68*out((t-w(6,1))/.7);$('bar').style.width=k*100+'%';$('bar').style.marginLeft=0;$('bar').style.float='left'}
  if(s=='s4'){rings('s4',t);pop('n4',t,t0);let m=out((t-cut(10))/.45),b=$('b4'),x=75+m*220,k=back(u/.5);b.style.left=x+'px';b.style.top='500px';b.style.width='490px';b.style.transform=`translateY(${900*(1-k)+6*Math.sin(u*2)}px) rotate(${3*(1-k)}deg)`;let p=$('p4');p.style.left=x-40+'px';p.style.width='570px';p.style.top='1130px';
   let o=1-cl((t-cut(10))/.2);slide('jp',t,w(8)-.05,420,0,4);$('jp').style.opacity*=o;pop('bone',t,w(9)-.05,6*Math.sin((t-w(9))*7)*Math.exp(-(t-w(9))));$('bone').style.opacity*=o;
   pop('i1',t,w(10)-.05,4);pop('i2',t,w(10,4)-.05,-5);pop('i3',t,w(11,2)-.05,-4)}
