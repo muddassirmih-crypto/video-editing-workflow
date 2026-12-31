@@ -59,6 +59,8 @@ from the owner's viral CapCut reel), with good SFX, in ultra 4K.
 **Owner's working rules (learned the hard way):**
 - Confirm caption WORDING with the owner first (Caption Review page), then do the rest.
   Never guess unclear words; mark them `_` with a note and ask.
+- Voice-over scripts (owner, 2026-12-31): ALWAYS in Urdu script inside one copy-paste block (he pastes it into
+  Google AI Studio); everything else in the reply in Roman Urdu.
 - Keep replies short: the owner works on a phone with limited usage. Do the work, show the
   result, ask only what is needed. When they say "final de do", deliver the final.
 - No click/tick sound on every caption line (annoying). Use the soft `swish` on big words only.

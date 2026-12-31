@@ -1,0 +1,22 @@
+# Brief: heavy-gold-khurli
+
+TikTok 9:16, ~30 s, Heavy Gold. Style: urdu-hook. Voice: AI-generated Urdu audio sent by the owner.
+Waiting for: audio, Heavy Gold video, animal clips (open on a khurli-licking / wanda-eating clip).
+
+**Frame 1 heading (owner chose no. 1), white on red:** کھرلی چاٹ کر صاف! / ونڈا چھوڑتا ہی نہیں
+
+## Script (sent 2026-12-31; owner has not objected, he may trim the last line)
+جانور کھرلی چاٹ کر صاف کر دیتا ہے بھائی!
+ونڈا چھوڑتا ہی نہیں!
+یہ ہم نہیں، فارمر خود آ کر بتاتے ہیں۔
+
+ونڈا کھینچ کے اُٹھائے گا، تو طاقت بھی آئے گی۔
+ڈی سی پی اِس میں جاپان والا ڈالا ہوا ہے، ہڈیاں مضبوط کرے گا۔
+بائی پاس فیٹ ہے، ییسٹ ہے،
+لیول کا منرل مکسچر ہے بھائی!
+
+یہی وجہ ہے کہ چار بیگ جا رہے ہیں ہیوی گولڈ کے۔
+ہمارے بہت پرانے کسٹمر ہیں،
+بڑے نامی گرامی فارمر ہیں۔
+
+پرانا کسٹمر واپس آئے... تو سمجھ جاؤ، چیز لیول کی ہے!
