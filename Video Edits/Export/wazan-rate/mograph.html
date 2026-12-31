@@ -44,8 +44,8 @@ const CAPS=[
  [19.6,20.88,[["بس",19.66],["چارہ",19.92],["دانہ",20.22],["پورا",20.42],["دو،",20.66]]],
  [20.88,22.34,[["اور",20.9],["ساتھ",21.04],["میں",21.42],["ہیوی",21.52],["گولڈ!",22.04]]],
  [22.38,23.84,[["وزن",22.6],["ہے",23],["تو",23.12],["ریٹ",23.42],["ہے!",23.7]]],
- [23.88,24.76,[["ہیوی",24.2],["گولڈ،",24.4]]],
- [24.76,99,[["دودھ",24.86],["بھی،",25.1],["گوشت",25.4],["بھی!",25.7]]],
+ [23.88,25.7,[["ہیوی",24.2],["گولڈ،",24.86]]],
+ [25.7,99,[["دودھ",25.78],["بھی،",26.15],["گوشت",26.55],["بھی!",27.0]]],
 ];
 function caps(t){for(const[a,b,w]of CAPS){if(t<a||t>=b)continue;let k=0;w.forEach((x,i)=>{if(t>=x[1])k=i});
  const q=a===0?1:out(p(t,a,.12));
@@ -176,7 +176,7 @@ function rate(t){const L=life(t,22.38,23.84);if(!L.on)return"";const v=io(p(t,22
 /* ---- 12 end card on the real bag ---- */
 function end(t){if(t<23.86)return"";const q=out(p(t,23.86,.3));
  const title="HEAVY GOLD".split("").map((c,i)=>{const z=p(t,24.02+i*.035,.24);return`<span style="display:inline-block;min-width:${c===" "?38:0}px;opacity:${cl(z*3)};transform:translateY(${(1-back(z))*90}px);color:${i>5?GOLD:"#fff"}">${c}</span>`}).join("");
- const x=lerp(-300,1100,io(p(t,25.5,.6)));
+ const x=lerp(-300,1100,io(p(t,26.55,.6)));
  return box(66,232,862,236,`background:${NAVY};border-radius:34px;overflow:hidden;transform:scaleX(${lerp(.1,1,q)});box-shadow:0 22px 44px rgba(0,0,0,.35)`,`<div class="a an" style="left:0;top:0;width:862px;text-align:center;font-size:160px;line-height:236px;letter-spacing:2px">${title}</div><div class="a" style="left:${x}px;top:-40px;width:130px;height:320px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg)"></div>`)}
 /* ---- the bag beside the caption on the animal shots, so it is always clear which product this is ---- */
 const TAG=[[-1,6.3],[8.3,15.8],[17.1,20.86],[22.36,23.86]], tagAt=t=>TAG.find(([a,b])=>t>=a&&t<b);
