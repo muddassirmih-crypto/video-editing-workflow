@@ -1,0 +1,181 @@
+<style>
+#s{position:absolute;inset:0;font-family:"Inter Tight";color:#fff}
+#s .a{position:absolute}
+.ur{font-family:"Jameel Noori Nastaleeq";direction:rtl;white-space:nowrap}
+.lz{font-family:"Lalezar";direction:rtl;white-space:nowrap}
+.an{font-family:"Anton";white-space:nowrap}
+.cap{position:absolute;left:60px;width:920px;text-align:center;direction:rtl;white-space:nowrap;font-family:"Jameel Noori Nastaleeq";
+ font-size:116px;line-height:1.35;-webkit-text-stroke:1.5px #fff;text-shadow:0 3px 4px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.75),0 0 40px rgba(0,0,0,.7)}
+.cap span{display:inline-block;margin:0 9px}
+.cap .k{-webkit-text-stroke:0;font-family:"Lalezar";background:#FFD400;color:#0E1F66;text-shadow:none;border-radius:20px;line-height:1;padding:17px 24px 9px;font-size:98px;margin:0 12px;box-shadow:0 12px 26px rgba(0,0,0,.35);vertical-align:middle}
+</style><div id="s"></div>
+<script>
+const GOLD="#FFD400",NAVY="#0E1F66",RED="#D9101E",INK="#101521",WARM="#FFF9EC";
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,s,d)=>cl((t-s)/d);
+const out=x=>1-Math.pow(1-x,3), inn=x=>x*x*x, io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>x<=0?0:x>=1?1:1+2.4*Math.pow(x-1,3)+1.4*Math.pow(x-1,2);
+const lerp=(a,b,x)=>a+(b-a)*x, rad=d=>d*Math.PI/180;
+const pt=(cx,cy,r,d)=>[cx+r*Math.cos(rad(d)),cy+r*Math.sin(rad(d))];
+const arc=(cx,cy,r,a,b)=>{const[x,y]=pt(cx,cy,r,a),[u,v]=pt(cx,cy,r,b);return`M${x} ${y}A${r} ${r} 0 ${Math.abs(b-a)>180?1:0} ${b>a?1:0} ${u} ${v}`};
+const svg=(x)=>`<svg class="a" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920">${x}</svg>`;
+const box=(x,y,w,h,st,inner="")=>`<div class="a" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${st}">${inner}</div>`;
+const SH="filter:drop-shadow(0 16px 26px rgba(0,0,0,.42));";
+// life of a graphic: pops in at a, leaves at b
+const life=(t,a,b,din=.34,dout=.18)=>({i:back(p(t,a,din)),o:1-inn(p(t,b-dout,dout)),on:t>=a&&t<b});
+
+/* ---- captions, word by word from the voice ---- */
+// [from,to,y,lines] ; word = [text,time,key?]
+const CAPS=[
+ [0,2.3,1205,[[["منڈی",0],["میں",.3],["سب",.46],["سے",.78],["پہلے",.84]],[["کون",1.06],["سا",1.2],["جانور",1.44,1],["بکتا",1.64],["ہے؟",1.9]]]],
+ [2.42,3.42,1240,[[["جو",2.45],["بھرا ہوا",2.62,1],["ہو!",3.12]]]],
+ [3.45,5.1,1235,[[["عید",3.5],["میں",3.8],["چند",3.92,1],["مہینے",4.2,1]],[["رہ",4.56],["گئے",4.7],["ہیں",4.8],["بھائی",4.88]]]],
+ [5.1,6.28,1235,[[["ابھی",5.12],["سے",5.5],["تیاری",5.62,1],["کرو!",6.02]]]],
+ [8.28,9.62,1235,[[["سی",8.35],["سولہ",8.7],["بائی پاس فیٹ",9.02,1]]]],
+ [9.62,10.62,1235,[[["جانور",9.7],["میں",10.1],["طاقت!",10.2,1]]]],
+ [11.32,12.56,1235,[[["جو",11.4],["کھائے،",11.7],["وہ",11.95]],[["جسم",12.02,1],["کو",12.22],["لگے!",12.34]]]],
+ [13.5,14.6,1235,[[["مضبوط",13.6],["ڈھانچہ",14.1,1]]]],
+ [14.6,15.86,1235,[[["تبھی",14.62],["تو",14.95],["چڑھے",15.03],["گا",15.22],["گوشت!",15.38,1]]]],
+ [17.12,18.2,1235,[[["کھال",17.25],["چمکدار",17.5,1]]]],
+ [18.2,19.28,1235,[[["جانور",18.24],["ہٹا کٹا!",18.62,2]]]],
+ [19.6,20.88,1235,[[["بس",19.62],["چارہ دانہ",19.85,1],["پورا",20.38],["دو",20.62]]]],
+ [20.88,22.32,1235,[[["اور",20.9],["ساتھ",21.02],["میں",21.36],["ہیوی گولڈ!",21.52,1]]]],
+ [22.4,23.82,1235,[[["وزن",22.6,1],["ہے",22.98],["تو",23.1],["ریٹ",23.36,1],["ہے!",23.66]]]],
+ [24.78,99,1235,[[["دودھ",24.86],["بھی،",25.1],["گوشت بھی!",25.36,1]]]],
+];
+function caps(t){let h="";
+ for(const[a,b,y,ls]of CAPS){if(t<a||t>=b)continue;const o=1-p(t,b-.1,.1);
+  const bag=a===20.88||a===24.78,bw=out(p(t,a,.18));if(bag)h+=box(66,y-64,862,150,`background:${NAVY};border-radius:30px;opacity:${o};transform:scaleX(${bw});box-shadow:0 16px 30px rgba(0,0,0,.35)`);
+  h+=`<div class="cap" style="left:37px;top:${y-(ls.length-1)*84-70}px;opacity:${o}">`+ls.map(l=>`<div>`+l.map(([w,s,k])=>{
+   const q=p(t,s-.04,k===2?.2:.18),e=back(q),sc=k===2?lerp(2.2,1,out(q)):lerp(.72,1,e);
+   return`<span class="${k?"k":""}" style="opacity:${a===0&&t<.02&&!s?1:cl(q*2.5)};transform:translateY(${(1-out(q))*26}px) scale(${sc}) rotate(${k===2?-3:0}deg)">${w}</span>`}).join("")+`</div>`).join("")+`</div>`}
+ return h}
+
+/* ---- 1 hook: two plates, top one small ---- */
+function hook(t){if(t>=2.36)return"";const o=inn(p(t,2.12,.24)),k=1+.035*Math.exp(-t*7)*Math.cos(t*30);
+ const sweep=lerp(-300,1100,io(p(t,.35,.7)));
+ return`<div class="a" style="left:0;top:0;width:1080px;height:1920px;transform:translateY(${-o*620}px)">`+
+ box(223,238,548,122,`background:${GOLD};border-radius:22px 22px 0 0;display:flex;align-items:center;justify-content:center;${SH}`,`<span class="ur" style="color:${NAVY};font-size:66px;line-height:1.3;margin-top:-6px">قربانی والے جانوروں کا</span>`)+
+ box(66,352,862,236,`background:${RED};border-radius:30px;overflow:hidden;transform:scale(${k});display:flex;align-items:center;justify-content:center;box-shadow:0 22px 44px rgba(0,0,0,.4)`,
+  `<div class="a" style="left:${sweep}px;top:-40px;width:120px;height:320px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.34),transparent);transform:skewX(-18deg)"></div><span class="lz" style="font-size:131px;line-height:1;padding-top:26px;position:relative">وزن ہے تو ریٹ ہے!</span>`)+`</div>`}
+
+/* ---- 2 scan of the full animal ---- */
+function scan(t){const L=life(t,2.36,3.46);if(!L.on)return"";const g=lerp(1.35,1,out(p(t,2.36,.35)));
+ const cx=610,cy=880,w=720*g,h=640*g,x=cx-w/2,y=cy-h/2,c=86,X=x+w,Y=y+h;
+ const s=lerp(y+20,Y-20,io(p(t,2.6,.7)));
+ return svg(`<defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${GOLD}" stop-opacity="0"/><stop offset="1" stop-color="${GOLD}" stop-opacity=".42"/></linearGradient></defs>
+ <g opacity="${L.o*cl(p(t,2.36,.1))}"><g fill="none" stroke="${GOLD}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))">
+ <path d="M${x} ${y+c}V${y}H${x+c}M${X-c} ${y}H${X}V${y+c}M${X} ${Y-c}V${Y}H${X-c}M${x+c} ${Y}H${x}V${Y-c}"/></g>
+ <g opacity="${1-p(t,3.2,.12)}"><rect x="${x+16}" y="${s-130}" width="${w-32}" height="130" fill="url(#sg)"/><rect x="${x+16}" y="${s-3}" width="${w-32}" height="6" fill="${GOLD}"/></g></g>`)}
+
+/* ---- 3 calendar leaves flipping to Eid ---- */
+const MON=["جنوری","فروری","مارچ","اپریل","مئی"];
+function leaf(i,ang,shade){const last=i===5;
+ return`<div class="a" style="left:0;top:0;width:460px;height:430px;border-radius:0 0 34px 34px;overflow:hidden;background:${last?NAVY:WARM};transform-origin:50% 0;transform:rotateX(${ang}deg);box-shadow:0 18px 30px rgba(0,0,0,.28);backface-visibility:hidden">`+
+ (last?`<svg class="a" style="left:0;top:0" width="460" height="430"><path d="M262 52a78 78 0 1 0 50 128a92 92 0 1 1-50-128z" fill="${GOLD}"/><path d="M318 74l9 20 22 2-17 14 5 22-19-12-19 12 5-22-17-14 22-2z" fill="${GOLD}"/></svg><div class="a lz" style="left:0;top:238px;width:460px;text-align:center;font-size:88px;line-height:1.3;color:#fff">عید الاضحیٰ</div>`
+ :`<div class="a lz" style="left:0;top:36px;width:460px;text-align:center;font-size:136px;line-height:1.1;color:${INK}">${MON[i]}</div><svg class="a" style="left:0;top:200px" width="460" height="220">${Array.from({length:28},(_,d)=>`<rect x="${54+(d%7)*52}" y="${22+Math.floor(d/7)*46}" width="34" height="28" rx="7" fill="${d<((i*9+11)%28)?"#D8D1C0":"#EDE6D6"}"/>`).join("")}</svg>`)+
+ `<div class="a" style="inset:0;background:#000;opacity:${shade}"></div></div>`}
+function cal(t){const L=life(t,3.5,6.3);if(!L.on)return"";const T0=3.92,ST=.27;let k=cl(Math.floor((t-T0)/ST),0,5),f=t<T0?0:k>=5?0:cl((t-T0-k*ST)/ST);
+ if(t>=T0+5*ST){k=5;f=0}
+ const e=io(f),sw=5*Math.exp(-3*(t-3.5))*Math.sin((t-3.5)*13), pop=k===5?1+.07*Math.exp(-7*(t-T0-5*ST))*Math.cos((t-T0-5*ST)*22):1;
+ return`<div class="a" style="left:290px;top:262px;width:460px;height:510px;opacity:${L.o};transform:translateY(${(1-L.i)*-520}px) rotate(${sw}deg) scale(${pop});transform-origin:50% 0;${SH}">
+ <div class="a" style="left:0;top:0;width:460px;height:96px;background:${RED};border-radius:34px 34px 0 0"></div>
+ <div class="a" style="left:0;top:86px;width:460px;height:430px;perspective:1300px">${k<5?leaf(k+1,0,.22*(1-e)):""}${leaf(k,-e*92,e*.35).replace("backface","x-backface")}</div>
+ <svg class="a" style="left:0;top:-34px" width="460" height="130">${[110,350].map(x=>`<circle cx="${x}" cy="82" r="17" fill="#7C0911"/><rect x="${x-9}" y="8" width="18" height="78" rx="9" fill="#E9EDF3"/><rect x="${x-9}" y="8" width="7" height="78" rx="4" fill="#fff"/>`).join("")}</svg></div>`}
+
+/* ---- 4 five in one: rolling number and five bars ---- */
+const FIVE=["#7DB928","#1F86D6","#7B3FA0","#E0162B","#EE7A1A"];
+function five(t){const L=life(t,6.32,8.3);if(!L.on)return"";
+ const n=1+4*io(p(t,7.0,.62)),y=n*230;
+ const title="HEAVY GOLD".split("").map((c,i)=>{const q=p(t,6.4+i*.05,.22);return`<span style="display:inline-block;min-width:${c===" "?26:0}px;opacity:${cl(q*3)};transform:translateY(${(1-back(q))*-70}px);color:${i>5?GOLD:"#fff"}">${c}</span>`}).join("");
+ return`<div class="a" style="inset:0;opacity:${L.o};transform:translateY(${(1-L.o)*-60}px)">`+
+ box(66,238,862,196,`background:${NAVY};border-radius:34px;transform:scaleX(${lerp(.2,1,out(p(t,6.32,.24)))});box-shadow:0 20px 40px rgba(0,0,0,.35)`)+
+ `<div class="a an" style="left:104px;top:258px;font-size:112px;line-height:1.36;letter-spacing:1px">${title}</div>`+
+ `<div class="a" style="left:634px;top:206px;width:290px;height:260px;opacity:${cl(p(t,6.9,.12))};transform:scale(${back(p(t,6.9,.3))})">
+ <svg class="a" style="left:0;top:0" width="290" height="260">${FIVE.map((c,i)=>{const a=-90+i*72+5,b=a+62,q=out(p(t,7.0+i*.13,.2));return`<circle cx="145" cy="130" r="${i?0:128}" fill="${WARM}"/>`+(q>0?`<path d="${arc(145,130,112,a,lerp(a+.5,b,q))}" fill="none" stroke="${c}" stroke-width="22" stroke-linecap="butt"/>`:"")}).join("")}</svg>
+ <div class="a an" style="left:62px;top:64px;width:92px;height:132px;overflow:hidden;color:${NAVY};font-size:118px;line-height:132px;text-align:center"><div style="transform:translateY(${-(n-1)*132}px)">${[1,2,3,4,5].map(d=>`<div style="height:132px">${d}</div>`).join("")}</div></div>
+ <div class="a an" style="left:150px;top:98px;color:${NAVY};font-size:52px;line-height:70px">IN 1</div></div></div>`}
+
+/* ---- 5 power gauge ---- */
+function gauge(t){const L=life(t,8.3,10.66);if(!L.on)return"";
+ const q=p(t,8.6,1.6),v=cl(.08+.86*io(q)+(q>=1?.02*Math.sin(t*38):0)),cx=540,cy=600,R=300,a0=180,ang=a0+v*180;
+ let ticks="";for(let i=0;i<=30;i++){const d=180+i*6,on=i/30<=v,[x,y]=pt(cx,cy,R-52,d),[u,w]=pt(cx,cy,R-(i%5?82:104),d);ticks+=`<path d="M${x} ${y}L${u} ${w}" stroke="${on?(i>22?RED:NAVY):"#C9C2B2"}" stroke-width="${i%5?7:12}" stroke-linecap="round"/>`}
+ const[nx,ny]=pt(cx,cy,R-112,ang),[lx,ly]=pt(cx,cy,24,ang+90),[mx,my]=pt(cx,cy,24,ang-90),bp=1+.12*Math.max(0,Math.sin(t*16))*p(t,10,.1);
+ return svg(`<g opacity="${L.o}" transform="translate(${cx} ${cy}) scale(${lerp(.6,1,L.i)}) translate(${-cx} ${-cy})" style="filter:drop-shadow(0 18px 26px rgba(0,0,0,.35))">
+ <path d="M${cx-R-22} ${cy+70}V${cy}A${R+22} ${R+22} 0 0 1 ${cx+R+22} ${cy}V${cy+70}A34 34 0 0 1 ${cx+R-12} ${cy+104}H${cx-R+12}A34 34 0 0 1 ${cx-R-22} ${cy+70}Z" fill="${WARM}"/>
+ <path d="${arc(cx,cy,R-14,180,360)}" fill="none" stroke="#E6DFCF" stroke-width="34"/><path d="${arc(cx,cy,R-14,180,Math.max(181,ang))}" fill="none" stroke="${GOLD}" stroke-width="34"/>${ticks}
+ <path d="M${nx} ${ny}L${lx} ${ly}L${mx} ${my}Z" fill="${RED}"/><circle cx="${cx}" cy="${cy}" r="42" fill="${NAVY}"/>
+ <g transform="translate(${cx} ${cy}) scale(${bp})"><path d="M6 -27L-17 5H-2L-7 27L17 -7H2Z" fill="${GOLD}"/></g></g>`)+
+ `<div class="a an" style="left:${cx-300}px;top:${cy+42}px;width:600px;text-align:center;font-size:44px;line-height:60px;letter-spacing:3px;color:${NAVY};opacity:${L.o*p(t,8.5,.15)}">C16 BYPASS FAT</div>`}
+
+/* ---- 6 yeast: feed travels into the body, microscope lens ---- */
+function yeast(t){const L=life(t,10.68,12.6);if(!L.on)return"";
+ const P=[[700,770],[600,600],[430,420],[230,330],[60,300]];
+ const bz=u=>{const n=4;let x=0,y=0;const C=[1,4,6,4,1];for(let i=0;i<=n;i++){const b=C[i]*Math.pow(1-u,n-i)*Math.pow(u,i);x+=b*P[i][0];y+=b*P[i][1]}return[x,y]};
+ let d="";for(let i=0;i<=40*out(p(t,11.2,.5));i++){const[x,y]=bz(i/40);d+=(i?"L":"M")+x+" "+y}
+ let dots="";if(t>11.3)for(let i=0;i<16;i++){const u=((t-11.3)*.75+i/16)%1;if((t-11.3)*.75+i/16<.3&&i<4)continue;const[x,y]=bz(u);dots+=`<circle cx="${x+9*Math.sin(i*5+t*6)}" cy="${y+9*Math.cos(i*3+t*5)}" r="${13+5*Math.sin(i*2.3)}" fill="${GOLD}" stroke="#fff" stroke-width="4" opacity="${Math.sin(Math.PI*u)*p(t,11.3,.25)}"/>`}
+ const cx=735,cy=440,r=190,S=back(p(t,10.72,.34));let cells="";
+ [[0,0,58],[-86,46,44],[70,72,46],[62,-72,42],[-50,-84,46],[-8,120,34],[128,4,34]].forEach(([x,y,q],i)=>{const g=back(p(t,10.86+i*.1,.3)),w=Math.sin(t*3+i)*5;cells+=`<g transform="translate(${cx+x*g+w} ${cy+y*g+w*.6}) scale(${g})"><ellipse rx="${q}" ry="${q*.84}" transform="rotate(${i*40})" fill="#F3C96A" stroke="#B87A17" stroke-width="7"/><circle r="${q*.26}" cx="${q*.2}" cy="${-q*.1}" fill="#B87A17" opacity=".7"/><ellipse cx="${-q*.35}" cy="${-q*.36}" rx="${q*.2}" ry="${q*.11}" fill="#fff" opacity=".85"/></g>`});
+ return svg(`<g opacity="${L.o}"><path d="${d||"M0 0"}" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="4 20" stroke-linecap="round" opacity=".9"/>${dots}
+ <g transform="translate(${cx} ${cy}) scale(${S}) translate(${-cx} ${-cy})" style="filter:drop-shadow(0 18px 26px rgba(0,0,0,.4))"><path d="M${cx+128} ${cy+140}L${cx+190} ${cy+206}" stroke="${NAVY}" stroke-width="50" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="#FFF3D6"/><clipPath id="lc"><circle cx="${cx}" cy="${cy}" r="${r-14}"/></clipPath><g clip-path="url(#lc)">${cells}</g><circle cx="${cx}" cy="${cy}" r="${r-8}" fill="none" stroke="${NAVY}" stroke-width="24"/><path d="${arc(cx,cy,r-38,200,245)}" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".9"/></g></g>`)+
+ plate(t,10.78,12.6,"ییسٹ","YEAST",130,1180-60,11.36)}
+// name plate for an ingredient, bottom centre until the caption starts
+function plate(t,a,b,ur,en,x,y,till){if(t<a||t>=till)return"";const q=back(p(t,a,.28)),o=1-p(t,till-.1,.1);
+ return`<div class="a" style="left:60px;width:920px;top:1150px;display:flex;justify-content:center;opacity:${o};transform:scale(${lerp(.6,1,q)})"><div style="display:flex;align-items:center;gap:26px;background:${NAVY};border-radius:26px;padding:16px 36px;box-shadow:0 16px 32px rgba(0,0,0,.4)"><span class="an" style="color:${GOLD};font-size:78px;line-height:1.35">${en}</span><span class="lz" style="font-size:92px;line-height:1;padding-top:14px">${ur}</span></div></div>`}
+
+/* ---- 7 DCP: Ca + P lock into a bone, then growth chevrons ---- */
+function dcp(t){if(t<12.62||t>=15.86)return"";const o=1-inn(p(t,14.52,.18)),hit=13.12;
+ const jn=t>hit?Math.exp(-8*(t-hit))*Math.cos((t-hit)*34):0;
+ const tile=(x,sym,num,name,c,rot)=>`<div class="a" style="left:${x}px;top:270px;width:250px;height:290px;border-radius:32px;background:${c};transform:rotate(${rot}deg);${SH}"><div class="a an" style="left:0;width:250px;top:46px;text-align:center;font-size:140px;line-height:1.1">${sym}</div><div class="a" style="left:24px;top:14px;font-weight:800;font-size:38px">${num}</div><div class="a" style="left:0;width:250px;bottom:20px;text-align:center;font-weight:800;font-size:33px">${name}</div></div>`;
+ const e=inn(p(t,12.66,hit-12.66)),g=30*jn;let h="";
+ if(t<14.72){h+=`<div class="a" style="inset:0;opacity:${o};transform:translateY(${(1-o)*-90}px)">`+tile(lerp(-420,258,e)-g,"Ca",20,"CALCIUM","#16409E",lerp(-24,0,e))+tile(lerp(1180,532,e)+g,"P",15,"PHOSPHORUS",RED,lerp(24,0,e));
+  let sp="";if(t>hit)for(let i=0;i<14;i++){const a=i*25.7,q=p(t,hit,.32),[x,y]=pt(520,415,40+230*out(q),a),[u,v]=pt(520,415,40+230*out(q)+60*(1-q),a);sp+=`<path d="M${x} ${y}L${u} ${v}" stroke="${GOLD}" stroke-width="11" stroke-linecap="round" opacity="${1-q}"/>`}
+  const b=back(p(t,13.3,.34)),W=290;
+  h+=svg(sp+`<g transform="translate(520 690) rotate(${lerp(-40,-8,b)}) scale(${b})" style="filter:drop-shadow(0 16px 20px rgba(0,0,0,.45))"><path d="M${-W+60} -36 C${-W+20} -110 ${-W-90} -80 ${-W-60} -8 C${-W-110} 50 ${-W-10} 110 ${-W+50} 38 L${W-50} 38 C${W+10} 110 ${W+110} 50 ${W+60} -8 C${W+90} -80 ${W-20} -110 ${W-60} -36 Z" fill="${WARM}" stroke="#D9CDB0" stroke-width="8"/><path d="M${-W+90} -14H${lerp(-W+90,W-100,out(p(t,13.7,.5)))}" stroke="${GOLD}" stroke-width="13" stroke-linecap="round"/></g>`)+`</div>`}
+ if(t>=14.66){let s="";[200,520,840].forEach((x,c)=>{for(let i=0;i<2;i++){const u=((t-14.66)*1.5+i/2+c*.12)%1,y=lerp(430,235,u),k=1.05;s+=`<path d="M${x-70*k} ${y+44*k}L${x} ${y}L${x+70*k} ${y+44*k}" fill="none" stroke="${GOLD}" stroke-width="${26*k}" stroke-linecap="round" stroke-linejoin="round" opacity="${Math.sin(Math.PI*u)*.92*p(t,14.66,.2)*(1-p(t,15.7,.14))}"/>`}});
+  h+=svg(`<g style="filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))">${s}</g>`)}
+ return h+plate(t,12.7,0,"ڈی سی پی","DCP",0,0,13.52)}
+
+/* ---- 8 vitamins and minerals in orbit round the bag ---- */
+function orbit(t){const L=life(t,15.86,17.14);if(!L.on)return"";const cols=["#7DB928","#1F86D6","#7B3FA0","#E0162B","#EE7A1A",GOLD];let it=[];
+ const ring=(cy,rx,ry,tilt,n,dir,kind,s0)=>{const S=out(p(t,s0,.4));for(let i=0;i<n;i++){const a=i*360/n+dir*(t-15.8)*150,x0=rx*S*Math.cos(rad(a)),y0=ry*S*Math.sin(rad(a)),z=Math.sin(rad(a)),c=Math.cos(rad(tilt)),s=Math.sin(rad(tilt)),X=520+x0*c-y0*s,Y=cy+x0*s+y0*c,k=(.72+.34*z)*S,col=cols[i%6],op=(z<-.15?.0:cl((z+.15)*4));
+  it.push([z,`<g transform="translate(${X} ${Y}) scale(${k}) rotate(${a*1.4})" opacity="${op}">`+(kind?`<rect x="-68" y="-31" width="136" height="62" rx="31" fill="${col}"/><path d="M0 -31H37A31 31 0 0 1 37 31H0Z" fill="#fff"/><rect x="-48" y="-21" width="96" height="13" rx="6" fill="#fff" opacity=".6"/>`:`<path d="M0 -52L46 -22L38 34L0 54L-42 30L-46 -20Z" fill="${col}"/><path d="M0 -52L46 -22L4 -4Z" fill="#fff" opacity=".55"/><path d="M4 -4L38 34L0 54Z" fill="#000" opacity=".2"/><path d="M0 -52L4 -4L-46 -20Z" fill="#fff" opacity=".25"/>`)+`</g>`])}};
+ ring(560,430,120,-8,7,1,1,15.88);ring(960,430,120,8,7,-1,0,16.45);it.sort((a,b)=>a[0]-b[0]);
+ const line=(cy,tilt,s0)=>`<ellipse cx="520" cy="${cy}" rx="430" ry="120" transform="rotate(${tilt} 520 ${cy})" fill="none" stroke="${GOLD}" stroke-width="7" stroke-dasharray="1500" stroke-dashoffset="${1500*(1-out(p(t,s0,.4)))}" pathLength="1500" clip-path="none"/>`;
+ return svg(`<g opacity="${L.o}" style="filter:drop-shadow(0 10px 14px rgba(0,0,0,.35))">${it.map(x=>x[1]).join("")}</g>`)+
+ `<div class="a" style="inset:0;opacity:${L.o}">`+[["وٹامنز","VITAMINS",15.92,"#7B3FA0"],["منرلز","MINERALS",16.62,RED]].map(([u,e,s,c],i)=>`<div class="a" style="left:60px;width:920px;top:${1110+i*132}px;display:flex;justify-content:center;opacity:${cl(p(t,s,.08))};transform:translateX(${(1-out(p(t,s,.24)))*(i?500:-500)}px)"><div style="display:flex;align-items:center;justify-content:center;gap:24px;width:560px;background:${c};border-radius:24px;padding:8px 0;box-shadow:0 14px 28px rgba(0,0,0,.35)"><span class="an" style="font-size:66px;line-height:1.4">${e}</span><span class="lz" style="font-size:84px;line-height:1;padding-top:12px;color:${GOLD}">${u}</span></div></div>`).join("")+`</div>`}
+
+/* ---- 9 coat shine, then burst ---- */
+function shine(t){if(t<17.14||t>=19.3)return"";const x=lerp(-700,1300,io(p(t,17.45,.75)));let h=box(x,-200,340,2400,`background:linear-gradient(90deg,transparent,rgba(255,246,205,.62),transparent);transform:rotate(18deg);opacity:${p(t,17.45,.1)*(1-p(t,18.1,.12))}`);
+ let s="";[[150,560,64],[330,820,46],[90,880,40],[470,640,52],[250,430,38],[560,900,34]].forEach(([a,b,r],i)=>{const q=p(t,17.6+i*.09,.6),k=Math.sin(Math.PI*q)*r;if(k>.5)s+=`<path transform="translate(${a} ${b}) rotate(${q*70})" d="M0 ${-k}Q${k*.12} ${-k*.12} ${k} 0Q${k*.12} ${k*.12} 0 ${k}Q${-k*.12} ${k*.12} ${-k} 0Q${-k*.12} ${-k*.12} 0 ${-k}Z" fill="#FFF3B0"/>`});
+ if(t>18.7){for(let i=0;i<22;i++){const q=p(t,18.72,.45),a=i*360/22,[x,y]=pt(455,1235,200+330*out(q),a),[u,v]=pt(455,1235,200+330*out(q)+130*(1-q),a);s+=`<path d="M${x} ${y}L${u} ${v}" stroke="${GOLD}" stroke-width="15" stroke-linecap="round" opacity="${1-q}"/>`}}
+ return h+svg(`<g style="filter:drop-shadow(0 0 14px rgba(255,220,90,.9))">${s}</g>`)}
+
+/* ---- 10 feeding list, the bag is the last tick ---- */
+function list(t){const L=life(t,19.34,22.36);if(!L.on)return"";const rows=[["چارہ",19.92,INK],["دانہ",20.24,INK],["ہیوی گولڈ",21.6,NAVY]];
+ const e=out(p(t,20.86,.3));
+ const pen=(y,s)=>{const q=out(p(t,s+.06,.24));return`<rect x="40" y="${y-40}" width="80" height="80" rx="18" fill="none" stroke="${NAVY}" stroke-width="9"/>`+(q>0?`<path d="M54 ${y-2}l22 28 58-76" fill="none" stroke="#12A150" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="140" stroke-dashoffset="${140*(1-q)}"/>`:"")};
+ const y0=[182,304,426],hi=out(p(t,21.52,.25));
+ return`<div class="a" style="left:66px;top:238px;width:480px;height:${lerp(388,510,e)}px;background:${WARM};border-radius:34px;opacity:${L.o};transform:translateX(${(1-L.i)*-700}px) rotate(${lerp(9,-2,L.i)}deg);box-shadow:0 24px 44px rgba(0,0,0,.4);overflow:hidden">
+ <div class="a" style="left:0;top:0;width:480px;height:104px;background:${RED}"></div><div class="a lz" style="left:0;top:20px;width:480px;text-align:center;font-size:66px;line-height:1.1">روز کی خوراک</div>
+ <div class="a" style="left:0;top:364px;width:${480*hi}px;height:126px;background:${GOLD}"></div>
+ <svg class="a" style="left:0;top:0" width="610" height="510">${rows.map((r,i)=>i<2||t>20.86?pen(y0[i],r[1]):"").join("")}</svg>
+ ${rows.map((r,i)=>i<2||t>20.86?`<div class="a lz" style="right:34px;top:${y0[i]-42}px;font-size:80px;line-height:1.1;color:${r[2]}">${r[0]}</div>`:"").join("")}</div>`}
+
+/* ---- 11 scale and price tag: weight up, rate up ---- */
+function rate(t){const L=life(t,22.38,23.84);if(!L.on)return"";const v=io(p(t,22.6,.85)),cx=290,cy=475,R=200;
+ let k="";for(let i=0;i<=40;i++){const d=-225+i*6.75,[x,y]=pt(cx,cy,R-30,d),[u,w]=pt(cx,cy,R-(i%5?46:62),d);k+=`<path d="M${x} ${y}L${u} ${w}" stroke="${NAVY}" stroke-width="${i%5?4:9}" stroke-linecap="round"/>`}
+ const a=-225+270*v*.9+(v>=1?2.5*Math.sin(t*30):0),[nx,ny]=pt(cx,cy,R-66,a),[l1,l2]=pt(cx,cy,17,a+90),[m1,m2]=pt(cx,cy,17,a-90);
+ const T=back(p(t,23.18,.34)),sw=9*Math.exp(-3*Math.max(0,t-23.3))*Math.sin((t-23.2)*11),up=out(p(t,23.3,.4));
+ return svg(`<g opacity="${L.o}"><g transform="translate(${cx} ${cy}) scale(${lerp(.5,1,L.i)}) translate(${-cx} ${-cy})" style="filter:drop-shadow(0 18px 26px rgba(0,0,0,.42))"><rect x="${cx-34}" y="${cy-R-52}" width="68" height="70" rx="20" fill="none" stroke="${RED}" stroke-width="20"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="${RED}"/><circle cx="${cx}" cy="${cy}" r="${R-20}" fill="${WARM}"/>${k}<path d="M${nx} ${ny}L${l1} ${l2}L${m1} ${m2}Z" fill="${RED}"/><circle cx="${cx}" cy="${cy}" r="27" fill="${NAVY}"/></g>
+ <g transform="translate(745 262) rotate(${sw}) scale(${T})" style="filter:drop-shadow(0 18px 26px rgba(0,0,0,.42))"><path d="M0 -60V20" stroke="#fff" stroke-width="7"/><path d="M-62 0H62L160 98V386A34 34 0 0 1 126 420H-126A34 34 0 0 1 -160 386V98Z" fill="${GOLD}"/><circle cx="0" cy="48" r="21" fill="${NAVY}"/><path d="M0 ${lerp(372,250,up)}M-58 ${lerp(390,318,up)}L0 ${lerp(332,260,up)}L58 ${lerp(390,318,up)}M0 ${lerp(340,268,up)}V390" fill="none" stroke="${RED}" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/></g></g>`)+
+ `<div class="a lz" style="left:${cx-100}px;width:200px;top:${cy+66}px;text-align:center;font-size:76px;line-height:1.1;color:${NAVY};opacity:${L.o*L.i}">وزن</div>
+ <div class="a" style="left:745px;top:262px;transform:rotate(${sw}deg) scale(${T});transform-origin:0 0;opacity:${L.o}"><div class="lz" style="position:absolute;left:-140px;width:280px;top:92px;text-align:center;font-size:128px;line-height:1.1;color:${NAVY}">ریٹ</div></div>`}
+
+/* ---- 12 end card on the real bag ---- */
+function end(t){if(t<23.86)return"";const q=out(p(t,23.86,.3));
+ const title="HEAVY GOLD".split("").map((c,i)=>{const z=p(t,24.02+i*.035,.24);return`<span style="display:inline-block;min-width:${c===" "?38:0}px;opacity:${cl(z*3)};transform:translateY(${(1-back(z))*90}px);color:${i>5?GOLD:"#fff"}">${c}</span>`}).join("");
+ const x=lerp(-300,1100,io(p(t,25.5,.6)));
+ return box(66,232,862,236,`background:${NAVY};border-radius:34px;overflow:hidden;transform:scaleX(${lerp(.1,1,q)});box-shadow:0 22px 44px rgba(0,0,0,.35)`,`<div class="a an" style="left:0;top:0;width:862px;text-align:center;font-size:160px;line-height:236px;letter-spacing:2px">${title}</div><div class="a" style="left:${x}px;top:-40px;width:130px;height:320px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg)"></div>`)}
+window.draw=t=>{document.getElementById("s").innerHTML=hook(t)+scan(t)+cal(t)+five(t)+gauge(t)+yeast(t)+dcp(t)+orbit(t)+shine(t)+list(t)+rate(t)+end(t)+caps(t)};
+</script>

@@ -1,0 +1,440 @@
+{
+ "project": "wazan-rate",
+ "title": "Wazan hai to rate hai",
+ "style": "bold-clean",
+ "summary": "Heavy Gold for qurbani animals. AI Studio voice, cattle-only footage, the real bag between them, custom motion graphics (calendar, gauge, microscope, Ca+P bone, orbit, feeding list, scale and price tag).",
+ "reference_notes": "Script from the owner's first Heavy Gold AI video; that video's blue background, charts and pills are deliberately not used.",
+ "shots": [
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/herd.mp4",
+   "in": 24.4,
+   "out": 25.6,
+   "speed": 1,
+   "mute": true,
+   "description": "Hook: two heavy bulls walk in, red heading",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/herd.mp4",
+   "in": 4.1,
+   "out": 5.2,
+   "speed": 1,
+   "mute": true,
+   "description": "Hook continues: bulls grazing, heading stays",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/herd.mp4",
+   "in": 18.8,
+   "out": 19.95,
+   "speed": 1,
+   "mute": true,
+   "description": "Full, heavy animal inside gold scan corners",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.1
+   },
+   "frame_at": 0.7,
+   "punch": [
+    [
+     0.32,
+     1.15
+    ]
+   ],
+   "punch_zoom": 1.06
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/herd.mp4",
+   "in": 0.3,
+   "out": 3.15,
+   "speed": 1,
+   "mute": true,
+   "description": "Drone herd, calendar leaves flip to Eid",
+   "motion": {
+    "type": "none",
+    "amount": 0.01
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/bag.mp4",
+   "in": 0.1,
+   "out": 2.1,
+   "speed": 1,
+   "mute": true,
+   "description": "Real Heavy Gold bag, 5 IN 1 rolling number",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/herd.mp4",
+   "in": 5.2,
+   "out": 6.8,
+   "speed": 0.6723,
+   "mute": true,
+   "description": "Bypass fat: power gauge climbs",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/cow.mp4",
+   "in": 33.3,
+   "out": 35.22,
+   "speed": 1,
+   "mute": true,
+   "description": "Yeast: grazing cow, microscope lens, gold particles go into the body",
+   "motion": {
+    "type": "none",
+    "amount": 0.01
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/herd.mp4",
+   "in": 26.0,
+   "out": 28.0,
+   "speed": 1,
+   "mute": true,
+   "description": "DCP: Ca + P lock together into a bone",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/herd.mp4",
+   "in": 28.25,
+   "out": 29.45,
+   "speed": 1,
+   "mute": true,
+   "description": "Meat: gold arrows rise",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/bag.mp4",
+   "in": 2.1,
+   "out": 3.4,
+   "speed": 1,
+   "mute": true,
+   "description": "Vitamins and minerals orbit the bag",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.06
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/cow.mp4",
+   "in": 14.4,
+   "out": 16.6,
+   "speed": 1,
+   "mute": true,
+   "description": "Shining coat: light sweep, then burst on hatta katta",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.07
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/cow.mp4",
+   "in": 24.3,
+   "out": 25.86,
+   "speed": 1,
+   "mute": true,
+   "description": "Feeding list: chara, dana ticked",
+   "motion": {
+    "type": "none",
+    "amount": 0.01
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/bag.mp4",
+   "in": 3.4,
+   "out": 4.9,
+   "speed": 1,
+   "mute": true,
+   "description": "Heavy Gold is the third tick",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/herd.mp4",
+   "in": 24.35,
+   "out": 25.85,
+   "speed": 1,
+   "mute": true,
+   "description": "The hook comes back: weight scale up, price tag up",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.08
+   },
+   "frame_at": 0.7
+  },
+  {
+   "src": "Video Edits/Export/wazan-rate/work/graded/bag.mp4",
+   "in": 4.9,
+   "out": 6.45,
+   "speed": 0.57,
+   "mute": true,
+   "description": "End: Heavy Gold, doodh bhi gosht bhi",
+   "motion": {
+    "type": "zoom_in",
+    "amount": 0.05
+   },
+   "frame_at": 0.7
+  }
+ ],
+ "captions": false,
+ "mograph": {
+  "file": "mograph.html"
+ },
+ "music": {
+  "file": "Video Edits/Export/wazan-rate/work/graded/voice.wav",
+  "volume": 1.0,
+  "duck": false,
+  "fade_out": 0
+ },
+ "look": {
+  "brightness": 0,
+  "contrast": 1.0,
+  "saturation": 1.0,
+  "warmth": 0,
+  "cinematic": 0,
+  "sharpen": 0.5,
+  "grain": 2,
+  "vignette": 0.3
+ },
+ "sfx": [
+  {
+   "sound": "impact",
+   "at": 0,
+   "volume": 0.35
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 2.15,
+   "volume": 0.25
+  },
+  {
+   "sound": "riser",
+   "at": 2.55,
+   "volume": 0.1
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 3.45,
+   "volume": 0.22
+  },
+  {
+   "sound": "swish",
+   "at": 3.92,
+   "volume": 0.3
+  },
+  {
+   "sound": "swish",
+   "at": 4.1899999999999995,
+   "volume": 0.3
+  },
+  {
+   "sound": "swish",
+   "at": 4.46,
+   "volume": 0.3
+  },
+  {
+   "sound": "swish",
+   "at": 4.73,
+   "volume": 0.3
+  },
+  {
+   "sound": "swish",
+   "at": 5.0,
+   "volume": 0.3
+  },
+  {
+   "sound": "ding",
+   "at": 5.27,
+   "volume": 0.2
+  },
+  {
+   "sound": "whoosh",
+   "at": 6.25,
+   "volume": 0.25
+  },
+  {
+   "sound": "impact",
+   "at": 6.9,
+   "volume": 0.2
+  },
+  {
+   "sound": "ching",
+   "at": 7.6,
+   "volume": 0.2
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 8.25,
+   "volume": 0.2
+  },
+  {
+   "sound": "riser",
+   "at": 9.1,
+   "volume": 0.14
+  },
+  {
+   "sound": "pop",
+   "at": 10.72,
+   "volume": 0.25
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 11.3,
+   "volume": 0.2
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 12.66,
+   "volume": 0.22
+  },
+  {
+   "sound": "impact",
+   "at": 13.12,
+   "volume": 0.3
+  },
+  {
+   "sound": "pop",
+   "at": 13.3,
+   "volume": 0.2
+  },
+  {
+   "sound": "swoosh_up",
+   "at": 14.66,
+   "volume": 0.25
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 15.86,
+   "volume": 0.2
+  },
+  {
+   "sound": "pop",
+   "at": 16.62,
+   "volume": 0.2
+  },
+  {
+   "sound": "ding",
+   "at": 17.6,
+   "volume": 0.18
+  },
+  {
+   "sound": "impact",
+   "at": 18.64,
+   "volume": 0.35
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 19.34,
+   "volume": 0.2
+  },
+  {
+   "sound": "pop",
+   "at": 19.96,
+   "volume": 0.22
+  },
+  {
+   "sound": "pop",
+   "at": 20.28,
+   "volume": 0.22
+  },
+  {
+   "sound": "ching",
+   "at": 21.62,
+   "volume": 0.24
+  },
+  {
+   "sound": "whoosh_fast",
+   "at": 22.36,
+   "volume": 0.2
+  },
+  {
+   "sound": "riser",
+   "at": 22.6,
+   "volume": 0.12
+  },
+  {
+   "sound": "ching",
+   "at": 23.36,
+   "volume": 0.3
+  },
+  {
+   "sound": "whoosh",
+   "at": 23.82,
+   "volume": 0.25
+  },
+  {
+   "sound": "impact",
+   "at": 24.05,
+   "volume": 0.25
+  },
+  {
+   "sound": "ding",
+   "at": 25.4,
+   "volume": 0.2
+  }
+ ],
+ "flashes": [
+  {
+   "at": 2.3,
+   "alpha": 0.35,
+   "dur": 0.14
+  },
+  {
+   "at": 18.66,
+   "alpha": 0.35,
+   "dur": 0.16
+  }
+ ],
+ "effects": [
+  {
+   "type": "blur_whip",
+   "at": 6.25,
+   "dur": 0.1
+  },
+  {
+   "type": "blur_whip",
+   "at": 15.75,
+   "dur": 0.1
+  },
+  {
+   "type": "blur_whip",
+   "at": 23.81,
+   "dur": 0.1
+  }
+ ],
+ "fade": {
+  "out": 0.2
+ }
+}

@@ -547,6 +547,14 @@ def build_graph(edit: dict, work: Path, preview: bool) -> tuple[list[str], str, 
             inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{total:.3f}", "-i", str(img)]
         g += overlay_chain(ov, idx, j, cv, W, H)
         cv = f"[ov{j}]"
+    if edit.get("mograph"):  # custom animated motion graphics (HTML drawn frame by frame, tools/mograph.py)
+        import mograph
+        pattern = mograph.build(edit, work, fps, total)
+        idx = inputs.count("-i")
+        inputs += ["-framerate", str(fps), "-i", str(pattern)]
+        g.append(f"[{idx}:v]format=rgba[mog]")
+        g.append(f"{cv}[mog]overlay=0:0:eof_action=pass:format=auto[mogv]")
+        cv = "[mogv]"
     capc = edit.get("captions") or {}
     if capc and capc.get("style", {}).get("mode") == "html":
         import html_captions

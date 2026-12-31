@@ -213,3 +213,7 @@ Caption template `glow-stack` (layout `tier`): small white caps line + big glowi
 **frames** extras: `"bg": "image", "bg_file": "pic.png"` (illustration canvas, cover-fit) or `"bg": "gradient", "bg_color": "#EAF7FD", "bg_color2": "#9FDDF2"`; `"left"` (0-1) places the window horizontally.
 
 **trip card** (tiny top bar): `{"type": "trip", "from": "KARACHI", "to": "150 KM", "vehicle": "🛺", "x": 0.46, "y": 0.125, "w": 0.62, "h": 0.05, "drive_time": 1.6, "rtl": true}`: a small vehicle drives along a dotted line; pair with a soft `trr`.
+
+**mograph** (custom animated motion graphics): `"mograph": {"file": "mograph.html"}` next to edit.json: a 1080x1920 page with
+`window.draw(t)` drawn frame by frame at full 4K (tools/mograph.py). For gauges, flipping calendars, orbits, price tags and
+anything the ready-made cards cannot do. Example: `Export/wazan-rate/mograph.html`. Check stills: `tools/mograph.py "<edit.json>" --at 1,4.5`.
