@@ -6,6 +6,6 @@
 - No other animal clips; only the goat kid drinking milk. Calsol-D is for FEMALES: never bulls.
 - Voice: owner's voice.m4a (24.6 s). Word times in Export/calsol-d/motion/timing.js.
 - Bottle: assets/products/calsol-d/ (README has the label facts).
-- OPEN: voice says 200 ml twice a day (cow) and 60-70 ml twice a day (goat); the poster says 60-100 ml and 10-20 ml
-  once a day. Owner must confirm before the final.
-- Opening frames: ffmpeg first 4.2 s of Raw/calsol-d/opening-pin.mp4 -> motion/clips/open/%04d.jpg (1080 wide, not committed).
+- Owner confirmed 2027-01-01: the VOICE doses are right, heading A. (Voice says 200 ml twice a day (cow) and 60-70 ml twice a day (goat); the poster says 60-100 ml and 10-20 ml
+  once a day.)
+- Owner then asked: remove orange/purple discs; animals = the given footage only, no animation behind; product scenes = plain light pink.
